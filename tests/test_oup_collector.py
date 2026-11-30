@@ -140,7 +140,8 @@ class OxfordExactIssueTargetTests(unittest.TestCase):
     def test_wrong_identity_on_exact_path_fails_before_article_details(self):
         requested = "https://academic.oup.com/rfs/issue/39/11"
         for identity in (("39", "12"), ("", "")):
-            with self.subTest(identity=identity), (
+            with (
+                self.subTest(identity=identity),
                 patch.object(oup, "_get", return_value=FakeResponse(b"", url=requested)),
                 patch.object(oup, "_parse_issue_page", return_value={"volume": identity[0], "issue": identity[1]}),
                 patch.object(oup, "_fetch_detail_safe") as details,
