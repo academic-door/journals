@@ -637,8 +637,14 @@ def _fetch_detail_safe(
 def fetch_current_issue(
     journal_or_url: str,
     current_issue_url: str | None = None,
+    *,
+    expected_volume: str = "",
+    expected_issue: str = "",
 ) -> dict[str, Any]:
-    """Fetch QJE or REStud from Oxford Academic's official current issue page.
+    """Fetch Oxford Academic's official issue page.
+
+    When an exact numeric target is supplied, request that identity and fail
+    closed on a wrong redirect or parsed issue before fetching article details.
 
     Accepted forms:
       fetch_current_issue("qje")
@@ -648,8 +654,32 @@ def fetch_current_issue(
     """
 
     spec, issue_url = _resolve_journal(journal_or_url, current_issue_url)
+    exact_target = bool(expected_volume or expected_issue)
+    if exact_target:
+        if not (
+            re.fullmatch(r"[0-9]+", expected_volume)
+            and re.fullmatch(r"[0-9]+", expected_issue)
+        ):
+            raise ValueError("Oxford exact issue requires numeric volume and issue")
+        issue_url = (
+            f"https://academic.oup.com/{spec['slug']}/issue/"
+            f"{expected_volume}/{expected_issue}"
+        )
     response = _get(_session(), issue_url)
+    if exact_target:
+        final = urlparse(response.url)
+        target = urlparse(issue_url)
+        if (
+            final.scheme != "https"
+            or final.hostname != target.hostname
+            or final.path.rstrip("/") != target.path
+        ):
+            raise ValueError("Oxford exact issue redirected away from requested identity")
     parsed = _parse_issue_page(response.content, issue_url, spec["slug"])
+    if exact_target and (
+        parsed["volume"] != expected_volume or parsed["issue"] != expected_issue
+    ):
+        raise ValueError("Oxford exact issue response has a different or unparsed identity")
 
     article_items = parsed["article_items"]
     research_items = [

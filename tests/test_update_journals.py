@@ -252,6 +252,17 @@ class PublicationGateTests(unittest.TestCase):
                 chosen["articles"][0]["abstract_cn"],
             )
 
+    def test_rfs_collector_preserves_exact_expected_issue(self) -> None:
+        config = {"id": "rfs", "collector": "oup",
+                  "current_issue_url": "https://academic.oup.com/rfs/issue"}
+        with mock.patch("collectors.oup.fetch_current_issue", return_value={}) as fetch:
+            collector_for(config, expected_volume="39", expected_issue="11")()
+            fetch.assert_called_once_with("rfs", config["current_issue_url"],
+                                          expected_volume="39", expected_issue="11")
+        with mock.patch("collectors.oup.fetch_current_issue", return_value={}) as fetch:
+            collector_for(config)()
+            fetch.assert_called_once_with("rfs", config["current_issue_url"])
+
     def test_official_issue_collector_precedes_rss_metadata_fallback(self) -> None:
         from unittest.mock import patch
 
