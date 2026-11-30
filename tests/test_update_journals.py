@@ -14,6 +14,7 @@ from scripts.update_journals import (
     clean_abstract_label,
     collector_for,
     fallback_collector_for,
+    is_archivable_snapshot,
     is_detected_snapshot,
     is_publishable_snapshot,
     issue_is_newer,
@@ -24,6 +25,8 @@ from scripts.update_journals import (
     order_verification_status,
     prefer_ready_archive,
     preserve_existing_content,
+    publication_hold_reason,
+    write_detected_snapshot,
     select_display_issue,
     write_archive_index,
     write_search_indexes,
@@ -81,6 +84,74 @@ def archive_fixture(issue_id: str, volume: str) -> dict:
             "flags": [],
         },
     }
+
+
+class LUP172ReleaseHoldTests(unittest.TestCase):
+    def setUp(self):
+        self.previous = archive_fixture("lup-171-c", "171")
+        self.previous.update({"journal_id": "lup", "issue": "C"})
+        self.candidate = archive_fixture("lup-172-c", "172")
+        self.candidate.update({"journal_id": "lup", "issue": "C"})
+        self.candidate["quality"]["roster_authority"] = "repec-publisher-supplied"
+        self.config = {"id": "lup", "current_issue_url": "https://example.org/current"}
+
+    def test_hold_exact_issue_and_not_other_volume_or_journal(self):
+        self.assertTrue(publication_hold_reason(self.candidate))
+        self.assertEqual("", publication_hold_reason(self.previous))
+        self.assertEqual("", publication_hold_reason({**self.candidate, "journal_id": "energy"}))
+        self.assertTrue(publication_hold_reason({"journal_id": "lup", "issue_id": "lup-172-c"}))
+        self.assertEqual("blocked", issue_publication_state(self.candidate))
+        self.assertFalse(is_archivable_snapshot(self.candidate))
+        self.assertTrue(is_archivable_snapshot(self.previous))
+
+    def test_explicit_volume_hold_stops_before_collection_or_translation(self):
+        with (
+            mock.patch("scripts.update_journals.read_json", return_value=self.previous),
+            mock.patch("scripts.update_journals.collector_for") as collector,
+            mock.patch("scripts.update_journals.translate_missing") as translate,
+            mock.patch("scripts.update_journals.write_json") as write,
+        ):
+            result, report = collect_one("LUP", self.config, translate=True, expected_volume="172")
+        self.assertEqual(self.previous, result)
+        self.assertEqual("preserved_previous", report["result"])
+        self.assertIn("LUP_172_SOURCE_AND_REUSE_RIGHTS_REVIEW_REQUIRED", report["error"])
+        collector.assert_not_called()
+        translate.assert_not_called()
+        write.assert_not_called()
+
+    def test_unpinned_collection_cannot_stage_held_candidate(self):
+        with (
+            mock.patch("scripts.update_journals.read_json", return_value=self.previous),
+            mock.patch("scripts.update_journals.collector_for", return_value=lambda: self.candidate),
+            mock.patch("scripts.update_journals.apply_configured_current_roster", side_effect=lambda issue, *_a, **_kw: issue),
+            mock.patch("scripts.update_journals.preserve_existing_content", side_effect=lambda issue, *_a: issue),
+            mock.patch("scripts.update_journals.apply_translation_cache") as cache,
+            mock.patch("scripts.update_journals.write_json") as write,
+        ):
+            result, report = collect_one("LUP", self.config, translate=True)
+        self.assertEqual(self.previous, result)
+        self.assertIn("LUP_172_SOURCE_AND_REUSE_RIGHTS_REVIEW_REQUIRED", report["error"])
+        cache.assert_not_called()
+        write.assert_not_called()
+
+    def test_existing_detected_self_heal_cannot_stage_held_candidate(self):
+        with (
+            mock.patch("scripts.update_journals.read_json", side_effect=[self.previous, self.candidate, self.candidate]),
+            mock.patch("scripts.update_journals.enrich_detected_issue") as enrich,
+            mock.patch("scripts.update_journals.translate_missing") as translate,
+        ):
+            result, report = collect_one("LUP", self.config, translate=True, enrich_detected=True)
+        self.assertEqual(self.previous, result)
+        self.assertIn("LUP_172_SOURCE_AND_REUSE_RIGHTS_REVIEW_REQUIRED", report["error"])
+        enrich.assert_not_called()
+        translate.assert_not_called()
+
+    def test_direct_detected_and_archive_writers_cannot_release_held_issue(self):
+        with mock.patch("scripts.update_journals.write_json") as write:
+            with self.assertRaisesRegex(ValueError, "LUP_172_SOURCE_AND_REUSE_RIGHTS_REVIEW_REQUIRED"):
+                write_detected_snapshot(self.candidate)
+            self.assertIsNone(archive_issue(self.candidate))
+        write.assert_not_called()
 
 
 class PublicationGateTests(unittest.TestCase):
