@@ -1,6 +1,6 @@
 # Academic Door historical gap manifest
 
-Generated: 2026-11-30T00:23:59+00:00
+Generated: 2026-11-30T07:09:00+00:00
 
 ## Summary
 
