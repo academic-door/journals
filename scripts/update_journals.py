@@ -84,6 +84,20 @@ class SourceLagError(RuntimeError):
     """The detector is ahead of the publisher's current-issue endpoint."""
 
 
+def publication_hold_reason(issue: dict[str, Any]) -> str:
+    """Exact issue safety hold pending owner source and reuse review (#581).
+
+    Completing translation of LUP 172(C) cannot authorize public release.
+    Do not change the accepted LUP 171(C) or other journals.
+    """
+    if str(issue.get("journal_id", "")).strip().casefold() == "lup" and (
+        str(issue.get("volume", "")).strip() == "172"
+        or str(issue.get("issue_id", "")).strip().casefold() == "lup-172-c"
+    ):
+        return "LUP_172_SOURCE_AND_REUSE_RIGHTS_REVIEW_REQUIRED"
+    return ""
+
+
 ABSTRACT_LABEL_PATTERN = re.compile(
     r"^\s*(?:Abstract|摘要)\s*(?:[:：.．—-]\s*)?",
     re.IGNORECASE,
@@ -199,6 +213,8 @@ def issue_source_status(issue: dict[str, Any]) -> str:
 def issue_publication_state(issue: dict[str, Any]) -> str:
     """Combine content and source gates into the public publishing state."""
 
+    if publication_hold_reason(issue):
+        return "blocked"
     content_status = issue_content_status(issue)
     source_status = issue_source_status(issue)
     if content_status in {"complete", "metadata_complete"} and source_status in {
@@ -718,6 +734,9 @@ def is_detected_snapshot(issue: dict[str, Any]) -> bool:
 def write_detected_snapshot(issue: dict[str, Any]) -> Path:
     """Publish the newest trustworthy roster without declaring it ready."""
 
+    hold = publication_hold_reason(issue)
+    if hold:
+        raise ValueError(hold)
     if not is_detected_snapshot(issue):
         raise ValueError("detected issue failed the roster quality gate")
     stamp_issue_readiness(issue)
@@ -730,6 +749,8 @@ def write_detected_snapshot(issue: dict[str, Any]) -> Path:
 
 
 def is_archivable_snapshot(issue: dict[str, Any]) -> bool:
+    if publication_hold_reason(issue):
+        return False
     if issue.get("public_mode") == B8_METADATA_MODE:
         return is_publishable_snapshot(issue)
     quality = issue.get("quality", {})
@@ -1830,6 +1851,12 @@ def collect_one(
     detected_before: dict[str, Any] | None = None
     translation_report: dict[str, Any] | None = None
     try:
+        # Refuse the exact held candidate before network or translation work.
+        hold = publication_hold_reason({
+            "journal_id": config["id"], "volume": expected_volume,
+        })
+        if hold:
+            raise ValueError(hold)
         if enrich_detected:
             detected = read_json(detected_issue_path(config["id"]))
             if not detected or detected.get("publication_state") == "ready":
@@ -1841,6 +1868,9 @@ def collect_one(
                     }
                 )
                 return previous, report
+            hold = publication_hold_reason(detected)
+            if hold:
+                raise ValueError(hold)
             detected_before = detected
             detected_count = int(detected.get("research_article_count", 0))
             abstract_count = int(
@@ -1929,6 +1959,9 @@ def collect_one(
                 f"detected issue {expected_issue}, but the deep collector "
                 f"still returns issue {issue.get('issue', '')}"
             )
+        hold = publication_hold_reason(issue)
+        if hold:
+            raise ValueError(hold)
         issue = apply_translation_cache(issue)
         issue = normalize_issue_content(issue)
         validate_issue(issue)
@@ -2212,6 +2245,8 @@ def load_available_issues(
         issue = refreshed.get(key)
         if issue is None:
             issue = read_json(public_issue_path(config["id"]))
+        if issue and publication_hold_reason(issue):
+            issue = None
         if issue is None:
             # A brand-new journal may not have a live current snapshot yet
             # (publisher endpoint lag or an in-progress volume). Backfilled
