@@ -1,0 +1,822 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "jedc-194-c",
+  "journal_id": "jedc",
+  "journal_name": "Journal of Economic Dynamics and Control",
+  "volume": "194",
+  "issue": "C",
+  "issue_label": "Vol. 194",
+  "publication_date": "January 2027",
+  "source_url": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+  "retrieved_at": "2026-12-01T16:24:23+00:00",
+  "expected_article_count": 12,
+  "research_article_count": 12,
+  "status": "incomplete",
+  "development_sample": false,
+  "articles": [
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105443",
+      "sequence": 1,
+      "source_sequence": 1,
+      "article_type": "research-article",
+      "title_en": "When mortality jumps: Optimal portfolio design for defined contribution pension schemes",
+      "title_cn": "当死亡率跳跃时：确定缴费型养老金计划的最优投资组合设计",
+      "authors": [
+        "Davide Feleppa",
+        "Immacolata Oliva"
+      ],
+      "abstract_en": "This paper analyzes optimal portfolio allocation in defined contribution pension schemes under joint exposure to mortality and financial jump risks. We develop a continuous-time framework in which both mortality intensity and financial asset prices follow jump–diffusion dynamics, extending standard pension models with continuous mortality and diffusion-based markets. The member’s objective combines expected terminal wealth maximization with downside risk control via Conditional Value-at-Risk (CVaR), generating a time inconsistent stochastic control problem. We reformulate the problem as a bilevel optimization structure: for a fixed CVaR threshold, the inner problem reduces to a standard stochastic control problem, while the outer problem becomes a one-dimensional convex minimization. Using inf-convolution regularization and a probabilistic gradient representation derived from Feynman–Kac theory, we establish existence, uniqueness, and differentiability properties of the value function, thereby ensuring analytical tractability of the model. These results provide a rigorous foundation for numerical implementation through semi-Lagrangian schemes combined with gradient-based optimization. Numerical experiments quantify the impact of mortality jumps and mortality-linked derivatives on optimal portfolio policies. In particular, short-maturity longevity derivatives enhance downside protection, and appropriately structured hedging of mortality jump risk improves tail risk measures without reducing expected terminal wealth.",
+      "abstract_cn": "本文分析了在同时暴露于死亡率和金融跳跃风险下的确定缴费型养老金计划中的最优投资组合配置。我们构建了一个连续时间框架，其中死亡率强度和金融资产价格均遵循跳跃-扩散动态，从而将标准养老金模型拓展至包含连续死亡率和基于扩散的市场。会员的目标将预期终端财富最大化与通过条件在险价值（CVaR）进行的下行风险控制相结合，产生了一个时间不一致的随机控制问题。我们将该问题重新表述为双层优化结构：对于固定的CVaR阈值，内层问题简化为标准随机控制问题，而外层问题则变为一维凸最小化。利用下卷积正则化和源自Feynman–Kac理论的概率梯度表示，我们建立了值函数的存在性、唯一性和可微性性质，从而确保了模型的解析可处理性。这些结果为通过半拉格朗日格式结合基于梯度的优化进行数值实现提供了严谨的基础。数值实验量化了死亡率跳跃和死亡率关联衍生品对最优投资组合策略的影响。特别地，短期限长寿衍生品增强了下行保护，而对死亡率跳跃风险进行适当结构的对冲可在不降低预期终端财富的情况下改善尾部风险度量。",
+      "abstract_snippet_en": "This paper analyzes optimal portfolio allocation in defined contribution pension schemes under joint exposure to mortality and financial jump risks. We develop a continuous-time framework in which both...",
+      "doi": "10.1016/j.jedc.2026.105443",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001880?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19796,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19796,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:25+00:00",
+        "source_hash": "e6ae0d3797db177485a1f27b4df0da1a040409d4f41ca71b6aa9e5a8af2daad9"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105442",
+      "sequence": 2,
+      "source_sequence": 2,
+      "article_type": "research-article",
+      "title_en": "The Sequential Endogenous Grid Method",
+      "title_cn": "序贯内生网格法",
+      "authors": [
+        "Alan Lujan"
+      ],
+      "abstract_en": "Heterogeneous-agent models with multiple decisions face a computational dilemma. Joint optimization over all choices is slow; strong separability restrictions speed computation but rule out economically interesting interactions. I introduce Sequential EGM (EGMn), which eases this tension by decomposing the problem into sequential stages so that each stage can exploit the Endogenous Grid Method’s closed-form inversion, chaining speed gains across decisions wherever separable utility or an invertible transition permits it. The resulting curvilinear grids require interpolation that respects their structure, so I develop ENGINE (ENdogenous Grid INterpolation and Extrapolation), which exploits the index structure inherited from exogenous grids, with no construction step and no triangulation. In the canonical liquid-illiquid household block, EGMn solves an order of magnitude faster than the nested method in serial and 3.7 to 7.9 times faster at sixteen threads. Replacing existing curvilinear interpolation with ENGINE cuts full-solve time 2.8- to 4.5-fold at matched accuracy.",
+      "abstract_cn": "具有多重决策的异质性主体模型面临计算困境。对所有选择进行联合优化速度缓慢；强可分性限制虽能加快计算，却排除了具有经济意义的交互作用。我引入序贯EGM（EGMn），通过将问题分解为序贯阶段来缓解这一矛盾，使每个阶段都能利用内生网格法的闭式反演，在可分效用或可逆转移允许的情况下，将速度收益跨决策串联起来。由此产生的曲线网格需要尊重其结构的插值方法，因此我开发了ENGINE（内生网格插值与外推），它利用继承自外生网格的索引结构，无需构建步骤，也无需三角剖分。在典型的流动性-非流动性家庭区块中，EGMn在串行情况下比嵌套方法快一个数量级，在十六线程下快3.7至7.9倍。用ENGINE替换现有曲线插值，在匹配精度下将完整求解时间缩短2.8至4.5倍。",
+      "abstract_snippet_en": "Heterogeneous-agent models with multiple decisions face a computational dilemma. Joint optimization over all choices is slow; strong separability restrictions speed computation but rule out economically...",
+      "doi": "10.1016/j.jedc.2026.105442",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001879?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19795,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19795,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:28+00:00",
+        "source_hash": "c00353d4d7879d0beb44c8a16320e40b46eb97c7bca208452b4658e8d36643e5"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105441",
+      "sequence": 3,
+      "source_sequence": 3,
+      "article_type": "research-article",
+      "title_en": "Computing and learning stationary mean field equilibria with low-dimensional interactions: Algorithms and applications",
+      "title_cn": "计算与学习具有低维交互的平稳平均场均衡：算法与应用",
+      "authors": [
+        "Bar Light"
+      ],
+      "abstract_en": "Mean field equilibrium (MFE) has emerged as a computationally tractable solution concept for large dynamic games. However, computing MFE remains challenging due to nonlinearities and the absence of contraction properties, limiting its reliability for counterfactual analysis and comparative statics. This paper studies dynamic models in which agents interact through a small number of functions of the population distribution, with particular emphasis on the scalar case. Such low-dimensional interactions naturally arise in a wide range of applications in economics and operations. The main contribution of this paper is to introduce iterative algorithms that leverage this structure and have provide global convergence guarantees for computing and learning MFE under mild assumptions. Unlike existing approaches, our algorithms do not require monotonicity or contraction properties. We also provide model-free algorithms that learn an approximate MFE from simulation using reinforcement learning methods, without requiring prior knowledge of payoff or transition functions. Beyond computation, we establish existence of stationary MFE for non-compact state spaces. For scalar interactions, we also derive analytical comparative statics without requiring monotonicity of the equilibrium mapping. We apply our methods to classical models of dynamic competition, including capacity competition; to heterogeneous-agent macroeconomic models; and to models motivated by online marketplaces and learning, including inventory competition, ridesharing, and social learning. The applications illustrate how changes in market parameters affect equilibrium outcomes and how the algorithms can be used for reliable counterfactual analysis.",
+      "abstract_cn": "平均场均衡（MFE）已成为大型动态博弈中一种计算上可处理的解概念。然而，由于非线性以及缺乏收缩性质，计算MFE仍然具有挑战性，限制了其在反事实分析和比较静态分析中的可靠性。本文研究代理人通过少数几个关于人口分布的函数进行交互的动态模型，特别侧重于标量情形。这种低维交互自然出现在经济学和运营领域的广泛应用中。本文的主要贡献是引入利用这种结构的迭代算法，并在温和假设下为计算和学习MFE提供全局收敛保证。与现有方法不同，我们的算法不需要单调性或收缩性质。我们还提供了无模型算法，使用强化学习方法从模拟中学习近似MFE，而不需要关于支付或转移函数的先验知识。除计算之外，我们还为非紧状态空间建立了平稳MFE的存在性。对于标量交互，我们还推导了解析比较静态，而不需要均衡映射的单调性。我们将我们的方法应用于动态竞争的经典模型，包括产能竞争；应用于异质性代理人宏观经济模型；以及应用于受在线市场和在线学习启发的模型，包括库存竞争、拼车和社会学习。这些应用说明了市场参数的变化如何影响均衡结果，以及这些算法如何用于可靠的反事实分析。",
+      "abstract_snippet_en": "Mean field equilibrium (MFE) has emerged as a computationally tractable solution concept for large dynamic games. However, computing MFE remains challenging due to nonlinearities and the absence of...",
+      "doi": "10.1016/j.jedc.2026.105441",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001867?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19794,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19794,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:31+00:00",
+        "source_hash": "a4d81e4b6c4bb724dc941f493821e4eb794438778c4138115a2d514487954b9e"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105439",
+      "sequence": 4,
+      "source_sequence": 4,
+      "article_type": "research-article",
+      "title_en": "A dynamic model of equilibrium with private information",
+      "title_cn": "私人信息下的均衡动态模型",
+      "authors": [
+        "Maxim Engers",
+        "Monica Hartmann",
+        "Steven Stern"
+      ],
+      "abstract_en": "This paper presents a finite-horizon, multiperiod, dynamic model of a durable goods market where owners have private information about product quality. We model product quality as changing stochastically over time and do not require monotonic depreciation. Purchase decisions depend on the endogenous quality distributions of the different types of goods for sale. The framework allows for multiple sources of nonstationarity such as changes in obsolescence and external supply over time. The market equilibrium is defined by prices, quantities, and the quality distributions of the different types of durable goods available for purchase. We use a fixed-point method to provide a formal proof of the existence of equilibrium. We discuss the challenges of computational applications and report a numerical implementation for a stylized 20-period discrete version of the model. Because we allow equilibrium to be nonstationary and quality to change non-monotonically, our framework can be extended to the housing market, the marriage market, and other markets where unobservable quality influences the product or relationship’s value over time.",
+      "abstract_cn": "本文提出了一个耐用品市场的有限期、多期动态模型，其中所有者对产品质量拥有私人信息。我们将产品质量建模为随时间随机变化，且不要求单调折旧。购买决策取决于待售不同类型商品的内生质量分布。该框架允许多种非平稳性来源，例如过时性和外部供给随时间的变化。市场均衡由价格、数量以及可供购买的不同类型耐用品的质量分布定义。我们使用不动点方法为均衡的存在性提供正式证明。我们讨论了计算应用的挑战，并报告了模型一个风格化的20期离散版本的数值实现。由于我们允许均衡是非平稳的且质量非单调变化，我们的框架可以扩展到住房市场、婚姻市场以及其他不可观测质量随时间影响产品或关系价值的市场。",
+      "abstract_snippet_en": "This paper presents a finite-horizon, multiperiod, dynamic model of a durable goods market where owners have private information about product quality. We model product quality as changing stochastically...",
+      "doi": "10.1016/j.jedc.2026.105439",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001843?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19793,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19793,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:32+00:00",
+        "source_hash": "14cf6fa376a25beec469769f6879418fd411aec2abe242c6030da68136d39a47"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105440",
+      "sequence": 5,
+      "source_sequence": 5,
+      "article_type": "research-article",
+      "title_en": "Optimal electricity consumption and storage under short-term renewable supply variability",
+      "title_cn": "短期可再生供应波动下的最优电力消费与储存",
+      "authors": [
+        "Martin Dhaussy",
+        "Nandeeta Neerunjun",
+        "Hubert Stahn"
+      ],
+      "abstract_en": "The expansion of intermittent renewable electricity increases supply variability and requires greater flexibility from consumers. This results in welfare losses for agents who are averse to fluctuations. Our model analyzes these welfare consequences by considering short-term and exogenous variability in renewable energy generation. We explore an optimal control problem that determines a welfare-maximizing electricity consumption path by controlling dispatchable energy and storage. This optimization problem identifies three scenarios: no active storage, abundant storage capacities and limited capacities. We then derive an overall consumer welfare function for alternative energy mixes. This allows us to assess the welfare effects of changing the energy mix. In particular, we consider the substitution of dispatchable fossil-fueled energy generation by renewable energy.",
+      "abstract_cn": "间歇性可再生电力的扩张增加了供应波动性，并要求消费者提供更大的灵活性。这给厌恶波动的主体带来了福利损失。我们的模型通过考虑可再生能源发电的短期和外生波动性来分析这些福利后果。我们探讨一个最优控制问题，通过控制可调度能源和储存来确定福利最大化的电力消费路径。该优化问题识别出三种情景：无主动储存、储存容量充足和容量有限。然后，我们推导出替代能源组合下的总体消费者福利函数。这使我们能够评估改变能源组合的福利效应。特别地，我们考虑用可再生能源替代可调度的化石燃料能源发电。",
+      "abstract_snippet_en": "The expansion of intermittent renewable electricity increases supply variability and requires greater flexibility from consumers. This results in welfare losses for agents who are averse to fluctuations....",
+      "doi": "10.1016/j.jedc.2026.105440",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001855?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19792,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19792,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:34+00:00",
+        "source_hash": "de34e5d4a5a09aafc8fa502374718ba7477c6de901a45158d807c70ef9747380"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105452",
+      "sequence": 6,
+      "source_sequence": 6,
+      "article_type": "research-article",
+      "title_en": "Cross-country heterogeneity in potential-GDP and NAIRU hysteresis: A Bayesian approach",
+      "title_cn": "潜在GDP与NAIRU迟滞的跨国异质性：一种贝叶斯方法",
+      "authors": [
+        "Julián Roa-Rozo"
+      ],
+      "abstract_en": "This paper extends the semi-structural New Keynesian framework to estimate the potential GDP hysteresis elasticity (η) and the NAIRU hysteresis elasticity (ηu) jointly, by Bayesian methods, for 30 economies. The cross-country averages are 0.46 for η and 0.40 for ηu, implying that 0.63 of a temporary demand shock remains in GDP after ten years. Regarding ηu, its cross-country variation is high (0.04 in Iceland and 0.73 in Portugal) and seems to be higher in economies with stricter employment protection laws and in economies whose monetary policy spent longer at its lower bound. Cross-country heterogeneity of η is smaller in statistical terms but economically material (0.25 in Korea and 0.71 in Spain), and none of the structural characteristics considered accounts for it. Allowing for positive hysteresis elasticities yields measured output gaps that are smaller and less persistent. Using the identified demand shocks, local projections show that employment and capital respond persistently to demand shocks while measured TFP does not, a pattern consistent with accumulation-based mechanisms rather than TFP channels. These findings imply that the costs of recessions and aggressive disinflation are substantially higher than conventional frameworks suggest.",
+      "abstract_cn": "本文扩展了半结构新凯恩斯框架，通过贝叶斯方法对30个经济体联合估计潜在GDP迟滞弹性（η）与NAIRU迟滞弹性（ηu）。跨国平均值η为0.46，ηu为0.40，这意味着暂时性需求冲击的0.63在十年后仍留在GDP中。关于ηu，其跨国差异很大（冰岛为0.04，葡萄牙为0.73），并且在就业保护法更严格的经济体以及货币政策在零下限停留更久的经济体中似乎更高。η的跨国异质性在统计意义上较小，但在经济意义上具有实质性（韩国为0.25，西班牙为0.71），且所考虑的结构特征均无法解释它。允许正的迟滞弹性会得到更小且持续性更低的测度产出缺口。利用识别出的需求冲击，局部投影显示就业和资本对需求冲击持续响应，而测度TFP则不响应，这一模式与基于积累的机制而非TFP渠道相一致。这些发现意味着衰退和激进反通胀的成本显著高于传统框架所暗示的水平。",
+      "abstract_snippet_en": "This paper extends the semi-structural New Keynesian framework to estimate the potential GDP hysteresis elasticity (η) and the NAIRU hysteresis elasticity (ηu) jointly, by Bayesian methods, for 30 economies....",
+      "doi": "10.1016/j.jedc.2026.105452",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001971?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19791,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19791,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:36+00:00",
+        "source_hash": "98235bc8ca31574b0bbe0f535f915bf004158f596466a2558f9b20722677c50d"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105444",
+      "sequence": 7,
+      "source_sequence": 7,
+      "article_type": "research-article",
+      "title_en": "Estimation of agent-based models using the Wasserstein distance",
+      "title_cn": "使用Wasserstein距离估计基于主体的模型",
+      "authors": [
+        "Sebastiano Manzan",
+        "Lulu Wang"
+      ],
+      "abstract_en": "We propose a Simulated Minimum Distance (SMD) estimator based on the Wasserstein distance for estimating parameters in economic models with intractable likelihoods, such as Agent-Based Models (ABM). This approach avoids the need for complex likelihood approximations and is robust even when model and data distributions have non-overlapping support. Simulating the two- and three-type Brock and Hommes (1998) asset pricing model, we show that the estimator is more accurate than a likelihood-based Bayesian benchmark, in particular in the estimation of the behavioral parameters. We conclude with an empirical application of the Brock and Hommes (BH) model to S&P 500 data. Overall, the Simulated Wasserstein Minimum Distance Estimator (SWMDE) offers a flexible and computationally efficient tool for structural estimation in models where likelihood-based inference is infeasible or unreliable.",
+      "abstract_cn": "我们提出了一种基于Wasserstein距离的模拟最小距离（SMD）估计量，用于估计具有难以处理似然函数的经济模型（如基于主体的模型（ABM））中的参数。该方法避免了复杂似然近似的需要，并且即使模型分布与数据分布的支持集不重叠也具有稳健性。通过模拟两类和三类Brock和Hommes（1998）资产定价模型，我们表明该估计量比基于似然的贝叶斯基准更准确，特别是在行为参数的估计中。我们以将Brock和Hommes（BH）模型应用于S&P 500数据的实证应用作为结论。总体而言，模拟Wasserstein最小距离估计量（SWMDE）为在基于似然的推断不可行或不可靠的模型中进行结构估计提供了一种灵活且计算高效的工具。",
+      "abstract_snippet_en": "We propose a Simulated Minimum Distance (SMD) estimator based on the Wasserstein distance for estimating parameters in economic models with intractable likelihoods, such as Agent-Based Models (ABM)....",
+      "doi": "10.1016/j.jedc.2026.105444",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001892?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19790,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19790,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:37+00:00",
+        "source_hash": "cd74756b9be85796fc82a1a8c0591c0106f2e3e65128750902ebdfe27af5faef"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105458",
+      "sequence": 8,
+      "source_sequence": 8,
+      "article_type": "research-article",
+      "title_en": "Macro-financial impact of stablecoin’s demand for treasuries",
+      "title_cn": "稳定币对国债需求产生的宏观金融影响",
+      "authors": [
+        "Sang Rae Kim"
+      ],
+      "abstract_en": "This paper examines how reserve-backed stablecoins influence Treasury markets and financial intermediation. Using high-frequency Ethereum blockchain data matched to intraday returns on the BIL ETF that tracks short-term U.S. Treasuries, I show that large Tether issuances are followed by an increase in BIL prices in the following hour, reflecting a combination of forward-looking market expectations of sustained Treasury demand and Tether’s reserve deployment into short-term Treasuries. A complementary daily frequency analysis corroborates this pattern. A quantitative macro-finance model with capital-constrained banks and stablecoin issuers embeds this Treasury demand channel and reveals nonlinear amplification as the sector expands, highlighting how stablecoin growth can reshape safe asset pricing, bank balance sheets, and financial stability.",
+      "abstract_cn": "本文考察以储备资产支持的稳定币如何影响国债市场与金融中介。利用与追踪短期美国国债的BIL ETF日内收益率相匹配的以太坊区块链高频数据，我表明，大规模的Tether发行之后，BIL价格在随后一小时内上升，这反映了市场对持续国债需求的前瞻性预期与Tether将储备资产配置于短期国债这两者的共同作用。一项互补的日频分析印证了这一模式。一个包含受资本约束的银行与稳定币发行方的定量宏观金融模型嵌入了这一国债需求渠道，并揭示出随着该部门扩张而出现的非线性放大效应，凸显出稳定币的增长如何能够重塑安全资产定价、银行资产负债表与金融稳定。",
+      "abstract_snippet_en": "This paper examines how reserve-backed stablecoins influence Treasury markets and financial intermediation. Using high-frequency Ethereum blockchain data matched to intraday returns on the BIL ETF that...",
+      "doi": "10.1016/j.jedc.2026.105458",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926002034?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19789,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19789,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:40+00:00",
+        "source_hash": "a27b81bc910c1efccbe4832225d8595f5dedb946709fd029045c1f834e8f8ef3"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105460",
+      "sequence": 9,
+      "source_sequence": 9,
+      "article_type": "research-article",
+      "title_en": "Blocking the blockers? Defensive investment and aggregate productivity",
+      "title_cn": "阻挡阻挡者？防御性投资与总量生产率",
+      "authors": [
+        "Iacopo Varotto"
+      ],
+      "abstract_en": "I study the effect of firms’ defensive investment on aggregate total factor productivity (TFP) in a dynamic general-equilibrium model with heterogeneous firms, where incumbents can invest to deter both imitation and entry, while entrants either enter existing product markets or lead entirely new ones. I derive a decomposition of aggregate TFP into allocative and net technical efficiency, the latter capturing average firm-level productivity and variety. I calibrate the model to U.S. Compustat data to match the joint relationships between intangible investment, firm productivity, market share, and firm size. I find that defensive investment reduces aggregate TFP by 4 percent, primarily by lowering firm-level productivity, and that higher product variety partially offsets the loss—absent which the TFP cost would double. Firm-level evidence supports the model’s predictions.",
+      "abstract_cn": "我在一个包含异质性企业的动态一般均衡模型中研究企业防御性投资对总量全要素生产率（TFP）的影响，其中在位企业可以通过投资来阻止模仿和进入，而进入者要么进入现有产品市场，要么引领全新的产品市场。我推导出将总量TFP分解为配置效率和净技术效率的方法，后者捕捉企业层面的平均生产率和产品种类。我校准模型以匹配美国Compustat数据中无形资产投资、企业生产率、市场份额和企业规模之间的联合关系。我发现防御性投资使总量TFP降低4%，主要通过降低企业层面生产率实现，而更高的产品种类部分抵消了这一损失——若没有这种抵消，TFP成本将翻倍。企业层面的证据支持模型的预测。",
+      "abstract_snippet_en": "I study the effect of firms’ defensive investment on aggregate total factor productivity (TFP) in a dynamic general-equilibrium model with heterogeneous firms, where incumbents can invest to deter both...",
+      "doi": "10.1016/j.jedc.2026.105460",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926002058?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19788,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19788,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:42+00:00",
+        "source_hash": "a6a1f9d3f75796dc0c33c1ed438eca5716cc9f604b2804bff261225db7b11392"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105461",
+      "sequence": 10,
+      "source_sequence": 10,
+      "article_type": "research-article",
+      "title_en": "Drifting STAR: A time-varying nonlinear real exchange rate analysis",
+      "title_cn": "漂移的STAR：时变非线性实际汇率分析",
+      "authors": [
+        "Efthymios Pavlidis",
+        "Nicos Pavlidis"
+      ],
+      "abstract_en": "Nonlinear real exchange rate models are typically based on the assumption of time-invariant market frictions. In this paper, we propose a time-varying-parameter smooth transition autoregressive model that facilitates inference on the evolution of market frictions and exchange rate volatility. Using a long-span monthly dataset on the dollar–sterling real exchange rate that covers more than two centuries, we estimate the model in a fully Bayesian framework via Hamiltonian Monte Carlo. Our results provide evidence of long swings in the degree of market frictions over time. Furthermore, we show that real exchange rate volatility has exhibited large and persistent movements. These movements can be partially attributed to changes in the exchange rate regime. A generalized impulse response analysis indicates that the speed of real exchange rate adjustment to shocks varies substantially across historical periods. In a complementary exercise, we apply the model to dollar–sterling deviations from mint parity during the Classical Gold Standard and provide evidence of substantial time variation in market integration.",
+      "abstract_cn": "非线性实际汇率模型通常基于市场摩擦时不变的假设。本文提出一个时变参数平滑转换自回归模型，便于对市场摩擦和汇率波动的演变进行推断。使用覆盖两个多世纪的美元-英镑实际汇率长跨度月度数据集，我们在完全贝叶斯框架下通过哈密顿蒙特卡洛估计模型。我们的结果提供了市场摩擦程度随时间长期波动的证据。此外，我们表明实际汇率波动表现出大幅且持续的运动。这些运动可部分归因于汇率制度的变化。广义脉冲响应分析表明，实际汇率对冲击的调整速度在不同历史时期差异显著。在一项补充练习中，我们将该模型应用于古典金本位期间美元-英镑对铸币平价的偏离，并提供了市场一体化存在显著时变的证据。",
+      "abstract_snippet_en": "Nonlinear real exchange rate models are typically based on the assumption of time-invariant market frictions. In this paper, we propose a time-varying-parameter smooth transition autoregressive model...",
+      "doi": "10.1016/j.jedc.2026.105461",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S016518892600206X?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19787,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19787,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:44+00:00",
+        "source_hash": "da483521f79d436e0e7f4ceb42fc20266d03b6badeb78b7f33d9d83a8d3e264c"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105462",
+      "sequence": 11,
+      "source_sequence": 11,
+      "article_type": "research-article",
+      "title_en": "Solution method of a macroeconomic model with rational expectations",
+      "title_cn": "一个具有理性预期的宏观经济模型的解法",
+      "authors": [
+        "Jean-Pierre Laffargue"
+      ],
+      "abstract_en": "The simulation of a model with rational expectations requires the solution of a system of difference equations with initial and terminal conditions over an infinite time period. This paper first considers the linear case and investigates the kind of errors which result from the substitution of a finite horizon to the infinite one. The results which are found are applied to the evaluation of the various methods of choice of this horizon and the terminal conditions which are related to it, when the model is nonlinear. Then the paper gives a short review of the methods of simulation which are currently used in macroeconomics. Finally it presents a method of relaxation which has not been used yet in economics: this method rests upon the algorithm of Newton–Raphson and the triangulation of a large matrix by Gauss’ elimination.",
+      "abstract_cn": "对一个具有理性预期的模型进行模拟，需要在无限时间区间上求解一个带有初始条件和终端条件的差分方程组。本文首先考虑线性情形，并考察用有限期界替代无限期界所产生的误差类型。当模型为非线性时，所得结果被应用于评估各种选择该期界的方法以及与之相关的终端条件。然后，本文简要评述了宏观经济学中目前使用的模拟方法。最后，本文提出了一种在经济学中尚未使用过的松弛法：该方法基于Newton–Raphson算法以及通过Gauss消元法对大矩阵进行的三角化。",
+      "abstract_snippet_en": "•Derives explicit error bounds when the infinite horizon is truncated to a finite one.•Reviews shooting and Gauss–Seidel relaxation methods for rational-expectations models.•Introduces a Newton–Raphson...",
+      "doi": "10.1016/j.jedc.2026.105462",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926002071?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19786,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19786,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:45+00:00",
+        "source_hash": "92d2bcf336b990fdf62fa0dd27cf2c39f26dfc2874da60aac37b62e01ec91d5a"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105465",
+      "sequence": 12,
+      "source_sequence": 12,
+      "article_type": "research-article",
+      "title_en": "US monetary policy, exchange rates, and delayed portfolio adjustments",
+      "title_cn": "美国货币政策、汇率与滞后的投资组合调整",
+      "authors": [
+        "Sangyup Choi",
+        "Jongho Park",
+        "Kwangyong Park"
+      ],
+      "abstract_en": "What accounts for cross-country heterogeneity in exchange-rate responses to U.S. monetary policy shocks? Using daily data around Federal Open Market Committee (FOMC) announcements for 34 countries from 2001 to 2019, we show that countries with deeper financial markets, measured by foreign portfolio investment liabilities relative to GDP, experience larger short-run currency depreciations following contractionary U.S. monetary policy shocks. This amplification is substantially stronger for forward-guidance shocks than for contemporaneous target-rate surprises. The finding is broadly robust to alternative measures of financial depth and controls for potential confounding factors. In a parsimonious portfolio-adjustment model, greater market depth lowers rebalancing costs, thereby increasing the weight placed on expected future interest-rate differentials and amplifying forward-looking shocks more strongly. A quantitative model–data comparison shows that this mechanism generates a substantial share of the observed asymmetry.",
+      "abstract_cn": "如何解释汇率对美国货币政策冲击的跨国异质性反应？使用34个国家在2001至2019年联邦公开市场委员会（FOMC）公告前后的日度数据，我们发现，以外国证券投资负债相对于GDP衡量的金融市场更深的国家，在美国紧缩性货币政策冲击后经历更大的短期货币贬值。这种放大效应对于前瞻性指引冲击而言，显著强于对同期目标利率意外。该发现在金融深度的替代度量以及潜在混杂因素的控制下总体稳健。在一个简约的投资组合调整模型中，更大的市场深度降低了再平衡成本，从而增加了对预期未来利差所赋予的权重，并更强烈地放大前瞻性冲击。定量模型与数据的比较表明，这一机制解释了所观察到的非对称性的相当大一部分。",
+      "abstract_snippet_en": "What accounts for cross-country heterogeneity in exchange-rate responses to U.S. monetary policy shocks? Using daily data around Federal Open Market Committee (FOMC) announcements for 34 countries from...",
+      "doi": "10.1016/j.jedc.2026.105465",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926002095?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19785,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19785,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:48+00:00",
+        "source_hash": "1926da052375a174a3286878dc89cc2092e34ebc09b617870501b784d1eeadc7"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    }
+  ],
+  "quality": {
+    "roster_match": true,
+    "order_preserved": true,
+    "roster_transport": "sciencedirect-rss",
+    "roster_authority": "publisher-rss",
+    "roster_match_scope": "rss-volume-items",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01651889",
+    "official_item_count": 12,
+    "publishable_item_count": 12,
+    "excluded_item_count": 0,
+    "excluded_items": [],
+    "doi_complete": 12,
+    "authors_complete": 12,
+    "abstract_en_complete": 12,
+    "translation_complete": 12,
+    "duplicate_count": 0,
+    "flags": [
+      "publisher_html_blocked_sciencedirect_rss_fallback",
+      "publisher_rss_reverse_order_normalized",
+      "official_order_unverified"
+    ],
+    "content_counts": {
+      "official_items": 12,
+      "observed_items": 12,
+      "publishable_items": 12,
+      "research_articles": 12,
+      "comments": 0,
+      "short_communications": 0,
+      "corrections": 0,
+      "editorial_material": 0,
+      "front_matter": 0,
+      "other_excluded": 0,
+      "catalog_content_items": 12
+    }
+  },
+  "content_counts": {
+    "official_items": 12,
+    "observed_items": 12,
+    "publishable_items": 12,
+    "research_articles": 12,
+    "comments": 0,
+    "short_communications": 0,
+    "corrections": 0,
+    "editorial_material": 0,
+    "front_matter": 0,
+    "other_excluded": 0,
+    "catalog_content_items": 12
+  },
+  "content_status": "complete",
+  "source_status": "publisher_verified",
+  "publication_state": "ready"
+}

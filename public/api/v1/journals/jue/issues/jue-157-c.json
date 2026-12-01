@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "jue-157-c",
+  "journal_id": "jue",
+  "journal_name": "Journal of Urban Economics",
+  "volume": "157",
+  "issue": "C",
+  "issue_label": "Vol. 157",
+  "publication_date": "January 2027",
+  "source_url": "https://www.sciencedirect.com/journal/journal-of-urban-economics/vol/157/suppl/C",
+  "retrieved_at": "2026-12-01T16:13:48+00:00",
+  "expected_article_count": 1,
+  "research_article_count": 1,
+  "status": "incomplete",
+  "development_sample": false,
+  "articles": [
+    {
+      "paper_id": "doi:10.1016/j.jue.2026.103926",
+      "sequence": 1,
+      "source_sequence": 1,
+      "article_type": "research-article",
+      "title_en": "Trickle-down housing economics",
+      "title_cn": "涓滴式住房经济学",
+      "authors": [
+        "Charles G. Nathanson"
+      ],
+      "abstract_en": "I develop and estimate a quantitative assignment model of a metropolitan housing market with connected quality segments and migration into and out of the metro. I discipline the model using new measures of house prices and housing stocks by initial quality segment across U.S. metros from 2000 to 2019. I use the model to study housing-supply counterfactuals in Los Angeles. Increasing Los Angeles’s housing stock to match growth in a comparison group of other metros lowers prices in Los Angeles throughout the quality distribution, even in low-quality segments that receive no new housing. Migration curtails this trickle-down mechanism, and supply added closer to the bottom generates much larger price reductions at the bottom than supply added higher up.",
+      "abstract_cn": "我构建并估计了一个大都市住房市场的定量分配模型，该市场具有相互关联的质量细分市场以及进出该都市的迁移。我使用2000至2019期间美国各都市按初始质量细分市场划分的房价和住房存量的新测度来约束模型。我利用该模型研究洛杉矶的住房供给反事实。将洛杉矶的住房存量增加至与其他都市对照组增长相匹配的水平，会降低洛杉矶整个质量分布上的价格，即使在未获得新增住房的低质量细分市场也是如此。迁移削弱了这一涓滴机制，而更靠近底部的供给增加在底部产生的价格下降远大于在较高位置增加供给。",
+      "abstract_snippet_en": "I develop and estimate a quantitative assignment model of a metropolitan housing market with connected quality segments and migration into and out of the metro. I discipline the model using new measures...",
+      "doi": "10.1016/j.jue.2026.103926",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0094119026000975?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-urban-economics/vol/157/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00941190",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19977,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19977,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:13:50+00:00",
+        "source_hash": "adb36f87cb5644842e9d6bae1f4d274b7debb781693fa69355b1d22edafa95ef"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    }
+  ],
+  "quality": {
+    "roster_match": true,
+    "order_preserved": true,
+    "roster_transport": "sciencedirect-rss",
+    "roster_authority": "publisher-rss",
+    "roster_match_scope": "rss-volume-items",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/00941190",
+    "official_item_count": 1,
+    "publishable_item_count": 1,
+    "excluded_item_count": 0,
+    "excluded_items": [],
+    "doi_complete": 1,
+    "authors_complete": 1,
+    "abstract_en_complete": 1,
+    "translation_complete": 1,
+    "duplicate_count": 0,
+    "flags": [
+      "publisher_html_blocked_sciencedirect_rss_fallback",
+      "publisher_rss_reverse_order_normalized",
+      "official_order_unverified"
+    ],
+    "content_counts": {
+      "official_items": 1,
+      "observed_items": 1,
+      "publishable_items": 1,
+      "research_articles": 1,
+      "comments": 0,
+      "short_communications": 0,
+      "corrections": 0,
+      "editorial_material": 0,
+      "front_matter": 0,
+      "other_excluded": 0,
+      "catalog_content_items": 1
+    }
+  },
+  "content_counts": {
+    "official_items": 1,
+    "observed_items": 1,
+    "publishable_items": 1,
+    "research_articles": 1,
+    "comments": 0,
+    "short_communications": 0,
+    "corrections": 0,
+    "editorial_material": 0,
+    "front_matter": 0,
+    "other_excluded": 0,
+    "catalog_content_items": 1
+  },
+  "content_status": "complete",
+  "source_status": "publisher_verified",
+  "publication_state": "ready"
+}

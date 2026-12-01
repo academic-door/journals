@@ -1,40 +1,103 @@
 {
   "schema_version": "1.0",
-  "issue_id": "jeem-140-c",
+  "issue_id": "jeem-141-c",
   "journal_id": "jeem",
   "journal_name": "Journal of Environmental Economics and Management",
-  "volume": "140",
+  "volume": "141",
   "issue": "C",
-  "issue_label": "Vol. 140",
-  "publication_date": "September 2026",
-  "source_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
-  "retrieved_at": "2026-10-19T12:10:23+00:00",
-  "expected_article_count": 9,
-  "research_article_count": 9,
+  "issue_label": "Vol. 141",
+  "publication_date": "January 2027",
+  "source_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+  "retrieved_at": "2026-12-01T16:11:27+00:00",
+  "expected_article_count": 23,
+  "research_article_count": 23,
   "status": "incomplete",
   "development_sample": false,
   "articles": [
     {
-      "paper_id": "doi:10.1016/j.jeem.2026.103397",
+      "paper_id": "doi:10.1016/j.jeem.2026.103416",
       "sequence": 1,
+      "source_sequence": 1,
+      "article_type": "research-article",
+      "title_en": "Local charger availability and electric vehicle adoption: Evidence from Norway",
+      "title_cn": "本地充电桩可用性与电动汽车采用：来自挪威的证据",
+      "authors": [
+        "Costanza Cincotta",
+        "Øyvind Thomassen"
+      ],
+      "abstract_en": "We examine the effect of local public charging infrastructure on electric vehicle (EV) adoption using microdata from Norway between 2010 and 2023. We use 1.85 million new car registrations, geocoded to buyers’ residences and matched to nearby charging stations, along with individual- and neighbourhood-level controls and fixed effects, to estimate the causal impact of local charger availability. We find statistically significant, but economically negligible effects: doubling charger density in 2023 increases the probability of EV adoption by less than 1 percentage point. Of the (74 percentage-point) increase in the EV share in new registrations from 2016 to 2023, less than one percentage point is explained by new publicly available chargers. Effects are heterogeneous, and largely driven by car buyers living in multi-dwelling housing, and those residing in large urban areas.",
+      "abstract_cn": "我们使用挪威2010至2023期间的微观数据，考察本地公共充电基础设施对电动汽车（EV）采用的影响。我们使用1.85百万辆新车注册数据，将其地理编码至购车者住所并与附近充电站匹配，结合个体层面和邻里层面的控制变量及固定效应，估计本地充电桩可用性的因果影响。我们发现统计显著但经济上可忽略的效应：在2023年将充电桩密度翻倍，使EV采用概率提高不到1个百分点。在2016至2023期间新车注册中EV份额（74个百分点）的增长中，不到一个百分点可由新增公共可用充电桩解释。效应具有异质性，且主要由居住在多户住房的购车者以及居住在大城市地区的购车者驱动。",
+      "abstract_snippet_en": "We examine the effect of local public charging infrastructure on electric vehicle (EV) adoption using microdata from Norway between 2010 and 2023. We use 1.85 million new car registrations, geocoded...",
+      "doi": "10.1016/j.jeem.2026.103416",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001361?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 20000,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 20000,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:11:29+00:00",
+        "source_hash": "0daf937cf7bfd4b24309fa4fdb8a571eb828ec6f55f72998bcebf451fc0deb56"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103414",
+      "sequence": 2,
       "source_sequence": 2,
       "article_type": "research-article",
-      "title_en": "Competition between green and blue hydrogen and indirect network effects",
-      "title_cn": "绿氢和蓝氢之间的竞争和间接网络效应",
+      "title_en": "Beyond the early era of EVs: Evidence from the staggered rollout of the HOV lane network in California",
+      "title_cn": "超越电动汽车早期时代：来自加利福尼亚州HOV车道网络交错推广的证据",
       "authors": [
-        "Kine Josefine Aurland-Bredesen",
-        "Rolf Golombek",
-        "Mads Greaker"
+        "Eric Avis",
+        "Jing Li",
+        "Katalin Springel"
       ],
-      "abstract_en": "Whereas hydrogen is currently a marginal energy carrier, the aim of the EU is to trigger low-carbon hydrogen production that covers around 10 percent of EU's energy needs by 2050. If this comes true, it will be an energy revolution. We study competition between green and blue hydrogen using an extended Salop model that encompasses the value chains for hydrogen and CCS. For blue hydrogen, we distinguish between exports of blue hydrogen—natural gas is converted into hydrogen close to the extraction site of natural gas and hydrogen is then transported over a long distance to the hydrogen consumers—and local production of blue hydrogen—natural gas is exported over a long distance and then converted into hydrogen near the hydrogen consumers. We find that mark-ups are highest in the case of exports of blue hydrogen production, which implies that total production of hydrogen, supply of blue hydrogen, and share of plants investing in carbon capture facilities are lower in the case of exports of blue hydrogen than in the case of local production of blue hydrogen. We provide numerical simulations of the alternative market outcomes and the corresponding first-best outcomes and identify policy instruments that should be used to sustain the first-best social outcomes in the cases of exports of blue hydrogen and local production of blue hydrogen.",
-      "abstract_cn": "鉴于氢目前是一种边际能源载体，欧盟的目标是在10%之前启动低碳氢生产，满足欧盟能源需求的2050左右。如果这成为现实，这将是一场能源革命。我们使用涵盖氢和 CCS 价值链的扩展 Salop 模型研究绿氢和蓝氢之间的竞争。对于蓝氢，我们区分出口蓝氢——天然气在靠近天然气提取地点转化为氢气，然后远距离运输到氢消费者；本地生产蓝氢——天然气长距离出口，然后在氢消费者附近转化为氢气。我们发现，出口蓝氢生产的加价最高，这意味着出口蓝氢的氢总产量、蓝氢供应量以及投资碳捕获设施的工厂比例低于本地生产蓝氢。我们提供了替代市场结果和相应的最佳结果的数值模拟，并确定了在出口蓝氢和本地生产蓝氢的情况下用于维持最佳社会结果的政策工具。",
-      "abstract_snippet_en": "Whereas hydrogen is currently a marginal energy carrier, the aim of the EU is to trigger low-carbon hydrogen production that covers around 10 percent of EU's energy needs by 2050. If this comes true,...",
-      "doi": "10.1016/j.jeem.2026.103397",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001178?dgcid=rss_sd_all",
-      "publication_date": "September 2026",
+      "abstract_en": "Local policies like high-occupancy vehicle (HOV) lane exemptions play an important role in encouraging electric vehicle (EV) adoption, a key component of climate programs. Using tract-level vehicle registrations and detailed data on HOV lane openings from 2012 to 2024, we study the causal effect of HOV policies on EV adoption in California. We find that HOV exemptions significantly increased EV uptake, with effects that were stronger in later years as EV technology and markets advanced. The impact is also greater in more congested areas with longer commutes and concentrated in higher-income tracts, highlighting both the effectiveness and distributional implications of HOV incentives.",
+      "abstract_cn": "高乘载车辆（HOV）车道豁免等地方政策在鼓励电动汽车（EV）采用方面发挥着重要作用，而电动汽车采用是气候项目的关键组成部分。利用普查区级车辆注册数据以及2012至2024年HOV车道开通的详细数据，我们研究了HOV政策对加利福尼亚州电动汽车采用的因果效应。我们发现，HOV豁免显著提高了电动汽车采用率，且随着电动汽车技术和市场的进步，其效应在后期年份更强。该影响在通勤时间更长、更拥堵的地区也更大，并集中于高收入普查区，凸显了HOV激励的有效性和分配含义。",
+      "abstract_snippet_en": "Local policies like high-occupancy vehicle (HOV) lane exemptions play an important role in encouraging electric vehicle (EV) adoption, a key component of climate programs. Using tract-level vehicle...",
+      "doi": "10.1016/j.jeem.2026.103414",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001348?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
-        "roster": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
         "abstract_lookup": {
@@ -46,33 +109,31 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 19956,
-                "resets_at": "2026-10-22T08:15:06+00:00",
+                "remaining": 19999,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 19956,
-            "resets_at": "2026-10-22T08:15:06+00:00",
+            "remaining": 19999,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
-        "elsevier": "https://api.elsevier.com/content/metadata/article",
-        "openalex": "https://api.openalex.org/works/https://doi.org/10.1016/j.jeem.2026.103397"
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
       },
       "translation": {
         "status": "complete",
-        "provider": "google-translate",
+        "provider": "deepseek",
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
-        "model": "gtx-en-zh-CN",
-        "translated_at": "2026-08-04T17:37:08+00:00",
-        "source_hash": "a19771afb49c47fdcec367dae24af191e45ba5e3335d46af5fd3c3d5e39b1d67"
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:11:31+00:00",
+        "source_hash": "f8ef5a17bda39bc211cadd9282966438d3426273955ed9c6d207c97c19408124"
       },
       "quality_flags": [],
-      "publisher_article_type": "research article",
       "china_relevance": {
         "status": "no",
         "evidence": "no substantive China signal",
@@ -81,25 +142,26 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jeem.2026.103401",
-      "sequence": 2,
+      "paper_id": "doi:10.1016/j.jeem.2026.103415",
+      "sequence": 3,
       "source_sequence": 3,
       "article_type": "research-article",
-      "title_en": "Testing for spillovers in resource conservation: Evidence from a natural field experiment",
-      "title_cn": "测试资源保护的溢出效应：来自自然现场实验的证据",
+      "title_en": "Window-dressing in environmental regulation: Short-term incentives and temporary abatement",
+      "title_cn": "",
       "authors": [
-        "Lorenz Goette",
-        "Zhi Hao Lim"
+        "Zhengwen Liu",
+        "Hong Ma",
+        "Fangrui Zhang"
       ],
-      "abstract_en": "This paper studies whether behavioral interventions designed to promote resource conservation in one domain generate spillovers in another. Using a natural field experiment involving over 2000 residents, we identify the direct and spillover effects of real-time feedback and social comparisons on water and energy consumption. We implement three interventions: two targeting shower use and one targeting air-conditioning use. We find significant reductions in shower use from both water-saving interventions, but no direct effect of the energy-saving intervention on air-conditioning use. For spillovers, we estimate precise null effects of water-saving interventions on air-conditioning use, and of the energy-saving intervention on shower use.",
-      "abstract_cn": "本文研究了旨在促进一个领域资源保护的行为干预措施是否会在另一个领域产生溢出效应。通过对2000多名居民进行的自然现场实验，我们确定了实时反馈和社会比较对水和能源消耗的直接和溢出效应。我们实施三项干预措施：两项针对淋浴的使用，一项针对空调的使用。我们发现，两种节水干预措施都显着减少了淋浴的使用，但节能干预措施对空调的使用没有直接影响。对于溢出效应，我们精确估计了节水干预措施对空调使用的零效应，以及节能干预措施对淋浴使用的零效应。",
-      "abstract_snippet_en": "This paper studies whether behavioral interventions designed to promote resource conservation in one domain generate spillovers in another. Using a natural field experiment involving over 2000 residents,...",
-      "doi": "10.1016/j.jeem.2026.103401",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S009506962600121X?dgcid=rss_sd_all",
-      "publication_date": "September 2026",
+      "abstract_en": "We study how short-term political incentives affect firms’ compliance with environmental regulation. In China, city mayors face a sharp drop in promotion probability after age 57, creating a transitory enforcement window. Using a regression discontinuity design, we find that firms governed by promotion-eligible mayors reduce sulfur dioxide (SO2) emissions substantially more than under the same mayors after the threshold. These reductions are concentrated among firms without end-of-pipe abatement equipment and are driven by temporary cuts in operating hours and output rather than technological upgrades. We further document that government subsidies increase during the promotion window and are disproportionately directed to unequipped firms that curtail production, consistent with coordinated short-run compliance. A back-of-the-envelope calculation suggests that these transitory incentives account for 5.2% of the national SO2 decline during the Eleventh Five-Year Plan, but at a cost of 0.9% of total industrial output. We develop a dynamic model of firm compliance showing that such short-lived incentives induce inefficient output-based responses. Our findings highlight the limits of episodic regulatory pressure.",
+      "abstract_cn": "",
+      "abstract_snippet_en": "We study how short-term political incentives affect firms’ compliance with environmental regulation. In China, city mayors face a sharp drop in promotion probability after age 57, creating a transitory...",
+      "doi": "10.1016/j.jeem.2026.103415",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S009506962600135X?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
-        "roster": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
         "abstract_lookup": {
@@ -111,62 +173,62 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 19955,
-                "resets_at": "2026-10-22T08:15:06+00:00",
+                "remaining": 19998,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 19955,
-            "resets_at": "2026-10-22T08:15:06+00:00",
+            "remaining": 19998,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
-        "elsevier": "https://api.elsevier.com/content/metadata/article",
-        "openalex": "https://api.openalex.org/works/https://doi.org/10.1016/j.jeem.2026.103401",
-        "semantic_scholar": "https://www.semanticscholar.org/paper/062017d6456c66af04437e0a877960f01443997f"
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
       },
       "translation": {
-        "status": "complete",
-        "provider": "google-translate",
-        "prompt_version": "academic-door-abstract-zh-v2",
-        "glossary_version": "1",
-        "model": "gtx-en-zh-CN",
-        "translated_at": "2026-08-03T10:35:20+00:00",
-        "source_hash": "bef07ca826c461ac113c7f2cdee55909ad7e6c8298cc8d20a88d6b6d8483e1bd"
+        "status": "pending",
+        "provider": "",
+        "prompt_version": "",
+        "glossary_version": "1"
       },
-      "quality_flags": [],
-      "publisher_article_type": "research article",
+      "quality_flags": [
+        "title_cn_missing",
+        "abstract_cn_missing"
+      ],
       "china_relevance": {
-        "status": "no",
-        "evidence": "no substantive China signal",
-        "matched_terms": [],
+        "status": "yes",
+        "evidence": "abstract",
+        "matched_terms": [
+          "In China"
+        ],
         "source": "academic-door-rules-v1"
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jeem.2026.103409",
-      "sequence": 3,
+      "paper_id": "doi:10.1016/j.jeem.2026.103426",
+      "sequence": 4,
       "source_sequence": 4,
       "article_type": "research-article",
-      "title_en": "The regional economic impact of weather shocks: Evidence from Portugal",
-      "title_cn": "天气冲击对区域经济的影响：来自葡萄牙的证据",
+      "title_en": "Political patronage, rent-extraction, and social costs: Evidence from China's environmental cleanup",
+      "title_cn": "政治庇护、租金抽取与社会成本：来自中国环境清理的证据",
       "authors": [
-        "Dhruv Akshay Pandit",
-        "Paulo M.M. Rodrigues",
-        "João Seixo"
+        "Cong Zhang",
+        "Ming Li",
+        "Fubing Su",
+        "Ran Tao"
       ],
-      "abstract_en": "Weather extremes shape short-run economic activity through both market and nonmarket channels, yet evidence on local consumer-side activity remains limited. Using a municipality-level panel of Portuguese data (2010–2021), we estimate panel VAR and local-projection responses to weather shocks of point-of-sale purchases (a measure of merchant-location transaction activity, not resident household consumption), together with unemployment and house prices. Our central methodological finding is that hourly rather than daily measurement of rainfall variability raises the estimated semi-elasticities by an order of magnitude, suggesting that the existing climate-economy literature systematically understates the importance of high-intensity rainfall. Substantively, the local-projection responses indicate that hourly rainfall volatility raises purchases on impact and reverses the following quarter, consistent with intertemporal reallocation; temperature variability generates a sharp positive impact effect followed by a contraction; and high fire-danger days raise contemporaneous purchases. Unemployment and house prices follow the same patterns more weakly. Regional heterogeneity is substantial, with the Lisbon Metropolitan Area and the Algarve sometimes displaying effects opposite in sign to those in the North.",
-      "abstract_cn": "极端天气通过市场和非市场渠道影响短期经济活动，但有关当地消费者活动的证据仍然有限。使用葡萄牙的市级面板数据（2010-2021），我们估计面板VAR和当地预测对销售点购买的天气冲击（衡量商家所在地交易活动，而不是居民家庭消费）的反应，以及失业率和房价。我们的主要方法论发现是，每小时而不是每天测量降雨变化将估计的半弹性提高了一个数量级，这表明现有的气候经济文献系统地低估了高强度降雨的重要性。从本质上讲，当地预测响应表明，每小时降雨量波动会增加购买量，并在下个季度出现逆转，这与跨期重新分配一致；温度变化会产生剧烈的积极影响，随后出现收缩；火灾危险高的日子会增加同期购买量。失业率和房价遵循同样的模式，但表现更为疲软。区域异质性很大，里斯本大都市区和阿尔加维有时会表现出与北部相反的效果。",
-      "abstract_snippet_en": "Weather extremes shape short-run economic activity through both market and nonmarket channels, yet evidence on local consumer-side activity remains limited. Using a municipality-level panel of Portuguese...",
-      "doi": "10.1016/j.jeem.2026.103409",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001294?dgcid=rss_sd_all",
-      "publication_date": "September 2026",
+      "abstract_en": "This paper investigates how informal political patronage subverts environmental regulation and local economic performance in China. We demonstrate that patronage provides local officials with political insurance, enabling them to safely shield polluting firms from top-down enforcement. Contrary to the promotion tournament hypothesis, this forbearance does not drive GDP growth. Instead, it is sustained through localized rent extraction. Utilizing firm-level data and shocks induced by provincial party secretary turnover, we find that connected officials extract a political tax, measured via perk expenditures, from both polluting and non-polluting enterprises. This systemic extortion generates broad negative spillovers: while shielding incumbent polluters, patronage crowds out productive investment and deters clean market entrants, ultimately degrading both environmental outcomes and the regional business environment.",
+      "abstract_cn": "本文研究非正式政治庇护如何颠覆中国的环境监管与地方经济表现。我们证明，庇护为地方官员提供了政治保险，使他们能够安全地保护污染企业免受自上而下的执法。与晋升锦标赛假说相反，这种纵容并不推动GDP增长。相反，它通过地方化的租金抽取得以维持。利用企业层面数据以及省级党委书记更替所引发的冲击，我们发现，有关系的官员从污染企业和非污染企业双方抽取一种政治税，其衡量方式为职务消费支出。这种系统性勒索产生了广泛的负面溢出效应：在保护现有污染者的同时，庇护挤出了生产性投资并阻碍了清洁市场进入者，最终既恶化了环境结果，也恶化了区域营商环境。",
+      "abstract_snippet_en": "This paper investigates how informal political patronage subverts environmental regulation and local economic performance in China. We demonstrate that patronage provides local officials with political...",
+      "doi": "10.1016/j.jeem.2026.103426",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001464?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
-        "roster": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
         "abstract_lookup": {
@@ -178,59 +240,61 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 19954,
-                "resets_at": "2026-10-22T08:15:06+00:00",
+                "remaining": 19997,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 19954,
-            "resets_at": "2026-10-22T08:15:06+00:00",
+            "remaining": 19997,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
-        "elsevier": "https://api.elsevier.com/content/metadata/article",
-        "openalex": "https://api.openalex.org/works/https://doi.org/10.1016/j.jeem.2026.103409"
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
       },
       "translation": {
         "status": "complete",
-        "provider": "google-translate",
+        "provider": "deepseek",
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
-        "model": "gtx-en-zh-CN",
-        "translated_at": "2026-08-03T10:35:21+00:00",
-        "source_hash": "f32c1707acab0db3c7fde1e66efe5d95f353009f162f4507994eff39dac51ef5"
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:12:05+00:00",
+        "source_hash": "1d11d5e3269e008add1a38e0a1db5c3edc5829527674aa5b189e2ce4ca3c8a05"
       },
       "quality_flags": [],
-      "publisher_article_type": "research article",
       "china_relevance": {
-        "status": "no",
-        "evidence": "no substantive China signal",
-        "matched_terms": [],
+        "status": "yes",
+        "evidence": "title",
+        "matched_terms": [
+          "China's"
+        ],
         "source": "academic-door-rules-v1"
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jeem.2026.103393",
-      "sequence": 4,
+      "paper_id": "doi:10.1016/j.jeem.2026.103417",
+      "sequence": 5,
       "source_sequence": 5,
       "article_type": "research-article",
-      "title_en": "Heterogeneous effects of weather shocks on firm economic performance",
-      "title_cn": "天气冲击对企业经济绩效的异质影响",
+      "title_en": "Coal phase-out in a second-best setting: Evidence from China’s coal-to-gas transition",
+      "title_cn": "次佳环境下的煤炭淘汰：中国煤改气的证据",
       "authors": [
-        "Romano Tarsia"
+        "Antonio M. Bento",
+        "Ruozi Song",
+        "Bing Zhang"
       ],
-      "abstract_en": "This paper provides novel firm-level estimates of the economic damages caused by temperature shocks to European firms. I rely on a panel data analysis to show wide heterogeneities in the impact of temperature shocks, which depend on firm characteristics. This paper reveals the importance of micro-level data for quantifying climate damage estimates, as the average relationship between temperature and economic outcomes masks firms’ different susceptibilities to weather shocks. These create both winners and losers, harming less productive firms, particularly those in warmer regions, while benefiting more productive ones. Compared with the pooled marginal effect, the least-productive firms experience negative effects roughly ten times as large, while the most-productive firms experience positive effects roughly three times as large. Additionally, higher temperatures increase exit probability among the least productive firms in warmer regions. I highlight the distributional effects of climate change, and offer insights for adaptation policies.",
-      "abstract_cn": "本文对温度冲击对欧洲企业造成的经济损失提供了新的企业层面的估计。我依靠面板数据分析来显示温度冲击影响的广泛异质性，这取决于公司特征。本文揭示了微观数据对于量化气候损害估计的重要性，因为温度和经济结果之间的平均关系掩盖了企业对天气冲击的不同敏感性。这些既产生了赢家，也产生了输家，损害了生产力较低的企业，特别是那些位于温暖地区的企业，同时使生产力较高的企业受益。与汇总边际效应相比，生产率最低的企业所经历的负面影响大约是其十倍，而生产率最高的企业所经历的正面影响大约是其三倍。此外，气温升高会增加较温暖地区生产力最低的企业退出的可能性。我强调了气候变化的分配影响，并为适应政策提供了见解。",
-      "abstract_snippet_en": "This paper provides novel firm-level estimates of the economic damages caused by temperature shocks to European firms. I rely on a panel data analysis to show wide heterogeneities in the impact of temperature...",
-      "doi": "10.1016/j.jeem.2026.103393",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001130?dgcid=rss_sd_all",
-      "publication_date": "September 2026",
+      "abstract_en": "As countries phase out coal, natural gas is often promoted as a transitional fuel, but incomplete policies and price distortions can cause emissions leakage, undermining coal reduction efforts. This paper examines China’s 2017 coal-to-gas transition policy, which banned coal in central heating across 28 northern cities, triggering a 70% increase in natural gas prices while coal prices remained stable due to price distortions. Using a comprehensive dataset of hourly pollution measures from 1563 monitors and firm-level data covering around 50% of coal consumption in China, we find that instead of reducing coal consumption, the policy led to substantial leakage. Baseline industry composition, the stringency of environmental regulations, and uneven enforcement across polluting firms all contribute to leakage. Back-of-the-envelope calculations suggest that for every ton of coal reduced in the heating sector, coal use increased by 0.19 tons in targeted cities, 2.18 tons in northern non-targeted cities, and 2.32 tons in southern cities. We estimate that 42.9% of the coal consumption rebound could have been prevented if coal prices had been liberalized to fluctuate with natural gas prices, as in European markets. Alternatively, a carbon price of 16.61 RMB (approximately 2.4 USD) per ton of CO2 would achieve an equivalent reduction in coal use while preventing leakage. These findings highlight the importance of addressing market distortions to enhance the effectiveness of coal phase-out policies.",
+      "abstract_cn": "随着各国逐步淘汰煤炭，天然气常常被宣传为过渡燃料，但不完善的政策和价格扭曲可能导致排放泄漏，破坏煤炭减排努力。本文研究了中国2017煤改气政策，该政策禁止28北方城市集中供暖使用煤炭，引发天然气价格70%上涨，而煤炭价格由于价格扭曲而保持稳定。使用来自1563监测仪的每小时污染测量值的综合数据集和涵盖中国煤炭消耗50%左右的企业级数据，我们发现该政策非但没有减少煤炭消耗，反而导致了大量泄漏。基准行业构成、环境法规的严格性以及污染企业执法不均都会导致泄漏。粗略计算表明，供热行业每减少一吨煤炭，目标城市的煤炭使用量将增加0.19吨，北方非目标城市的煤炭用量将增加2.18吨，南方城市的煤炭用量将增加2.32吨。我们估计，如果煤炭价格像欧洲市场那样自由化，随天然气价格波动，煤炭消费反弹的42.9%本来可以避免。或者，每吨CO2的碳价为16.61人民币（约2.4美元）将实现同等的煤炭使用量减少，同时防止泄漏。这些发现凸显了解决市场扭曲问题以提高煤炭淘汰政策有效性的重要性。",
+      "abstract_snippet_en": "As countries phase out coal, natural gas is often promoted as a transitional fuel, but incomplete policies and price distortions can cause emissions leakage, undermining coal reduction efforts. This...",
+      "doi": "10.1016/j.jeem.2026.103417",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001373?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
-        "roster": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
         "abstract_lookup": {
@@ -242,21 +306,20 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 19953,
-                "resets_at": "2026-10-22T08:15:06+00:00",
+                "remaining": 19996,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 19953,
-            "resets_at": "2026-10-22T08:15:06+00:00",
+            "remaining": 19996,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
-        "elsevier": "https://api.elsevier.com/content/metadata/article",
-        "openalex": "https://api.openalex.org/works/https://doi.org/10.1016/j.jeem.2026.103393"
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
       },
       "translation": {
         "status": "complete",
@@ -264,37 +327,40 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "gtx-en-zh-CN",
-        "translated_at": "2026-08-03T10:35:23+00:00",
-        "source_hash": "a129932ddce56dadc395890444d704500881154be2361b4ba61fe5fbc8b3f0a1"
+        "translated_at": "2026-12-01T16:12:35+00:00",
+        "source_hash": "4c74d05d0d5d3811fb442680998ae72f24ae27f5aaa02d995771e2cf0d504ed1"
       },
       "quality_flags": [],
-      "publisher_article_type": "research article",
       "china_relevance": {
-        "status": "no",
-        "evidence": "no substantive China signal",
-        "matched_terms": [],
+        "status": "yes",
+        "evidence": "title",
+        "matched_terms": [
+          "China’s"
+        ],
         "source": "academic-door-rules-v1"
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jeem.2026.103411",
-      "sequence": 5,
+      "paper_id": "doi:10.1016/j.jeem.2026.103429",
+      "sequence": 6,
       "source_sequence": 6,
       "article_type": "research-article",
-      "title_en": "How to rapidly assess the economic consequences of floods with public data sources? Evidence from Northern Italy",
-      "title_cn": "如何利用公共数据源快速评估洪水的经济后果？来自意大利北部的证据",
+      "title_en": "Waste-to-energy power plants with less compromise: Optimizing location and capacity for biodiversity protection",
+      "title_cn": "更少妥协的垃圾发电厂：优化位置和容量以保护生物多样性",
       "authors": [
-        "Elena Gentili"
+        "Jing Liang",
+        "Wenqian Ren",
+        "Xiangrui Wang"
       ],
-      "abstract_en": "This paper uses high-frequency public data to provide an ex-post evaluation of two floods that hit the Italian region of Emilia-Romagna in May 2023, just a few weeks after they occurred. Using nightlight data to measure output growth and considering a difference-in-differences empirical framework, we find a decline in nightlight growth in flooded municipalities in the three weeks surrounding the two floods, a rebound effect in the following three weeks, but no effect thereafter. In the most pessimistic scenario, the reduction in GDP growth in flooded municipalities in 2023 is between 0.3% and 0.8%, excluding the agricultural sector. The duration of the impact of the floods is broadly confirmed by the other two proxies for economic activity available at the daily frequence and municipal level, i.e., hiring and road traffic data. We also find temporary effects on the housing market demand, but no effects on the house prices asked by the sellers and the number of posted advertisements for house sales, suggesting that the housing market in flooded municipalities already discounts the risk of such natural events.",
-      "abstract_cn": "本文利用高频公共数据，对2023年五月袭击意大利艾米利亚-罗马涅大区的两次洪水进行了事后评估，评估时间仅在洪水发生几周后。使用夜间灯光数据衡量产出增长，并采用双重差分实证框架，我们发现，在两次洪水发生前后的三周内，受灾城市的夜间灯光增长有所下降，随后三周出现反弹效应，但之后没有影响。在最悲观的情景下，2023年受灾城市的GDP增长下降幅度在0.3%至0.8%之间，不包括农业部门。洪水影响的持续时间大致得到另外两个在日频率和市级层面可获得的经济活动代理变量的证实，即招聘和道路交通数据。我们还发现住房市场需求受到暂时影响，但对卖方要价的房价和挂牌出售的房屋广告数量没有影响，这表明受灾城市的住房市场已经对这类自然事件的风险进行了折价。",
-      "abstract_snippet_en": "This paper uses high-frequency public data to provide an ex-post evaluation of two floods that hit the Italian region of Emilia-Romagna in May 2023, just a few weeks after they occurred. Using nightlight...",
-      "doi": "10.1016/j.jeem.2026.103411",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001312?dgcid=rss_sd_all",
-      "publication_date": "September 2026",
+      "abstract_en": "Waste-to-energy (WtE) incineration is increasingly promoted as a solution to municipal solid waste management and low-carbon energy generation. However, their deployment raises growing concerns about ecological degradation. This study examines the effects of WtE plants on bird species richness and environmental pollution in China. Using a difference-in-differences (DID) framework and a city-level panel dataset from 2010 to 2024, we conduct heterogeneity analysis, and our results show that biodiversity losses are 9.7% lower around high-capacity WtE facilities compared to low-capacity ones, and 8.7% lower around high-power-generation plants relative to low-power ones. By integrating bird species richness data with vegetation indices and air pollution metrics, we demonstrate that biodiversity loss is primarily driven by environmental degradation linked to WtE operation. Moreover, we employ instrumental variable (IV) strategies to reduce potential endogeneity. We use Double Machine Learning (DML) approaches and county-level regressions as robustness checks. Our findings call for advancement in WtE technologies and retrofit of outdated facilities to improve environmental performance, alongside strategic spatial planning that situates plants in less populated areas with strong transportation networks to balance ecological protection and operational sustainability.",
+      "abstract_cn": "垃圾焚烧发电（WtE）正日益被推广为城市固体废物管理和低碳能源生产的解决方案。然而，其部署引发了日益增长的生态退化担忧。本研究考察了中国WtE电厂对鸟类物种丰富度和环境污染的影响。使用双重差分（DID）框架和2010至2024的城市级面板数据集，我们进行了异质性分析，结果表明，与低容量WtE设施相比，高容量设施周边的生物多样性损失低9.7%，与低发电量电厂相比，高发电量电厂周边的生物多样性损失低8.7%。通过将鸟类物种丰富度数据与植被指数和空气污染指标相结合，我们证明生物多样性损失主要由与WtE运营相关的环境退化驱动。此外，我们采用工具变量（IV）策略以减少潜在的内生性。我们使用双机器学习（DML）方法和县级回归作为稳健性检验。我们的发现呼吁推进WtE技术和改造老旧设施以改善环境绩效，同时进行战略空间规划，将电厂设在人口较少且交通网络强大的地区，以平衡生态保护和运营可持续性。",
+      "abstract_snippet_en": "Waste-to-energy (WtE) incineration is increasingly promoted as a solution to municipal solid waste management and low-carbon energy generation. However, their deployment raises growing concerns about...",
+      "doi": "10.1016/j.jeem.2026.103429",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S009506962600149X?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
-        "roster": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
         "abstract_lookup": {
@@ -306,16 +372,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 19952,
-                "resets_at": "2026-10-22T08:15:06+00:00",
+                "remaining": 19995,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 19952,
-            "resets_at": "2026-10-22T08:15:06+00:00",
+            "remaining": 19995,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -327,39 +393,40 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-08-12T10:38:28+00:00",
-        "source_hash": "5ecf05992fa95414cfd74695f86ee4e3a2552da859739384c477cf8fbade0c1c"
+        "translated_at": "2026-12-01T16:12:37+00:00",
+        "source_hash": "92f1ae6308180db1dc8257fff1083fb449db12429157307e77e0ed1b69e2629b"
       },
       "quality_flags": [],
-      "publisher_article_type": "research article",
       "china_relevance": {
-        "status": "no",
-        "evidence": "no substantive China signal",
-        "matched_terms": [],
+        "status": "yes",
+        "evidence": "abstract",
+        "matched_terms": [
+          "in China"
+        ],
         "source": "academic-door-rules-v1"
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jeem.2026.103399",
-      "sequence": 6,
+      "paper_id": "doi:10.1016/j.jeem.2026.103427",
+      "sequence": 7,
       "source_sequence": 7,
       "article_type": "research-article",
-      "title_en": "The environmental justice implications of industry consolidation: Evidence from U.S. landfills",
-      "title_cn": "行业整合的环境正义影响：来自美国垃圾填埋场的证据",
+      "title_en": "Incentivizing environmental public goods: Evidence from urban greening in China",
+      "title_cn": "激励环境公共品：来自中国城市绿化的证据",
       "authors": [
-        "Hui Zhou",
-        "Shan Zhang",
-        "Matthew D. Gordon"
+        "Ding Ma",
+        "Zhiren Hu",
+        "Xintong Li"
       ],
-      "abstract_en": "Over the past three decades, the number of U.S. landfills has fallen by 41%, while average capacity has risen by 130%. This paper studies the distributional consequences of this consolidation. We show these changes coincide with waste disposal shifting toward locations with lower population density and higher shares of low-income, Black, and Hispanic residents. Event studies of landfill openings rule out large effects on migration, though new landfills are sited in places with fast-changing demographics. Using a novel measure of regulation built from large-language-model classifications of state statutes, we show evidence that increased state regulations may contribute to increasing disparities.",
-      "abstract_cn": "在过去三十年中，美国垃圾填埋场的数量下降了41%，而平均容量上升了130%。本文研究这种整合的分配后果。我们表明，这些变化与废物处置转向人口密度较低、低收入、黑人和西班牙裔居民比例较高的地点同时发生。对垃圾填埋场开业的事件研究排除了对移民的较大影响，尽管新垃圾填埋场选址在人口结构快速变化的地方。使用基于州法规的大语言模型分类构建的一种新监管衡量指标，我们表明有证据显示州监管的增加可能促成了差距的扩大。",
-      "abstract_snippet_en": "Over the past three decades, the number of U.S. landfills has fallen by 41%, while average capacity has risen by 130%. This paper studies the distributional consequences of this consolidation. We show...",
-      "doi": "10.1016/j.jeem.2026.103399",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001191?dgcid=rss_sd_all",
-      "publication_date": "September 2026",
+      "abstract_en": "China’s recent surge in urban greening presents a puzzling deviation from global patterns. We document three empirical patterns. First, urban greening was stable from 2001 to 2013 but expanded rapidly afterward, coinciding with China’s air pollution control efforts. Second, more polluted cities experienced faster growth in urban greening. Third, greening expansion was disproportionately concentrated near air quality monitoring stations. These patterns suggest that urban greening expansion in China after 2013 was largely driven by political pressure induced by air pollution control. The economic benefits of the urban greening expansion exceed the associated costs. Our results suggest that top-down air pollution control reshaped local government incentives, thereby improving the provision of environmental public goods and social welfare.",
+      "abstract_cn": "中国近期城市绿化的激增与全球模式呈现出令人费解的偏离。我们记录了三个经验事实。第一，城市绿化在2001年至2013年间保持稳定，但此后迅速扩张，与中国空气污染治理的努力相吻合。第二，污染更严重的城市经历了更快的城市绿化增长。第三，绿化扩张不成比例地集中在空气质量监测站附近。这些模式表明，2013年后中国城市绿化的扩张在很大程度上是由空气污染治理所引发的政治压力驱动的。城市绿化扩张的经济收益超过了相关成本。我们的结果表明，自上而下的空气污染治理重塑了地方政府的激励，从而改善了环境公共品的提供和社会福利。",
+      "abstract_snippet_en": "China’s recent surge in urban greening presents a puzzling deviation from global patterns. We document three empirical patterns. First, urban greening was stable from 2001 to 2013 but expanded rapidly...",
+      "doi": "10.1016/j.jeem.2026.103427",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001476?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
-        "roster": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
         "abstract_lookup": {
@@ -371,16 +438,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 19951,
-                "resets_at": "2026-10-22T08:15:06+00:00",
+                "remaining": 19994,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 19951,
-            "resets_at": "2026-10-22T08:15:06+00:00",
+            "remaining": 19994,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -392,40 +459,40 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-10-19T12:00:29+00:00",
-        "source_hash": "4a5a865dee88a0581a38f36c35c885feb1a84bdd7b6ef5e49dd26ba88ad77015"
+        "translated_at": "2026-12-01T16:12:39+00:00",
+        "source_hash": "c8c7dfea9ab3fb92bd90b8509687ad46d15eb9285e10e6f0579a307b1d3bbbfe"
       },
       "quality_flags": [],
-      "publisher_article_type": "research article",
       "china_relevance": {
-        "status": "no",
-        "evidence": "no substantive China signal",
-        "matched_terms": [],
+        "status": "yes",
+        "evidence": "title",
+        "matched_terms": [
+          "China"
+        ],
         "source": "academic-door-rules-v1"
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jeem.2026.103400",
-      "sequence": 7,
+      "paper_id": "doi:10.1016/j.jeem.2026.103428",
+      "sequence": 8,
       "source_sequence": 8,
       "article_type": "research-article",
-      "title_en": "Substituting storage for transmission: Implications for renewable energy",
-      "title_cn": "以储能替代输电：对可再生能源的影响",
+      "title_en": "Air pollution, smoky days, and hours worked",
+      "title_cn": "空气污染、烟雾日与工作时长",
       "authors": [
-        "J. Scott Holladay",
-        "Ben Meadows",
-        "Tim Roberson",
-        "Charles Sims"
+        "H. Ron Chan",
+        "Martino Pelli",
+        "Veronica Vienne"
       ],
-      "abstract_en": "We analyze the potential for electricity storage to substitute for transmission capacity. We develop a spatial-dynamic model of the grid where a utility manager dispatches generators and batteries to serve load at the lowest possible cost. The addition of storage requires the manager to optimize charging and discharging across the day, making the problem dynamic. We identify general conditions under which transmission and storage can serve as substitutes. When transmission is constrained and the battery is being charged or discharged, storage and transmission are substitutes at that instant. The investment-relevant capacity value depends on the aggregation of these instantaneous scarcity values across all hours of the day: storage substitutes for transmission investment when additional storage capacity reduces the time-averaged shadow value of the transmission constraint. This suggests storage can serve as transmission in markets where transmission is frequently constrained and the battery rarely sits idle. We calibrate our model to the electric grid in Texas and show that transmission and storage are substitutes even when wind generation is curtailed. The ability to substitute storage for transmission enables utilities to forgo costly and contentious grid expansion projects.",
-      "abstract_cn": "我们分析了电力储能替代输电能力的潜力。我们构建了一个电网的空间动态模型，其中公用事业管理者调度发电机和电池，以尽可能低的成本满足负荷。储能的加入要求管理者优化全天的充电和放电，使问题具有动态性。我们识别了输电与储能可作为替代品的一般条件。当输电受限且电池正在充电或放电时，储能与输电在该时刻是替代品。与投资相关的容量价值取决于这些瞬时稀缺价值在一天所有小时上的加总：当额外的储能容量降低输电约束的时间平均影子价值时，储能替代输电投资。这表明，在输电频繁受限且电池很少闲置的市场中，储能可以充当输电。我们将模型校准到德克萨斯州的电网，并表明即使风电出力被削减，输电与储能也是替代品。以储能替代输电的能力使公用事业能够放弃昂贵且有争议的电网扩建项目。",
-      "abstract_snippet_en": "We analyze the potential for electricity storage to substitute for transmission capacity. We develop a spatial-dynamic model of the grid where a utility manager dispatches generators and batteries to...",
-      "doi": "10.1016/j.jeem.2026.103400",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001208?dgcid=rss_sd_all",
-      "publication_date": "September 2026",
+      "abstract_en": "This study investigates the impact of air pollution on hours worked in Chile using a nationally representative sample. We construct downwind smoke plumes originating from wildfires and combine them with the presence of thermal inversions to causally identify the effect of air pollution. Our findings reveal a 2.2% reduction in hours worked due to increased fine particulate matter from an extra smoky day. Our study suggests that focusing solely on labor productivity underestimates the economic cost of air pollution by 18–43%. The effect is more pronounced for female workers as well as for workers engaged in outdoor tasks. We show a high degree of heterogeneity in the effect across rural and urban areas. In urban areas, high-income workers experience a larger impact of air pollution, but this is not the case in rural areas.",
+      "abstract_cn": "本研究使用全国代表性样本考察空气污染对智利工作时长的影响。我们构建源自野火的下风向烟雾羽流，并将其与逆温现象的存在相结合，以因果识别空气污染的影响。我们的发现揭示，由于额外一个烟雾日导致细颗粒物增加，工作时长出现2.2%的减少。我们的研究表明，仅关注劳动生产率会将空气污染的经济成本低估18-43%。这一效应对女性工人以及从事户外任务的工人更为明显。我们显示该效应在农村和城市地区之间存在高度异质性。在城市地区，高收入工人受到空气污染的影响更大，但在农村地区并非如此。",
+      "abstract_snippet_en": "This study investigates the impact of air pollution on hours worked in Chile using a nationally representative sample. We construct downwind smoke plumes originating from wildfires and combine them...",
+      "doi": "10.1016/j.jeem.2026.103428",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001488?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
-        "roster": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
         "abstract_lookup": {
@@ -437,16 +504,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 19950,
-                "resets_at": "2026-10-22T08:15:06+00:00",
+                "remaining": 19993,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 19950,
-            "resets_at": "2026-10-22T08:15:06+00:00",
+            "remaining": 19993,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -458,11 +525,10 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-10-19T12:00:32+00:00",
-        "source_hash": "112ccfbd40cd4c17b635cfa91798c6e9c22a422abf55649e6f45326f902afeb8"
+        "translated_at": "2026-12-01T16:12:40+00:00",
+        "source_hash": "773a097dbe70046d16b1dbf700c87546b1dd3d660ee1e1b4033c7cd715df78d2"
       },
       "quality_flags": [],
-      "publisher_article_type": "research article",
       "china_relevance": {
         "status": "no",
         "evidence": "no substantive China signal",
@@ -471,25 +537,27 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jeem.2026.103412",
-      "sequence": 8,
+      "paper_id": "doi:10.1016/j.jeem.2026.103432",
+      "sequence": 9,
       "source_sequence": 9,
       "article_type": "research-article",
-      "title_en": "Minimum energy performance standards and house price capitalization: Evidence from France's rental ban on “energy sieves”",
-      "title_cn": "最低能效标准与房价资本化：来自法国对“能源筛子”租赁禁令的证据",
+      "title_en": "Land registration and conflict reduction: Evidence from the Brazilian Amazon",
+      "title_cn": "土地登记与冲突减少：来自巴西亚马逊地区的证据",
       "authors": [
-        "Alexandre Garel",
-        "Eva Cheng"
+        "Nilesh Shinde",
+        "Stella Z. Schons",
+        "Alexandre G. Maia",
+        "Gregory S. Amacher"
       ],
-      "abstract_en": "Energy performance disclosure is increasingly paired with minimum energy performance standards to accelerate the capitalization of energy inefficiency into housing prices and strengthen homeowners’ incentives to renovate inefficient dwellings. We study the 2021 French policy implementing a progressive rental ban on the least energy-efficient dwellings (“energy sieves”) and examine whether it has affected house prices. Using more than 900,000 housing transactions over 2014–2024, we document that energy sieves sell at an additional discount of about 5 percent following the policy announcement. Consistent with expected renovation costs driving the post-ban-announcement discount, the discount is much larger for houses that are costlier to renovate. The increase in the supply of G-rated houses on the sales market is also concentrated among those properties. While the post-ban-announcement discount reduces the gap between expected renovation costs to achieve compliance and expected sale loss due to non-compliance, we find limited evidence of a renovation response.",
-      "abstract_cn": "能效信息披露正日益与最低能效标准相结合，以加速能源低效向房价的资本化，并增强房主对低效住宅进行翻新的激励。我们研究实施对能效最低住宅（“能源筛子”）逐步租赁禁令的2021法国政策，并考察其是否影响了房价。利用2014-2024期间超过900,000笔住房交易，我们记录到，在政策公告后，能源筛子的售价额外折价约5%。与预期翻新成本驱动禁令公告后折价相一致，对于翻新成本更高的房屋，折价幅度要大得多。G级房屋在销售市场上供应的增加也集中在这些房产中。虽然禁令公告后的折价缩小了达到合规所需的预期翻新成本与因不合规导致的预期销售损失之间的差距，但我们发现翻新响应的证据有限。",
-      "abstract_snippet_en": "Energy performance disclosure is increasingly paired with minimum energy performance standards to accelerate the capitalization of energy inefficiency into housing prices and strengthen homeowners’...",
-      "doi": "10.1016/j.jeem.2026.103412",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001324?dgcid=rss_sd_all",
-      "publication_date": "September 2026",
+      "abstract_en": "Environmental land registries are increasingly used to support forest governance, yet their potential contribution to reducing rural land conflict remains poorly understood. Brazil’s Cadastro Ambiental Rural (CAR) requires landholders to self-declare property boundaries and land use for environmental compliance but neither confers legal title nor resolves competing land claims. Before becoming mandatory under Brazil’s 2012 Forest Code, the CAR was mandated in the Amazonian state of Pará beginning in 2008. We exploit this early implementation to examine whether an environmental land registry can reduce rural violence in frontier regions characterized by weak property rights and limited state capacity. Using municipality-level panel data (2001–2012) and a synthetic difference-in-differences design, we estimate that early CAR implementation reduced land conflict events by 11.5%, families affected by conflict by 33.4%, and land-related death threats by 10.0%. Murders and attempted murders are too rare for the design to detect effects of plausible magnitude. The estimated reductions are not uniform across outcomes or institutional environments. Death threats decline consistently across all estimation samples, whereas reductions in conflict events and families affected are concentrated in municipalities with complementary governance programs and stronger pre-treatment enforcement capacity. These findings are consistent with environmental registration operating through complementary informational and institutional channels. Documenting land occupation appears sufficient to discourage lower-intensity forms of conflict, while larger reductions in realized conflict require institutions capable of acting on the information the registry provides. More broadly, the results suggest that information-based land administration can improve land governance before formal property rights are resolved.",
+      "abstract_cn": "环境土地登记越来越多地被用于支持森林治理，但其在减少农村土地冲突方面的潜在贡献仍鲜为人知。巴西的农村环境登记（Cadastro Ambiental Rural，CAR）要求土地持有者为环境合规自我申报财产边界和土地利用，但既不授予合法产权，也不解决相互竞争的土地主张。在巴西2012《森林法典》下成为强制性要求之前，CAR自2008年起在亚马逊州的帕拉州被强制实施。我们利用这一早期实施来考察环境土地登记能否减少以产权薄弱和国家能力有限为特征的前沿地区的农村暴力。使用市级面板数据（2001-2012）和合成双重差分设计，我们估计早期CAR实施使土地冲突事件减少了11.5%，受冲突影响的家庭减少了33.4%，与土地相关的死亡威胁减少了10.0%。谋杀和谋杀未遂过于罕见，该设计无法检测出合理量级的效应。估计的减少在不同结果或制度环境下并不一致。死亡威胁在所有估计样本中一致下降，而冲突事件和受影响家庭的减少集中在具有配套治理项目和更强处理前执法能力的市。这些发现与环境登记通过互补的信息和制度渠道发挥作用相一致。记录土地占用似乎足以抑制较低强度的冲突形式，而实现冲突的更大幅度减少则需要有能力对登记所提供信息采取行动的机构。更广泛地说，结果表明基于信息的土地管理可以在正式产权解决之前改善土地治理。",
+      "abstract_snippet_en": "Environmental land registries are increasingly used to support forest governance, yet their potential contribution to reducing rural land conflict remains poorly understood. Brazil’s Cadastro Ambiental...",
+      "doi": "10.1016/j.jeem.2026.103432",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S009506962600152X?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
-        "roster": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
         "abstract_lookup": {
@@ -501,16 +569,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 19949,
-                "resets_at": "2026-10-22T08:15:06+00:00",
+                "remaining": 19992,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 19949,
-            "resets_at": "2026-10-22T08:15:06+00:00",
+            "remaining": 19992,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -522,11 +590,10 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-10-19T12:00:34+00:00",
-        "source_hash": "0b558dc4fa66d21c1eed2613e717df6ae923065a772fec3a6eb76e415422013e"
+        "translated_at": "2026-12-01T16:12:43+00:00",
+        "source_hash": "1a1a79a1b1ff85ce17d445783cbd35ef097ce5c0132ce4a408542199cc0604d1"
       },
       "quality_flags": [],
-      "publisher_article_type": "research article",
       "china_relevance": {
         "status": "no",
         "evidence": "no substantive China signal",
@@ -535,28 +602,24 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jeem.2026.103410",
-      "sequence": 9,
-      "source_sequence": 11,
+      "paper_id": "doi:10.1016/j.jeem.2026.103434",
+      "sequence": 10,
+      "source_sequence": 10,
       "article_type": "research-article",
-      "title_en": "Convergent validity in incentive-compatible contingent valuation: Bid-vector and elicitation format effects",
-      "title_cn": "激励相容条件价值评估中的收敛效度：投标向量与引出格式效应",
+      "title_en": "Devour the future: Locust plagues and educational disruption in Ethiopia",
+      "title_cn": "吞噬未来：埃塞俄比亚的蝗灾与教育中断",
       "authors": [
-        "Wojciech Zawadzki",
-        "Mikołaj Czajkowski",
-        "Jens Rommel",
-        "Julian Sagebiel",
-        "Christoph Schulze"
+        "Jiale Yan"
       ],
-      "abstract_en": "This study investigates convergent validity between elicitation formats within contingent valuation methodology, focusing on theory-driven formats designed to align with incentive compatibility. While earlier literature endorsed the single binary choice (SBC) format as the only incentive-compatible option, recent studies outline theoretical conditions under which payment card (PC) and open-ended (OE) formats may also encourage truthful preference revelation. We contribute to this debate by directly comparing these three theory-driven formats and assessing their robustness against bid-vector effects and other biases such as anchoring, yea-saying, and strategic misrepresentation. We conduct a large-scale, multi-country survey with 12,343 respondents across Poland, Sweden, Hungary, Spain, Germany, and the Netherlands, examining consumers’ willingness to pay (WTP) for an EU-wide biodiversity-enhancing program. The results indicate limited convergent validity across formats, with substantial discrepancies in WTP estimates. However, analysis of choice frequencies suggests that convergent validity holds for lower bid levels, whereas higher bids introduce differences. We argue that these differences stem from both behavioral biases and methodological factors, including bid vector design and econometric assumptions. Our results underscore the critical influence of bid structure on WTP estimates and highlight the need for further research to refine elicitation formats and econometric methods used in contingent valuation studies.",
-      "abstract_cn": "本研究考察条件价值评估方法中不同引出格式之间的收敛效度，重点关注旨在与激励相容性相一致的理论驱动格式。尽管早期文献将单一二元选择（SBC）格式认可为唯一激励相容的选项，近期研究勾勒了支付卡（PC）和开放式（OE）格式也可能鼓励真实偏好显示的理论条件。我们通过直接比较这三种理论驱动格式，并评估它们对投标向量效应以及锚定、顺同作答和策略性虚假陈述等其他偏差的稳健性，为这一争论作出贡献。我们开展了一项大规模、多国调查，涵盖波兰、瑞典、匈牙利、西班牙、德国和荷兰的12,343名受访者，考察消费者对一个欧盟范围生物多样性增强项目的支付意愿（WTP）。结果表明各格式之间的收敛效度有限，WTP估计存在显著差异。然而，选择频率分析表明，收敛效度在较低投标水平上成立，而较高投标则引入差异。我们认为这些差异源于行为偏差和方法论因素，包括投标向量设计和计量经济学假设。我们的结果强调了投标结构对WTP估计的关键影响，并凸显了进一步研究以改进条件价值评估研究中使用的引出格式和计量经济学方法的必要性。",
-      "abstract_snippet_en": "This study investigates convergent validity between elicitation formats within contingent valuation methodology, focusing on theory-driven formats designed to align with incentive compatibility. While...",
-      "doi": "10.1016/j.jeem.2026.103410",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001300?dgcid=rss_sd_all",
-      "publication_date": "September 2026",
+      "abstract_en": "I study the impact of locust swarms on secondary education in Ethiopia. Combining high-resolution spatial data on locust swarm activity with administrative records from secondary schools, I use a difference-in-differences event-study design to identify the causal effects of locust shocks. I find that locust shocks reduce secondary school enrollment and completion by approximately 9.1% and 9.5%, respectively, while increasing the secondary school dropout rate by about 2.9 percentage points. These effects are particularly pronounced in remote and highly agriculture-dependent woredas. Further analysis provides suggestive evidence that these educational disruptions are associated with agricultural income losses, increases in local food prices, and declines in junior secondary school enrollment and completion. These findings highlight how biological disasters can disrupt educational progress in developing countries.",
+      "abstract_cn": "我研究蝗群对埃塞俄比亚中等教育的影响。将蝗群活动的高分辨率空间数据与中学的行政记录相结合，我使用双重差分事件研究设计来识别蝗灾冲击的因果效应。我发现蝗灾冲击使中学入学率和完成率分别下降约9.1%和9.5%，同时使中学辍学率上升约2.9个百分点。这些效应在偏远和高度依赖农业的woreda尤为明显。进一步分析提供了提示性证据，表明这些教育中断与农业收入损失、当地食品价格上涨以及初中入学率和完成率下降相关。这些发现凸显了生物灾害如何扰乱发展中国家的教育进步。",
+      "abstract_snippet_en": "I study the impact of locust swarms on secondary education in Ethiopia. Combining high-resolution spatial data on locust swarm activity with administrative records from secondary schools, I use a difference-in-differences...",
+      "doi": "10.1016/j.jeem.2026.103434",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001543?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
-        "roster": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
         "abstract_lookup": {
@@ -568,16 +631,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 19948,
-                "resets_at": "2026-10-22T08:15:06+00:00",
+                "remaining": 19991,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 19948,
-            "resets_at": "2026-10-22T08:15:06+00:00",
+            "remaining": 19991,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -589,11 +652,838 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-10-19T12:00:36+00:00",
-        "source_hash": "a78110e312dda8ca6c722fe37c6ca06de781673de1bc0ef2c8d22f8404e043ea"
+        "translated_at": "2026-12-01T16:12:45+00:00",
+        "source_hash": "5535166b67f3cdeb37037b086178d0a191cc34dc7506d95ab96b88f2099216cb"
       },
       "quality_flags": [],
-      "publisher_article_type": "research article",
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103431",
+      "sequence": 11,
+      "source_sequence": 11,
+      "article_type": "research-article",
+      "title_en": "Standards and technology innovation with search",
+      "title_cn": "标准、技术创新与搜寻",
+      "authors": [
+        "Lluís M. Granero",
+        "Santiago J. Rubio"
+      ],
+      "abstract_en": "This paper examines optimal environmental regulation based on emission or performance standards in the presence of consumer search and firm innovation. With an exogenous market structure, we find that the emission and performance standards lead to the same equilibrium level of innovation, which decreases in the degree of competition in a Schumpeterian way, and these two policy tools are equivalent in terms of total welfare but not in distributional terms because they give rise to different levels of consumer and producer surplus. Here, low search costs can lead to price-increasing competition in concentrated industries and spillovers determine the time consistency of the standards. With an endogenous market structure, the two regulatory instruments lead to different levels of total welfare, they both yield excessive firm entry, and the magnitude of the inefficiency from excessive entry is relatively greater under the emission standard.",
+      "abstract_cn": "本文考察在存在消费者搜寻与企业创新时基于排放标准或性能标准的最优环境规制。在外生市场结构下，我们发现排放标准与性能标准导致相同的均衡创新水平，该水平以熊彼特式方式随竞争程度提高而下降，且这两种政策工具在总福利方面等价，但在分配方面不等价，因为它们带来不同水平的消费者剩余与生产者剩余。此处，低搜寻成本可在集中行业中导致价格上升型竞争，而溢出效应决定标准的时间一致性。在内生市场结构下，两种规制工具导致不同水平的总福利，它们都产生过度企业进入，且过度进入所致无效率的幅度在排放标准下相对更大。",
+      "abstract_snippet_en": "This paper examines optimal environmental regulation based on emission or performance standards in the presence of consumer search and firm innovation. With an exogenous market structure, we find that...",
+      "doi": "10.1016/j.jeem.2026.103431",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001518?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19990,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19990,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:12:47+00:00",
+        "source_hash": "f9c89746cc9ff0d07ef983a99fe3096a2764465d2018b04c8e499b31c57f2f70"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103430",
+      "sequence": 12,
+      "source_sequence": 12,
+      "article_type": "research-article",
+      "title_en": "Reducing transport externalities through nudging: Results from a GPS-tracked experiment",
+      "title_cn": "通过助推减少交通外部性：来自GPS追踪实验的结果",
+      "authors": [
+        "Laura Schwab",
+        "Beat Hintermann",
+        "Alexander Goetz",
+        "Joseph Molloy"
+      ],
+      "abstract_en": "This study presents results from a randomized controlled trial in Switzerland that investigates the effects of a non-monetary intervention on transport choices. A GPS-based tracking app records the movements of 814 participants for several months, and automatically detects their travel modes. The treatment consists of sending personalized transport reports to a randomly selected subgroup. These reports contain personalized descriptive and prescriptive information on participants’ transport-related external costs. The treatment reduces the external costs of transport by 12.4%, but only on weekends, and only during the first half of the study. In the second half, the effect dissipates to zero. Based on participants’ travel responses and their willingness-to-pay for future reports, we estimate average gross welfare gains of 1.6–3.6 Swiss francs per participant per week in the short run. Of this, 0.8–2.8 Swiss francs reflect the private value of the reports rather than the temporary behavioral change.",
+      "abstract_cn": "本研究呈现了瑞士一项随机对照试验的结果，该试验考察了一项非货币干预对交通选择的影响。一个基于GPS的追踪应用程序记录了814名参与者数月内的出行活动，并自动检测其出行方式。处理措施是向随机选取的一个子组发送个性化交通报告。这些报告包含关于参与者交通相关外部成本的个性化描述性和规范性信息。该处理使交通外部成本降低了12.4%，但仅在周末，且仅在研究的前半段。在后半段，效应消退至零。基于参与者的出行反应及其对未来报告的支付意愿，我们估计短期内每名参与者每周的平均总福利收益为1.6-3.6瑞士法郎。其中，0.8-2.8瑞士法郎反映的是报告的私人价值，而非暂时性的行为变化。",
+      "abstract_snippet_en": "This study presents results from a randomized controlled trial in Switzerland that investigates the effects of a non-monetary intervention on transport choices. A GPS-based tracking app records the...",
+      "doi": "10.1016/j.jeem.2026.103430",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001506?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19989,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19989,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:12:48+00:00",
+        "source_hash": "4707570ebe1ba42f06886c2176653cb622a9918a4bb50c504184baa74fb5efb7"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103433",
+      "sequence": 13,
+      "source_sequence": 13,
+      "article_type": "research-article",
+      "title_en": "Agricultural input subsidy reform and water quality: Evidence from Zambia",
+      "title_cn": "农业投入品补贴改革与水质：来自赞比亚的证据",
+      "authors": [
+        "Jiale Yan"
+      ],
+      "abstract_en": "I study whether reforming the delivery of agricultural input subsidies can generate environmental benefits. I exploit Zambia’s staggered transition from a traditional physical fertilizer distribution program to a flexible electronic voucher system and combine this policy variation with a 5 km × 5 km panel of satellite-derived water quality measures from 2010 to 2023. Using a staggered difference-in-differences design, I find that the e-voucher reform significantly improves downstream water quality, reducing chlorophyll-a concentration by 13.0%, phycocyanin concentration by 11.0%, and total suspended matter by 7.5%. The effects are larger in districts with denser private agro-dealer networks and in areas with highly leachable soils and intensive maize monocropping. Household-level evidence indicates that the reform reduces synthetic nitrogen use and increases crop diversification toward nitrogen-fixing legumes. These responses are consistent with reduced nutrient losses and improved soil retention. Overall, the findings suggest that increasing flexibility in agricultural subsidies can improve downstream water quality while encouraging more sustainable agricultural practices.",
+      "abstract_cn": "我研究改革农业投入品补贴的发放方式能否产生环境效益。我利用赞比亚从传统的实物化肥分配计划向灵活的电子代金券系统的交错过渡，并将这一政策变化与5 km × 5 km的卫星衍生水质指标面板数据（2010年至2023年）相结合。采用交错双重差分设计，我发现电子代金券改革显著改善下游水质，使叶绿素a浓度降低13.0%，藻蓝蛋白浓度降低11.0%，总悬浮物降低7.5%。在私人农资经销商网络更密集的地区以及土壤淋溶性高和玉米单作集约化的地区，效应更大。住户层面证据表明，该改革减少了合成氮使用量，并增加了向固氮豆科作物的作物多样化。这些响应与养分损失减少和土壤保持改善相一致。总体而言，研究结果表明，增加农业补贴的灵活性可以改善下游水质，同时鼓励更可持续的农业实践。",
+      "abstract_snippet_en": "I study whether reforming the delivery of agricultural input subsidies can generate environmental benefits. I exploit Zambia’s staggered transition from a traditional physical fertilizer distribution...",
+      "doi": "10.1016/j.jeem.2026.103433",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001531?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19988,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19988,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:12:50+00:00",
+        "source_hash": "1c9e24ce523fdac15ac6bf110ce41ad4e99a72b399764882c9ae674e36f29e0f"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103439",
+      "sequence": 14,
+      "source_sequence": 14,
+      "article_type": "research-article",
+      "title_en": "The environmental cost of place-based industrial policy: Evidence from industrial zones in Vietnam",
+      "title_cn": "基于地方的产业政策的环境成本：来自越南工业园区的证据",
+      "authors": [
+        "Trinh Pham"
+      ],
+      "abstract_en": "Special economic zones are widely adopted across countries to boost growth, yet their environmental cost is far less well documented. This paper examines the local air pollution footprint of a zone program in Vietnam, which has opened more than 300 industrial zones over three decades. Exploiting their staggered establishment, I first show that a zone’s operation increases satellite-detected industrial combustion within a 5 km radius more than twofold. Firm-level data show that this rise accompanies the entry of large and high-output plants, which are likely the baseline foundation of a zone’s environmental footprint. Using wind-driven variation in downwind exposure, I find that the zones also raise PM2.5 exposure in the surrounding population by an average of 0.70 µ g/m3, a 25-day loss of life expectancy per exposed person. This effect differs substantially between zones of the same age established in different periods. The zones with the larger effect host a heavier mix of industries, and that mix changed little as the zones filled. Under weak enforcement of standards on operating firms, the composition of admitted industries therefore likely plays a decisive role in explaining these differences. A back-of-the-envelope calculation suggests that the implied health cost can be as high as the program’s local income gains for the average resident.",
+      "abstract_cn": "经济特区被各国广泛采用以促进增长，但其环境成本远未得到充分记录。本文考察了越南一项园区项目的当地空气污染足迹，该项目在三十年间开设了超过300个工业园区。利用其交错设立的特征，我首先表明，一个园区的运营使5公里半径内卫星检测到的工业燃烧增加两倍以上。企业层面数据显示，这一上升伴随着大型和高产出工厂的进入，这些工厂很可能是园区环境足迹的基线基础。利用下风向暴露的风驱动变化，我发现这些园区还使周边人口的平均PM2.5暴露增加0.70 µ g/m3，即每个暴露者损失25天预期寿命。这一效应在不同时期设立的相同年龄园区之间差异显著。效应较大的园区承载的产业组合更重，且该组合在园区填充过程中变化很小。在对运营企业标准执行不力的情况下，准入产业的构成因此很可能在解释这些差异中起决定性作用。一个粗略计算表明，隐含的健康成本对于平均居民而言可高达该项目当地收入增益的水平。",
+      "abstract_snippet_en": "Special economic zones are widely adopted across countries to boost growth, yet their environmental cost is far less well documented. This paper examines the local air pollution footprint of a zone...",
+      "doi": "10.1016/j.jeem.2026.103439",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001592?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19987,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19987,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:12:53+00:00",
+        "source_hash": "a4b78d5917f5617b93f60bbf267ccdd784621af260d7d5d3d17e0b88832155f4"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103435",
+      "sequence": 15,
+      "source_sequence": 15,
+      "article_type": "research-article",
+      "title_en": "Environmental regulation, markup, and price: Evidence from China's paper industry",
+      "title_cn": "环境规制、加成率与价格：来自中国造纸业的证据",
+      "authors": [
+        "Chunhua Wang",
+        "Zhiyun Wang",
+        "Weisi Xie",
+        "Haitao Yin"
+      ],
+      "abstract_en": "This paper examines whether and how environmental regulation affects firm-level market power, using China's water pollutant emission intensity regulation in the paper industry as a natural experiment. Implemented in Shandong Province in 2003, the regulation required firms to reduce chemical oxygen demand intensity by one-third. We find that the policy significantly reduced market competition by inducing firm exit, leading surviving firms in Shandong to increase their markups by approximately 4.4% over the four years following implementation. The higher market power contributed to higher product prices charged by surviving firms.",
+      "abstract_cn": "本文以中国造纸业水污染物排放强度规制作为自然实验，考察环境规制是否以及如何影响企业层面的市场势力。该规制于2003年在山东省实施，要求企业将化学需氧量强度降低三分之一。我们发现，该政策通过引致企业退出显著降低了市场竞争，导致山东的存续企业在实施后的四年内将加成率提高约4.4%。更高的市场势力促使存续企业收取更高的产品价格。",
+      "abstract_snippet_en": "This paper examines whether and how environmental regulation affects firm-level market power, using China's water pollutant emission intensity regulation in the paper industry as a natural experiment....",
+      "doi": "10.1016/j.jeem.2026.103435",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001555?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19986,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19986,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:12:54+00:00",
+        "source_hash": "cbf6f180d273f7e80699480aa91963d70eff60369b98dbcba64ab933574fb941"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "yes",
+        "evidence": "title",
+        "matched_terms": [
+          "China's"
+        ],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103436",
+      "sequence": 16,
+      "source_sequence": 16,
+      "article_type": "research-article",
+      "title_en": "Anchoring and cost vector design in discrete choice experiments: Testing rational choice, coherent arbitrariness, and discovered preferences",
+      "title_cn": "离散选择实验中的锚定与成本向量设计：检验理性选择、连贯任意性与发现性偏好",
+      "authors": [
+        "Mikołaj Czajkowski",
+        "Wojciech Zawadzki",
+        "Marek Giergiczny",
+        "Wiktor Budziński",
+        "Ewa Zawojska"
+      ],
+      "abstract_en": "This study tests whether cost-vector design affects welfare estimates from discrete choice experiments (DCEs), and whether repeated choice experience or a pre-DCE open-ended willingness-to-pay (OE WTP) elicitation attenuates that dependence. In a randomized survey of 5917 Polish adults, respondents valued passive forest protection in Tatra National Park under three cost vectors, two choice-set sizes, and two OE WTP timings. Higher cost vectors consistently produced lower estimated marginal utility of cost and higher WTP. Identical posted prices were also accepted more often in higher-vector contexts, and OE WTP stated after the DCE increased with the vector encountered. Choices became more internally consistent with experience, but WTP still differed across vectors in the last choice tasks. Vector dependence was stable in the two-alternative format and weakened, without disappearing, in the three-alternative format. The pattern survives within-DCE and cross-format consistency exclusions and flexible cost specifications. The evidence rejects context-invariant valuation and shows that greater choice coherence need not imply convergence to context-independent welfare estimates. We recommend multiple cost vectors and pre-specified sensitivity checks in DCE validation.",
+      "abstract_cn": "本研究检验成本向量设计是否影响离散选择实验（DCE）的福利估计，以及重复选择经验或DCE前开放式支付意愿（OE WTP）引出是否减弱这种依赖性。在一项对5917名波兰成年人的随机调查中，受访者在三种成本向量、两种选择集规模和两种OE WTP时点下对塔特拉国家公园的被动森林保护进行估值。较高的成本向量一致地产生较低的估计成本边际效用和较高的WTP。相同的标价在较高向量情境中也更常被接受，且在DCE之后陈述的OE WTP随所遇到的向量而增加。选择随经验变得更加内部一致，但在最后的选择任务中WTP仍因向量而异。向量依赖性在二备选格式中保持稳定，在三备选格式中减弱但未消失。该模式在DCE内和跨格式一致性排除以及灵活成本设定下依然存在。证据否定了情境不变估值，并表明更高的选择连贯性未必意味着收敛于情境无关的福利估计。我们建议在DCE验证中使用多种成本向量和预先设定的敏感性检验。",
+      "abstract_snippet_en": "This study tests whether cost-vector design affects welfare estimates from discrete choice experiments (DCEs), and whether repeated choice experience or a pre-DCE open-ended willingness-to-pay (OE WTP)...",
+      "doi": "10.1016/j.jeem.2026.103436",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001567?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19985,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19985,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:12:56+00:00",
+        "source_hash": "50305a3ff6390ad61dad956e77ea7742a37aa25d879a068841cd682e3d1fd9b5"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103441",
+      "sequence": 17,
+      "source_sequence": 17,
+      "article_type": "research-article",
+      "title_en": "Stormy futures? The impact of climatic shocks on retirement savings",
+      "title_cn": "风暴般的未来？气候冲击对退休储蓄的影响",
+      "authors": [
+        "Merve Kucuk",
+        "Mehmet A. Ulubasoglu"
+      ],
+      "abstract_en": "Climatic shocks are increasingly influencing individuals’ long-term financial decisions. We utilize longitudinal administrative data on Australian retirement contributions to examine the impact of natural disasters on retirement savings. Exploiting the 2010–2011 Queensland floods as a natural experiment, we find no statistically significant change in total retirement contributions. However, contributions made from pre-tax income (concessional contributions) increase temporarily. This response is concentrated among older individuals and wage earners, and does not appear to reflect changes in income. Our findings provide important insights into retirement saving as an adaptive financial response to major climatic shocks.",
+      "abstract_cn": "气候冲击正日益影响个人的长期财务决策。我们利用澳大利亚退休缴费的纵向行政数据，考察自然灾害对退休储蓄的影响。以2010-2011昆士兰洪水作为自然实验，我们发现退休缴费总额没有统计显著变化。然而，来自税前收入的缴费（优惠性缴费）暂时增加。这一反应集中于年长者和工薪劳动者，且似乎并不反映收入的变化。我们的发现为退休储蓄作为对重大气候冲击的适应性财务反应提供了重要见解。",
+      "abstract_snippet_en": "Climatic shocks are increasingly influencing individuals’ long-term financial decisions. We utilize longitudinal administrative data on Australian retirement contributions to examine the impact of natural...",
+      "doi": "10.1016/j.jeem.2026.103441",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001610?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19984,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19984,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:12:58+00:00",
+        "source_hash": "0188aa2aa7f92fbb09fbd2e5971af14e0e01af1dbb412646b6219f3bf29198c2"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103443",
+      "sequence": 18,
+      "source_sequence": 18,
+      "article_type": "research-article",
+      "title_en": "Shining a light on nature: The unintended biodiversity costs of photovoltaic deployment",
+      "title_cn": "照亮自然：光伏部署的意外生物多样性成本",
+      "authors": [
+        "Yufei Li",
+        "Pengfei Liu",
+        "Lina Meng"
+      ],
+      "abstract_en": "Large-scale solar installations support the transition to low-carbon electricity but also occupy land that provides wildlife habitat. We examine changes in bird observations following photovoltaic deployment in the United States using data from 2003 to 2021. A difference-in-differences analysis of eBird, a source of birdwatching records contributed by the public, finds a substantial decline in recorded bird counts following installation. The estimated decline is considerably smaller in the Breeding Bird Survey, a standardized monitoring program. Changes in land cover and differences in responses across bird species provide suggestive evidence consistent with habitat disruption. Our results inform the balance between solar energy expansion and habitat conservation.",
+      "abstract_cn": "大规模太阳能装置支持向低碳电力转型，但也占用提供野生动物栖息地的土地。我们利用2003至2021的数据，考察美国光伏部署后鸟类观测记录的变化。基于公众贡献的观鸟记录来源eBird的双重差分分析发现，安装后记录的鸟类数量大幅下降。在标准化监测项目“繁殖鸟类调查”中，估计的下降幅度要小得多。土地覆盖的变化以及不同鸟类物种间响应的差异提供了与栖息地破坏相一致的提示性证据。我们的结果有助于权衡太阳能扩张与栖息地保护之间的关系。",
+      "abstract_snippet_en": "Large-scale solar installations support the transition to low-carbon electricity but also occupy land that provides wildlife habitat. We examine changes in bird observations following photovoltaic deployment...",
+      "doi": "10.1016/j.jeem.2026.103443",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001634?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19983,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19983,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:13:00+00:00",
+        "source_hash": "0f0e5d98ee1ad4b0e96f11c0b113c099f65b16fc42661cf47168f73de1db8207"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103444",
+      "sequence": 19,
+      "source_sequence": 19,
+      "article_type": "research-article",
+      "title_en": "Where does the marginal methane molecule come from? Implications of LNG exports for US natural gas supply and methane emissions",
+      "title_cn": "",
+      "authors": [
+        "Brian C. Prest"
+      ],
+      "abstract_en": "US exports of liquefied natural gas have surged over the past decade and are projected to more than double again by 2030 as more capacity is built. This has raised concerns about upward pressure on domestic energy prices as well as increased methane emissions from expanded oil and gas production. The magnitude of potential increases in natural gas prices depends on how much US supply is anticipated to respond, and impacts on methane emissions will depend on which oil and gas basins that supply will come from because methane leak rates vary dramatically across basins. Using a dataset on more than 1 million US oil and gas wells, I model the spatially heterogeneous supply responses to US export demand for both US natural gas and crude oil to estimate the impacts on domestic energy prices and the effective methane leak rates of marginal supply. Gas export demand mostly spurs marginal gas supply from Appalachia where methane leak rates are low, yielding effective methane leak rates more than 40% below the national average. Oil export demand mostly spurs production from the Permian Basin with effective leak rates nearly 3 times the national average. A gas export demand shock equivalent to roughly 1% of US supply drives larger gas price effects (+2.4% per billion cubic feet/day) than estimated in other studies, while oil export demand of similar magnitude has smaller impacts on oil prices (+0.9% per 100k barrels/day).",
+      "abstract_cn": "",
+      "abstract_snippet_en": "US exports of liquefied natural gas have surged over the past decade and are projected to more than double again by 2030 as more capacity is built. This has raised concerns about upward pressure on...",
+      "doi": "10.1016/j.jeem.2026.103444",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001646?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19982,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19982,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "pending",
+        "provider": "",
+        "prompt_version": "",
+        "glossary_version": "1"
+      },
+      "quality_flags": [
+        "title_cn_missing",
+        "abstract_cn_missing"
+      ],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103442",
+      "sequence": 20,
+      "source_sequence": 20,
+      "article_type": "research-article",
+      "title_en": "Constrained adaptation: Extreme temperatures and energy intensity in manufacturing firms",
+      "title_cn": "受约束的适应：极端温度与制造业企业的能源强度",
+      "authors": [
+        "Xuhui Huang",
+        "Robert J.R. Elliott",
+        "Ning Zhang"
+      ],
+      "abstract_en": "This paper examines theoretically and empirically how extreme temperatures affect the energy intensity of manufacturing firms. A conceptual framework outlines the mechanisms linking temperature and energy intensity, which we test by applying a semi-parametric model to firm-level and climatic data from 2007 to 2015. Compared to temperate days (15–20 ∘C), each additional day with temperatures below −5 ∘C or above 30 ∘C increases energy intensity by 0.97% and 0.47%, respectively. The mechanism analysis reveals asymmetric patterns. Cold extremes increase energy intensity primarily through fossil fuel use for heating, while heat extremes operate through output reductions as electricity supply constraints undermine firms’ investments in cooling equipment. The impact is concentrated among private and small firms and varies across sectors. Climate-scenario analysis implies that energy intensity will increase by 6.66–10.96% (2040–2060) and 10.55–23.49% (2090–2100), with output losses of 5.69–20.60% (equivalent to 4.9–17.7% of 2015 industrial value added), highlighting the need for proactive adaptation policies.",
+      "abstract_cn": "本文从理论和实证两方面考察极端温度如何影响制造业企业的能源强度。一个概念框架勾勒了温度与能源强度之间的关联机制，我们通过将半参数模型应用于2007至2015年的企业层面和气候数据来检验该框架。与温和日（15-20 ∘C）相比，温度低于−5 ∘C或高于30 ∘C的每一天分别使能源强度增加0.97%和0.47%。机制分析揭示了非对称模式。极端寒冷主要通过用于供暖的化石燃料使用提高能源强度，而极端高温则通过产出下降发挥作用，因为电力供应约束削弱了企业对冷却设备的投资。影响集中在私营企业和小型企业，并因行业而异。气候情景分析意味着能源强度将增加6.66-10.96%（2040-2060）和10.55-23.49%（2090-2100），产出损失为5.69-20.60%（相当于2015工业增加值的4.9-17.7%），凸显了采取前瞻性适应政策的必要性。",
+      "abstract_snippet_en": "This paper examines theoretically and empirically how extreme temperatures affect the energy intensity of manufacturing firms. A conceptual framework outlines the mechanisms linking temperature and...",
+      "doi": "10.1016/j.jeem.2026.103442",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001622?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19981,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19981,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:13:35+00:00",
+        "source_hash": "7517a9a32544e46a721f1b1a831cc558e160c006d406f45692f6ca256bfb03e0"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103413",
+      "sequence": 21,
+      "source_sequence": 21,
+      "article_type": "research-article",
+      "title_en": "Air pollution and conflict in West Africa: The effects of the Harmattan dust",
+      "title_cn": "西非的空气污染与冲突：哈马丹沙尘的影响",
+      "authors": [
+        "A. Delgerchuluun",
+        "K. Kis-Katos",
+        "K. Perlik"
+      ],
+      "abstract_en": "We study the impact of dust-driven pollution on social conflict in West Africa, exploiting exogenous variation in PM2.5 concentrations caused by Saharan dust transported by Harmattan winds. Using a monthly panel covering 16 West African countries from 2003 to 2017, we combine satellite-derived PM2.5 data with geo-referenced conflict events. We instrument PM2.5 using dust emissions from the Bodélé Depression interacted with northeasterly Harmattan winds. We find that a one standard deviation increase in PM2.5 reduces the likelihood of conflict by 0.13 percentage points. The effects are concentrated in riots, one-sided violence, ethnic and religious conflict, and conflicts involving non-local actors. Similarly, we find that resource-related conflicts increase. The findings suggest that severe dust episodes constrain mobility, visibility, and social interaction, thereby reducing opportunities for violent confrontation, even as they intensify competition over scarce resources.",
+      "abstract_cn": "我们研究沙尘驱动的污染对西非社会冲突的影响，利用由哈马丹风输送的撒哈拉沙尘所引起的PM2.5浓度的外生变化。使用覆盖16个西非国家从2003到2017的月度面板数据，我们将卫星衍生的PM2.5数据与地理参照的冲突事件相结合。我们使用来自博德莱洼地的沙尘排放与东北向哈马丹风交互作为PM2.5的工具变量。我们发现，PM2.5每增加一个标准差，冲突的可能性降低0.13个百分点。效应集中在骚乱、单方面暴力、族群和宗教冲突以及涉及非本地行为者的冲突中。同样，我们发现与资源相关的冲突增加。研究结果表明，严重的沙尘事件限制了流动性、能见度和社会互动，从而减少了暴力对抗的机会，即使它们加剧了对稀缺资源的竞争。",
+      "abstract_snippet_en": "We study the impact of dust-driven pollution on social conflict in West Africa, exploiting exogenous variation in PM2.5 concentrations caused by Saharan dust transported by Harmattan winds. Using a...",
+      "doi": "10.1016/j.jeem.2026.103413",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001336?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19980,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19980,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:13:37+00:00",
+        "source_hash": "b4adc5d9ae24532d98052c86f34ebe115715e42c8eed52355b1c724bfd0af065"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103425",
+      "sequence": 22,
+      "source_sequence": 22,
+      "article_type": "research-article",
+      "title_en": "Why did air conditioning adoption accelerate faster than predicted? Evidence from Mexico",
+      "title_cn": "为什么空调的采用速度比预测的更快？来自墨西哥的证据",
+      "authors": [
+        "Lucas W. Davis",
+        "Paul Gertler"
+      ],
+      "abstract_en": "A common theme in the vast literature on climate change is the estimation of models using historical data to make predictions many decades into the future. Although there is a large and growing number of these types of studies, researchers rarely return later to check the accuracy of their predictions. In this paper, we perform such an exercise. In Davis and Gertler (2015), we used household-level microdata from Mexico to predict future air conditioning adoption as a function of income and temperature. Revisiting these predictions with 12 years of additional data, we find that air conditioning in Mexico has accelerated, significantly exceeding our predictions. This large prediction gap is not explained by income growth, rising temperatures, migration patterns, or an overly restrictive model. Instead, the evidence points to decreased electricity prices and technological change in air conditioning as potential explanations.",
+      "abstract_cn": "气候变化大量文献中的一个常见主题是，利用历史数据估计模型以对未来数十年进行预测。尽管这类研究数量庞大且不断增长，但研究人员很少事后回头检验其预测的准确性。在本文中，我们进行了这样一项检验。在 Davis and Gertler（2015）中，我们使用来自墨西哥的家庭层面微观数据，将未来空调采用作为收入和温度的函数进行预测。利用 12 年的额外数据重新审视这些预测，我们发现墨西哥的空调采用已经加速，显著超出了我们的预测。这一巨大的预测差距无法由收入增长、气温上升、迁移模式或过于严格的模型来解释。相反，证据指向电价下降和空调领域的技术变革作为潜在解释。",
+      "abstract_snippet_en": "A common theme in the vast literature on climate change is the estimation of models using historical data to make predictions many decades into the future. Although there is a large and growing number...",
+      "doi": "10.1016/j.jeem.2026.103425",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001452?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19979,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19979,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:13:38+00:00",
+        "source_hash": "87cc218b038cd50a8c8d42769a9f13655137af63d183506d983bf6360e795a42"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jeem.2026.103438",
+      "sequence": 23,
+      "source_sequence": 23,
+      "article_type": "research-article",
+      "title_en": "Energy shocks and the climate transition",
+      "title_cn": "能源冲击与气候转型",
+      "authors": [
+        "David Comerford",
+        "Alessandro Spiganti"
+      ],
+      "abstract_en": "We present a two-sector growth model in which a representative agent invests in fossil fuel-based energy and renewable energy. These differ in capital intensity and project durations: fossil investments have lower upfront costs and more front-loaded payoffs; clean investments are more capital-intensive and have longer cost-recovery periods. We show that a negative economic shock (such as an energy supply shock or recession) leads to both cuts in total investment and a shift in the composition of the remaining investment towards fossil fuel projects. This delays the clean energy transition, even if renewable energy is cost-effective on a levelised cost basis, implying a role for policies to sustain clean investment during recessions. We discuss how this mechanism can be amplified by higher interest rates, pro-cyclical climate policies, perceived risk, and financial frictions.",
+      "abstract_cn": "我们构建了一个两部门增长模型，其中代表性主体投资于化石燃料能源和可再生能源。二者在资本密集度和项目期限上存在差异：化石燃料投资的前期成本较低，收益更集中于前期；清洁能源投资资本密集度更高，成本回收期更长。我们表明，负向经济冲击（如能源供给冲击或衰退）会导致总投资削减，同时使剩余投资的构成向化石燃料项目倾斜。这延缓了清洁能源转型，即使可再生能源在平准化成本基础上具有成本效益，这意味着政策在衰退期间支持清洁投资可以发挥作用。我们讨论了更高利率、顺周期气候政策、感知风险和金融摩擦如何放大这一机制。",
+      "abstract_snippet_en": "We present a two-sector growth model in which a representative agent invests in fossil fuel-based energy and renewable energy. These differ in capital intensity and project durations: fossil investments...",
+      "doi": "10.1016/j.jeem.2026.103438",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001580?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/141/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/00950696",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19978,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19978,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:13:40+00:00",
+        "source_hash": "c162f1d60f92a17eb0e8ff2aa6b096043b3a818330c03a2443dfb8a4a7d5467f"
+      },
+      "quality_flags": [],
       "china_relevance": {
         "status": "no",
         "evidence": "no substantive China signal",
@@ -605,80 +1495,53 @@
   "quality": {
     "roster_match": true,
     "order_preserved": true,
-    "roster_transport": "official-page-read",
-    "roster_authority": "official-issue-page",
-    "roster_match_scope": "official-publisher-issue-full",
+    "roster_transport": "sciencedirect-rss",
+    "roster_authority": "publisher-rss",
+    "roster_match_scope": "rss-volume-items",
     "rss_url": "https://rss.sciencedirect.com/publication/science/00950696",
-    "official_item_count": 11,
-    "publishable_item_count": 9,
-    "excluded_item_count": 2,
-    "excluded_items": [
-      {
-        "doi": "10.1016/s0095-0696(26)00141-5",
-        "title_en": "Editorial Board",
-        "source_sequence": 1,
-        "source_id": "pii:S0095069626001415",
-        "article_type": "editorial",
-        "reason": "editorial_material",
-        "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001415"
-      },
-      {
-        "doi": "10.1016/j.jeem.2026.103394",
-        "title_en": "Corrigendum to “Power plays in the jungle: Political alignment and environmental degradation in Colombia” [J. Environ. Econ. Manag. 138 (2026) 103335]",
-        "source_sequence": 10,
-        "source_id": "pii:S0095069626001142",
-        "article_type": "correction",
-        "reason": "correction_notice",
-        "source_url": "https://www.sciencedirect.com/science/article/pii/S0095069626001142"
-      }
-    ],
-    "doi_complete": 9,
-    "authors_complete": 9,
-    "abstract_en_complete": 9,
-    "translation_complete": 9,
+    "official_item_count": 23,
+    "publishable_item_count": 23,
+    "excluded_item_count": 0,
+    "excluded_items": [],
+    "doi_complete": 23,
+    "authors_complete": 23,
+    "abstract_en_complete": 23,
+    "translation_complete": 21,
     "duplicate_count": 0,
     "flags": [
-      "publisher_rss_reverse_order_normalized"
+      "publisher_html_blocked_sciencedirect_rss_fallback",
+      "publisher_rss_reverse_order_normalized",
+      "official_order_unverified",
+      "translation_incomplete"
     ],
     "content_counts": {
-      "official_items": 11,
-      "observed_items": 11,
-      "publishable_items": 9,
-      "research_articles": 9,
+      "official_items": 23,
+      "observed_items": 23,
+      "publishable_items": 23,
+      "research_articles": 23,
       "comments": 0,
       "short_communications": 0,
-      "corrections": 1,
-      "editorial_material": 1,
+      "corrections": 0,
+      "editorial_material": 0,
       "front_matter": 0,
       "other_excluded": 0,
-      "catalog_content_items": 10
-    },
-    "official_roster_evidence": {
-      "captured_at": "2026-10-18T17:23:14.958Z",
-      "official_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/vol/140/suppl/C",
-      "method": "official-page-read",
-      "item_count": 9,
-      "excluded_item_count": 2,
-      "archive_reordered": false,
-      "sequence_sha256": "367da3cc77cd34bea10b19db359414178b3a0968a08667f2498b3f9f2f277a89",
-      "privacy_fields_stored": false
-    },
-    "publisher_page_status": "first-party-observed"
+      "catalog_content_items": 23
+    }
   },
   "content_counts": {
-    "official_items": 11,
-    "observed_items": 11,
-    "publishable_items": 9,
-    "research_articles": 9,
+    "official_items": 23,
+    "observed_items": 23,
+    "publishable_items": 23,
+    "research_articles": 23,
     "comments": 0,
     "short_communications": 0,
-    "corrections": 1,
-    "editorial_material": 1,
+    "corrections": 0,
+    "editorial_material": 0,
     "front_matter": 0,
     "other_excluded": 0,
-    "catalog_content_items": 10
+    "catalog_content_items": 23
   },
-  "content_status": "complete",
-  "source_status": "official_verified",
-  "publication_state": "ready"
+  "content_status": "translation_partial",
+  "source_status": "publisher_verified",
+  "publication_state": "translation_partial"
 }

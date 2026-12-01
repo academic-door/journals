@@ -1,37 +1,38 @@
 {
   "schema_version": "1.0",
-  "issue_id": "jedc-193-c",
+  "issue_id": "jedc-194-c",
   "journal_id": "jedc",
   "journal_name": "Journal of Economic Dynamics and Control",
-  "volume": "193",
+  "volume": "194",
   "issue": "C",
-  "issue_label": "Vol. 193",
-  "publication_date": "December 2026",
-  "source_url": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/193/suppl/C",
-  "retrieved_at": "2026-11-04T06:43:42+00:00",
-  "expected_article_count": 10,
-  "research_article_count": 10,
+  "issue_label": "Vol. 194",
+  "publication_date": "January 2027",
+  "source_url": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+  "retrieved_at": "2026-12-01T16:24:23+00:00",
+  "expected_article_count": 12,
+  "research_article_count": 12,
   "status": "incomplete",
   "development_sample": false,
   "articles": [
     {
-      "paper_id": "doi:10.1016/j.jedc.2026.105424",
+      "paper_id": "doi:10.1016/j.jedc.2026.105443",
       "sequence": 1,
       "source_sequence": 1,
       "article_type": "research-article",
-      "title_en": "Persistent and transitory inflation in the euro area: Insights from global and domestic shocks",
-      "title_cn": "欧元区的持久性与暂时性通胀：来自全球与国内冲击的洞见",
+      "title_en": "When mortality jumps: Optimal portfolio design for defined contribution pension schemes",
+      "title_cn": "当死亡率跳跃时：确定缴费型养老金计划的最优投资组合设计",
       "authors": [
-        "Clemente Pinilla-Torremocha"
+        "Davide Feleppa",
+        "Immacolata Oliva"
       ],
-      "abstract_en": "This paper investigates the post-COVID inflation surge in the euro area, combining three features: decomposition of long-term trends and business-cycle dynamics—such as potential GDP, trend inflation, output-gap, and inflation-gap; time-varying volatility and fat-tailed distributions to accommodate extreme observations; and structural shock identification, distinguishing shocks by their persistence (permanent-vs.-transitory) and domain (global-vs.-domestic, demand-vs.-supply, or energy-specific). Unlike the existing literature, findings show that domestic supply shocks feed into the persistent component of euro area inflation, raising trend inflation to 3% by 2022. Demand shocks—domestic and global—manifest in the transitory component (inflation gap), explaining 85% of the post-COVID inflation surge.",
-      "abstract_cn": "本文研究新冠疫情后欧元区的通胀飙升，结合三个特征：长期趋势与商业周期动态的分解——如潜在GDP、趋势通胀、产出缺口和通胀缺口；时变波动率和厚尾分布以容纳极端观测值；以及结构冲击识别，按持续性（永久性与暂时性）和领域（全球与国内、需求与供给、或能源特定）区分冲击。与现有文献不同，研究结果表明，国内供给冲击渗入欧元区通胀的持久成分，将趋势通胀提高2022至3%。需求冲击——国内和全球——体现在暂时成分（通胀缺口）中，解释了新冠疫情后通胀飙升的85%。",
-      "abstract_snippet_en": "This paper investigates the post-COVID inflation surge in the euro area, combining three features: decomposition of long-term trends and business-cycle dynamics—such as potential GDP, trend inflation,...",
-      "doi": "10.1016/j.jedc.2026.105424",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001697?dgcid=rss_sd_all",
-      "publication_date": "December 2026",
+      "abstract_en": "This paper analyzes optimal portfolio allocation in defined contribution pension schemes under joint exposure to mortality and financial jump risks. We develop a continuous-time framework in which both mortality intensity and financial asset prices follow jump–diffusion dynamics, extending standard pension models with continuous mortality and diffusion-based markets. The member’s objective combines expected terminal wealth maximization with downside risk control via Conditional Value-at-Risk (CVaR), generating a time inconsistent stochastic control problem. We reformulate the problem as a bilevel optimization structure: for a fixed CVaR threshold, the inner problem reduces to a standard stochastic control problem, while the outer problem becomes a one-dimensional convex minimization. Using inf-convolution regularization and a probabilistic gradient representation derived from Feynman–Kac theory, we establish existence, uniqueness, and differentiability properties of the value function, thereby ensuring analytical tractability of the model. These results provide a rigorous foundation for numerical implementation through semi-Lagrangian schemes combined with gradient-based optimization. Numerical experiments quantify the impact of mortality jumps and mortality-linked derivatives on optimal portfolio policies. In particular, short-maturity longevity derivatives enhance downside protection, and appropriately structured hedging of mortality jump risk improves tail risk measures without reducing expected terminal wealth.",
+      "abstract_cn": "本文分析了在同时暴露于死亡率和金融跳跃风险下的确定缴费型养老金计划中的最优投资组合配置。我们构建了一个连续时间框架，其中死亡率强度和金融资产价格均遵循跳跃-扩散动态，从而将标准养老金模型拓展至包含连续死亡率和基于扩散的市场。会员的目标将预期终端财富最大化与通过条件在险价值（CVaR）进行的下行风险控制相结合，产生了一个时间不一致的随机控制问题。我们将该问题重新表述为双层优化结构：对于固定的CVaR阈值，内层问题简化为标准随机控制问题，而外层问题则变为一维凸最小化。利用下卷积正则化和源自Feynman–Kac理论的概率梯度表示，我们建立了值函数的存在性、唯一性和可微性性质，从而确保了模型的解析可处理性。这些结果为通过半拉格朗日格式结合基于梯度的优化进行数值实现提供了严谨的基础。数值实验量化了死亡率跳跃和死亡率关联衍生品对最优投资组合策略的影响。特别地，短期限长寿衍生品增强了下行保护，而对死亡率跳跃风险进行适当结构的对冲可在不降低预期终端财富的情况下改善尾部风险度量。",
+      "abstract_snippet_en": "This paper analyzes optimal portfolio allocation in defined contribution pension schemes under joint exposure to mortality and financial jump risks. We develop a continuous-time framework in which both...",
+      "doi": "10.1016/j.jedc.2026.105443",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001880?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/193/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
         "roster": "https://rss.sciencedirect.com/publication/science/01651889",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
@@ -44,16 +45,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 17198,
-                "resets_at": "2026-11-04T10:37:24+00:00",
+                "remaining": 19796,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 17198,
-            "resets_at": "2026-11-04T10:37:24+00:00",
+            "remaining": 19796,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -65,8 +66,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-11-04T06:43:44+00:00",
-        "source_hash": "cb29f661e540c0100183f2b853b02cc1d9950160d8c80750394f09a0851ad16c"
+        "translated_at": "2026-12-01T16:24:25+00:00",
+        "source_hash": "e6ae0d3797db177485a1f27b4df0da1a040409d4f41ca71b6aa9e5a8af2daad9"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -77,25 +78,23 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jedc.2026.105423",
+      "paper_id": "doi:10.1016/j.jedc.2026.105442",
       "sequence": 2,
       "source_sequence": 2,
       "article_type": "research-article",
-      "title_en": "High frequency measurement of consumer price inflation using scanner data",
-      "title_cn": "使用扫描数据高频测度消费者价格通胀",
+      "title_en": "The Sequential Endogenous Grid Method",
+      "title_cn": "序贯内生网格法",
       "authors": [
-        "Daniel Melser",
-        "Robert J. Hill",
-        "Alicia Rambaldi"
+        "Alan Lujan"
       ],
-      "abstract_en": "Consumer price inflation is conventionally measured at a monthly or quarterly frequency. However, the increased availability of electronic point-of-sale data (scanner data) raises the possibility of constructing indexes at higher frequencies, such as weekly. This is likely to benefit many users, such as central banks, who closely follow consumer price trends. A key challenge in building high frequency weekly price indexes is intertemporal substitution. The dependence of current expenditures on past prices can introduce bias into the index. The paper proposes a novel solution to address this problem. We construct low frequency cost-of-living comparisons between two spans of weeks. Then show how to identify high-frequency weekly price changes from these low frequency multi-week price comparisons. Our approach to constructing weekly indexes is illustrated using a large US scanner data set from 2006 to 2020. We find modest increases in the variability of weekly compared with monthly indexes. Our results highlight that high frequency weekly indexes can be readily constructed in practice and that they are likely to provide new insights to policymakers.",
-      "abstract_cn": "消费者价格通胀通常按月或按季度频率测度。然而，电子销售点数据（扫描数据）可得性的提高，使得构建更高频率（如周度）指数的可能性增加。这可能使许多使用者受益，例如密切关注消费者价格趋势的中央银行。构建高频周度价格指数的一个关键挑战是跨期替代。当前支出对过去价格的依赖可能给指数带来偏误。本文提出一种新的解决方案来应对这一问题。我们构建两个周区间之间的低频生活成本比较。然后展示如何从这些低频多周价格比较中识别高频周度价格变化。我们使用2006至2020期间的一个大型美国扫描数据集来说明构建周度指数的方法。我们发现，与月度指数相比，周度指数的变异性有适度增加。我们的结果强调，高频周度指数在实践中可以 readily 构建，并且很可能为政策制定者提供新的洞见。",
-      "abstract_snippet_en": "Consumer price inflation is conventionally measured at a monthly or quarterly frequency. However, the increased availability of electronic point-of-sale data (scanner data) raises the possibility of...",
-      "doi": "10.1016/j.jedc.2026.105423",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001685?dgcid=rss_sd_all",
-      "publication_date": "December 2026",
+      "abstract_en": "Heterogeneous-agent models with multiple decisions face a computational dilemma. Joint optimization over all choices is slow; strong separability restrictions speed computation but rule out economically interesting interactions. I introduce Sequential EGM (EGMn), which eases this tension by decomposing the problem into sequential stages so that each stage can exploit the Endogenous Grid Method’s closed-form inversion, chaining speed gains across decisions wherever separable utility or an invertible transition permits it. The resulting curvilinear grids require interpolation that respects their structure, so I develop ENGINE (ENdogenous Grid INterpolation and Extrapolation), which exploits the index structure inherited from exogenous grids, with no construction step and no triangulation. In the canonical liquid-illiquid household block, EGMn solves an order of magnitude faster than the nested method in serial and 3.7 to 7.9 times faster at sixteen threads. Replacing existing curvilinear interpolation with ENGINE cuts full-solve time 2.8- to 4.5-fold at matched accuracy.",
+      "abstract_cn": "具有多重决策的异质性主体模型面临计算困境。对所有选择进行联合优化速度缓慢；强可分性限制虽能加快计算，却排除了具有经济意义的交互作用。我引入序贯EGM（EGMn），通过将问题分解为序贯阶段来缓解这一矛盾，使每个阶段都能利用内生网格法的闭式反演，在可分效用或可逆转移允许的情况下，将速度收益跨决策串联起来。由此产生的曲线网格需要尊重其结构的插值方法，因此我开发了ENGINE（内生网格插值与外推），它利用继承自外生网格的索引结构，无需构建步骤，也无需三角剖分。在典型的流动性-非流动性家庭区块中，EGMn在串行情况下比嵌套方法快一个数量级，在十六线程下快3.7至7.9倍。用ENGINE替换现有曲线插值，在匹配精度下将完整求解时间缩短2.8至4.5倍。",
+      "abstract_snippet_en": "Heterogeneous-agent models with multiple decisions face a computational dilemma. Joint optimization over all choices is slow; strong separability restrictions speed computation but rule out economically...",
+      "doi": "10.1016/j.jedc.2026.105442",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001879?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/193/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
         "roster": "https://rss.sciencedirect.com/publication/science/01651889",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
@@ -108,16 +107,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 17197,
-                "resets_at": "2026-11-04T10:37:24+00:00",
+                "remaining": 19795,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 17197,
-            "resets_at": "2026-11-04T10:37:24+00:00",
+            "remaining": 19795,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -129,8 +128,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-11-04T06:43:46+00:00",
-        "source_hash": "8cd615af8ed52b8417a25f09d15e878f091582f059f31d97cf18006b41be5c5c"
+        "translated_at": "2026-12-01T16:24:28+00:00",
+        "source_hash": "c00353d4d7879d0beb44c8a16320e40b46eb97c7bca208452b4658e8d36643e5"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -141,25 +140,23 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jedc.2026.105420",
+      "paper_id": "doi:10.1016/j.jedc.2026.105441",
       "sequence": 3,
       "source_sequence": 3,
       "article_type": "research-article",
-      "title_en": "On the role of uncertainty in timing environmental policies",
-      "title_cn": "论不确定性在环境政策时机中的作用",
+      "title_en": "Computing and learning stationary mean field equilibria with low-dimensional interactions: Algorithms and applications",
+      "title_cn": "计算与学习具有低维交互的平稳平均场均衡：算法与应用",
       "authors": [
-        "Christian Oliver Ewald",
-        "Tiancheng Pei",
-        "Yihan Zou"
+        "Bar Light"
       ],
-      "abstract_en": "We develop a real options framework for the optimal timing of climate policy when both economic cost and stocks of environmental pollutants evolve stochastically and are correlated. By modelling environmental damage as a mean-reverting pollution stock jointly driven with uncertain economic losses, we extend the single-uncertainty specifications of Pindyck (2000) and the uncorrelated two-dimensional specification of Pindyck (2002). The resulting policy-adoption problem is formulated as a two-dimensional variational inequality (VI). We derive the post-policy value function in closed form and obtain an analytical necessary-condition curve that provides a sub-optimal stopping rule. Consistent with the correction of the proposed closed-form pre-policy stopping solutions by Balikcioglu et al. (2011), we compute the pre-policy value function and the globally optimal boundary numerically from the contact set of the VI.Across the configurations considered, the optimal stopping boundary is decreasing and predominantly convex in the pollution stock. The effect of uncertainty on policy timing is not uniform. In the main sensitivity exercise, positive correlation causes greater pollution-stock volatility to lower the boundary and accelerate adoption, whereas greater economic-cost volatility raises the boundary, with a smaller additional increase at higher volatility levels. Under negative correlation, greater volatility in either state variable raises the boundary and delays adoption. Under the nested single-uncertainty and uncorrelated zero-decay benchmark specifications (Pindyck, 2000, 2002), our numerical solutions produce the conventional uncertainty-delay ordering, qualitatively consistent with the corrected numerical boundaries reported by Balikcioglu et al. (2011). In a positively correlated extension of the uncorrelated two-dimensional benchmark, however, greater economic-cost volatility lowers the boundary. Policy timing therefore depends on the full joint-risk specification and the broader parameter configuration, rather than on volatility or correlation considered alone.",
-      "abstract_cn": "我们构建了一个实物期权框架，用于确定气候政策的最优时机，其中经济成本和环境污染物存量均随机演化且相互相关。通过将环境损害建模为与不确定经济损失共同驱动的均值回归污染存量，我们扩展了Pindyck（2000）的单一不确定性设定以及Pindyck（2002）的不相关二维设定。由此得到的政策采纳问题被表述为二维变分不等式（VI）。我们以闭式形式推导出政策后价值函数，并获得一条解析必要条件曲线，该曲线提供了一个次优停止规则。与Balikcioglu等（2011）对 proposed closed-form pre-policy stopping solutions 的修正相一致，我们从VI的接触集数值计算政策前价值函数和全局最优边界。在所考虑的配置中，最优停止边界随污染存量递减且主要呈凸性。不确定性对政策时机的影响并不一致。在主要敏感性分析中，正相关导致更大的污染存量波动性降低边界并加速采纳，而更大的经济成本波动性则提高边界，且在更高波动性水平下额外增幅较小。在负相关下，任一状态变量的更大波动性都会提高边界并延迟采纳。在嵌套的单一不确定性和不相关零衰减基准设定（Pindyck，2000，2002）下，我们的数值解产生了传统的“不确定性—延迟”排序，在定性上与Balikcioglu等（2011）报告的修正数值边界一致。然而，在不相关二维基准的正相关扩展中，更大的经济成本波动性会降低边界。因此，政策时机取决于完整的联合风险设定和更广泛的参数配置，而非仅取决于波动性或相关性。",
-      "abstract_snippet_en": "We develop a real options framework for the optimal timing of climate policy when both economic cost and stocks of environmental pollutants evolve stochastically and are correlated. By modelling environmental...",
-      "doi": "10.1016/j.jedc.2026.105420",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S016518892600165X?dgcid=rss_sd_all",
-      "publication_date": "December 2026",
+      "abstract_en": "Mean field equilibrium (MFE) has emerged as a computationally tractable solution concept for large dynamic games. However, computing MFE remains challenging due to nonlinearities and the absence of contraction properties, limiting its reliability for counterfactual analysis and comparative statics. This paper studies dynamic models in which agents interact through a small number of functions of the population distribution, with particular emphasis on the scalar case. Such low-dimensional interactions naturally arise in a wide range of applications in economics and operations. The main contribution of this paper is to introduce iterative algorithms that leverage this structure and have provide global convergence guarantees for computing and learning MFE under mild assumptions. Unlike existing approaches, our algorithms do not require monotonicity or contraction properties. We also provide model-free algorithms that learn an approximate MFE from simulation using reinforcement learning methods, without requiring prior knowledge of payoff or transition functions. Beyond computation, we establish existence of stationary MFE for non-compact state spaces. For scalar interactions, we also derive analytical comparative statics without requiring monotonicity of the equilibrium mapping. We apply our methods to classical models of dynamic competition, including capacity competition; to heterogeneous-agent macroeconomic models; and to models motivated by online marketplaces and learning, including inventory competition, ridesharing, and social learning. The applications illustrate how changes in market parameters affect equilibrium outcomes and how the algorithms can be used for reliable counterfactual analysis.",
+      "abstract_cn": "平均场均衡（MFE）已成为大型动态博弈中一种计算上可处理的解概念。然而，由于非线性以及缺乏收缩性质，计算MFE仍然具有挑战性，限制了其在反事实分析和比较静态分析中的可靠性。本文研究代理人通过少数几个关于人口分布的函数进行交互的动态模型，特别侧重于标量情形。这种低维交互自然出现在经济学和运营领域的广泛应用中。本文的主要贡献是引入利用这种结构的迭代算法，并在温和假设下为计算和学习MFE提供全局收敛保证。与现有方法不同，我们的算法不需要单调性或收缩性质。我们还提供了无模型算法，使用强化学习方法从模拟中学习近似MFE，而不需要关于支付或转移函数的先验知识。除计算之外，我们还为非紧状态空间建立了平稳MFE的存在性。对于标量交互，我们还推导了解析比较静态，而不需要均衡映射的单调性。我们将我们的方法应用于动态竞争的经典模型，包括产能竞争；应用于异质性代理人宏观经济模型；以及应用于受在线市场和在线学习启发的模型，包括库存竞争、拼车和社会学习。这些应用说明了市场参数的变化如何影响均衡结果，以及这些算法如何用于可靠的反事实分析。",
+      "abstract_snippet_en": "Mean field equilibrium (MFE) has emerged as a computationally tractable solution concept for large dynamic games. However, computing MFE remains challenging due to nonlinearities and the absence of...",
+      "doi": "10.1016/j.jedc.2026.105441",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001867?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/193/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
         "roster": "https://rss.sciencedirect.com/publication/science/01651889",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
@@ -172,16 +169,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 17196,
-                "resets_at": "2026-11-04T10:37:24+00:00",
+                "remaining": 19794,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 17196,
-            "resets_at": "2026-11-04T10:37:24+00:00",
+            "remaining": 19794,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -193,8 +190,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-11-04T06:43:49+00:00",
-        "source_hash": "d30cbdab0e12bc3645f8959e50911671b0cc78444351798b7da82ffb31a4f0f9"
+        "translated_at": "2026-12-01T16:24:31+00:00",
+        "source_hash": "a4d81e4b6c4bb724dc941f493821e4eb794438778c4138115a2d514487954b9e"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -205,23 +202,25 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jedc.2026.105422",
+      "paper_id": "doi:10.1016/j.jedc.2026.105439",
       "sequence": 4,
       "source_sequence": 4,
       "article_type": "research-article",
-      "title_en": "Support, resistance, and technical trading",
-      "title_cn": "支撑位、阻力位与技术交易",
+      "title_en": "A dynamic model of equilibrium with private information",
+      "title_cn": "私人信息下的均衡动态模型",
       "authors": [
-        "Keisuke Teeple"
+        "Maxim Engers",
+        "Monica Hartmann",
+        "Steven Stern"
       ],
-      "abstract_en": "I use coarse Bayesian updating to explain asset price levels at which the price will tend to stop and reverse. With limited attention, traders discretize the space of expected prices. I show that it is ex ante optimal for them to select an equally-spaced price grid to minimize ex post trading errors. Support and resistance levels appear in the endogenous price distribution because, as prices near a support (resistance) level, coarse Bayesians believe that the asset is underpriced (overpriced), leading to purchases (sales) and ensuing upward (downward) pressure on prices. This phenomenon is robust to the presence of rational arbitrageurs.",
-      "abstract_cn": "我使用粗粒度贝叶斯更新来解释价格倾向于停止并反转的资产价格水平。在有限注意力下，交易者将预期价格空间离散化。我证明，事前选择等间距价格网格以最小化事后交易误差是最优的。支撑位和阻力位出现在内生价格分布中，因为当价格接近支撑（阻力）位时，粗粒度贝叶斯主义者认为资产被低估（高估），从而导致买入（卖出）以及随之而来的价格上行（下行）压力。这一现象在理性套利者存在时依然稳健。",
-      "abstract_snippet_en": "I use coarse Bayesian updating to explain asset price levels at which the price will tend to stop and reverse. With limited attention, traders discretize the space of expected prices. I show that it...",
-      "doi": "10.1016/j.jedc.2026.105422",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001673?dgcid=rss_sd_all",
-      "publication_date": "December 2026",
+      "abstract_en": "This paper presents a finite-horizon, multiperiod, dynamic model of a durable goods market where owners have private information about product quality. We model product quality as changing stochastically over time and do not require monotonic depreciation. Purchase decisions depend on the endogenous quality distributions of the different types of goods for sale. The framework allows for multiple sources of nonstationarity such as changes in obsolescence and external supply over time. The market equilibrium is defined by prices, quantities, and the quality distributions of the different types of durable goods available for purchase. We use a fixed-point method to provide a formal proof of the existence of equilibrium. We discuss the challenges of computational applications and report a numerical implementation for a stylized 20-period discrete version of the model. Because we allow equilibrium to be nonstationary and quality to change non-monotonically, our framework can be extended to the housing market, the marriage market, and other markets where unobservable quality influences the product or relationship’s value over time.",
+      "abstract_cn": "本文提出了一个耐用品市场的有限期、多期动态模型，其中所有者对产品质量拥有私人信息。我们将产品质量建模为随时间随机变化，且不要求单调折旧。购买决策取决于待售不同类型商品的内生质量分布。该框架允许多种非平稳性来源，例如过时性和外部供给随时间的变化。市场均衡由价格、数量以及可供购买的不同类型耐用品的质量分布定义。我们使用不动点方法为均衡的存在性提供正式证明。我们讨论了计算应用的挑战，并报告了模型一个风格化的20期离散版本的数值实现。由于我们允许均衡是非平稳的且质量非单调变化，我们的框架可以扩展到住房市场、婚姻市场以及其他不可观测质量随时间影响产品或关系价值的市场。",
+      "abstract_snippet_en": "This paper presents a finite-horizon, multiperiod, dynamic model of a durable goods market where owners have private information about product quality. We model product quality as changing stochastically...",
+      "doi": "10.1016/j.jedc.2026.105439",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001843?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/193/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
         "roster": "https://rss.sciencedirect.com/publication/science/01651889",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
@@ -234,16 +233,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 17195,
-                "resets_at": "2026-11-04T10:37:24+00:00",
+                "remaining": 19793,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 17195,
-            "resets_at": "2026-11-04T10:37:24+00:00",
+            "remaining": 19793,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -255,8 +254,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-11-04T06:43:51+00:00",
-        "source_hash": "ed6aea731b59d52c51c48dbdd028b210df581afac1083af54db7f50c382533fc"
+        "translated_at": "2026-12-01T16:24:32+00:00",
+        "source_hash": "14cf6fa376a25beec469769f6879418fd411aec2abe242c6030da68136d39a47"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -267,23 +266,25 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jedc.2026.105421",
+      "paper_id": "doi:10.1016/j.jedc.2026.105440",
       "sequence": 5,
       "source_sequence": 5,
       "article_type": "research-article",
-      "title_en": "I think you think I think: Hierarchical belief learning and endogenous volatility dynamics",
-      "title_cn": "我认为你认为我认为：层级信念学习与内生波动率动态",
+      "title_en": "Optimal electricity consumption and storage under short-term renewable supply variability",
+      "title_cn": "短期可再生供应波动下的最优电力消费与储存",
       "authors": [
-        "Tao Wang"
+        "Martin Dhaussy",
+        "Nandeeta Neerunjun",
+        "Hubert Stahn"
       ],
-      "abstract_en": "This paper develops a hierarchical belief learning model that endogenizes recursive expectation formation in financial markets. Agents form multi-level beliefs about future prices and about how other market participants forecast them, creating a finite, alternating cognitive hierarchy that links the depth and composition of recursive cross-type inference to aggregate price dynamics. The deterministic analysis shows that faster price adjustment or stronger recursive cross-type feedback can induce transitions from local stability to persistent oscillations and bounded irregular fluctuations. The stochastic extension demonstrates that small random shocks interacting with hierarchical feedback can generate volatility clustering, heavy tails, and persistent dependence in volatility proxies. Analytical characterization through local stability conditions, the Jacobian spectrum, and Lyapunov-based numerical evidence confirms that instability emerges endogenously from belief feedback rather than from exogenous disturbances. Empirical estimation using daily S&P 500 returns verifies that the model reproduces the principal stylized facts of financial markets and achieves the strongest overall joint fit in the benchmark set while remaining highly competitive in out-of-sample forecasting relative to econometric, behavioral, and machine-learning alternatives.",
-      "abstract_cn": "本文构建了一个层级信念学习模型，将金融市场中的递归预期形成内生化。代理人形成关于未来价格以及关于其他市场参与者如何预测它们的多层信念，从而形成一个有限的、交替的认知层级，将递归跨类型推断的深度与构成同总体价格动态联系起来。确定性分析表明，更快的价格调整或更强的递归跨类型反馈可以引致从局部稳定性向持续振荡和有界不规则波动的转变。随机扩展证明，小的随机冲击与层级反馈相互作用可以产生波动率聚集、厚尾以及波动率代理变量中的持续依赖。通过局部稳定性条件、雅可比谱和基于李雅普诺夫的数值证据进行的解析刻画确认，不稳定性内生地源于信念反馈，而非外生扰动。使用日度S&P 500收益率进行的经验估计验证，该模型再现了金融市场的主要典型事实，并在基准集合中实现了最强的总体联合拟合，同时在样本外预测方面相对于计量经济学、行为学和机器学习替代方法仍具有高度竞争力。",
-      "abstract_snippet_en": "This paper develops a hierarchical belief learning model that endogenizes recursive expectation formation in financial markets. Agents form multi-level beliefs about future prices and about how other...",
-      "doi": "10.1016/j.jedc.2026.105421",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001661?dgcid=rss_sd_all",
-      "publication_date": "December 2026",
+      "abstract_en": "The expansion of intermittent renewable electricity increases supply variability and requires greater flexibility from consumers. This results in welfare losses for agents who are averse to fluctuations. Our model analyzes these welfare consequences by considering short-term and exogenous variability in renewable energy generation. We explore an optimal control problem that determines a welfare-maximizing electricity consumption path by controlling dispatchable energy and storage. This optimization problem identifies three scenarios: no active storage, abundant storage capacities and limited capacities. We then derive an overall consumer welfare function for alternative energy mixes. This allows us to assess the welfare effects of changing the energy mix. In particular, we consider the substitution of dispatchable fossil-fueled energy generation by renewable energy.",
+      "abstract_cn": "间歇性可再生电力的扩张增加了供应波动性，并要求消费者提供更大的灵活性。这给厌恶波动的主体带来了福利损失。我们的模型通过考虑可再生能源发电的短期和外生波动性来分析这些福利后果。我们探讨一个最优控制问题，通过控制可调度能源和储存来确定福利最大化的电力消费路径。该优化问题识别出三种情景：无主动储存、储存容量充足和容量有限。然后，我们推导出替代能源组合下的总体消费者福利函数。这使我们能够评估改变能源组合的福利效应。特别地，我们考虑用可再生能源替代可调度的化石燃料能源发电。",
+      "abstract_snippet_en": "The expansion of intermittent renewable electricity increases supply variability and requires greater flexibility from consumers. This results in welfare losses for agents who are averse to fluctuations....",
+      "doi": "10.1016/j.jedc.2026.105440",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001855?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/193/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
         "roster": "https://rss.sciencedirect.com/publication/science/01651889",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
@@ -296,16 +297,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 17194,
-                "resets_at": "2026-11-04T10:37:24+00:00",
+                "remaining": 19792,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 17194,
-            "resets_at": "2026-11-04T10:37:24+00:00",
+            "remaining": 19792,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -317,8 +318,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-11-04T06:43:53+00:00",
-        "source_hash": "49bb7df0b0014314b0671b23fa5dbe86d328442c05fbf1057dd1d2b071e039d7"
+        "translated_at": "2026-12-01T16:24:34+00:00",
+        "source_hash": "de34e5d4a5a09aafc8fa502374718ba7477c6de901a45158d807c70ef9747380"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -329,23 +330,23 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jedc.2026.105434",
+      "paper_id": "doi:10.1016/j.jedc.2026.105452",
       "sequence": 6,
       "source_sequence": 6,
       "article_type": "research-article",
-      "title_en": "What can we gain from pooling VAR and local projection impulse response functions?",
-      "title_cn": "将VAR和局部投影脉冲响应函数合并能给我们带来什么？",
+      "title_en": "Cross-country heterogeneity in potential-GDP and NAIRU hysteresis: A Bayesian approach",
+      "title_cn": "潜在GDP与NAIRU迟滞的跨国异质性：一种贝叶斯方法",
       "authors": [
-        "Viet Hoang Dinh"
+        "Julián Roa-Rozo"
       ],
-      "abstract_en": "I show that pooling Vector Autoregression (VAR) and Local Projection (LP) impulse response functions (IRFs) may address the bias-variance trade-off in IRF estimation. I also propose a sequence-of-block bootstrap method, designed to construct confidence intervals for the pooled IRFs. I document three main findings: (i) Monte Carlo exercises suggest that the pooled estimator generally yields lower root mean squared error than both VAR and LP at short and medium horizons. (ii) Using the sequence-of-block bootstrap, inference based on the pooled estimator delivers coverage rates that are slightly lower than those under LP and more accurate than those based on VAR, while producing substantially shorter average interval lengths than LP. (iii) The pooling approach combined with the sequence-of-block bootstrap produces sensible results in an empirical application to monetary policy.",
-      "abstract_cn": "我表明，将向量自回归（VAR）和局部投影（LP）脉冲响应函数（IRFs）合并可能解决IRF估计中的偏差-方差权衡问题。我还提出了一种分块序列自助法，旨在为合并后的IRFs构建置信区间。我记录了三个主要发现：（i）蒙特卡洛练习表明，在短期和中期horizon上，合并估计量通常比VAR和LP产生更低的均方根误差。（ii）使用分块序列自助法，基于合并估计量的推断提供的覆盖率略低于LP下的覆盖率，但比基于VAR的覆盖率更准确，同时产生的平均区间长度显著短于LP。（iii）将合并方法与分块序列自助法结合，在货币政策的一个实证应用中产生了合理的结果。",
-      "abstract_snippet_en": "I show that pooling Vector Autoregression (VAR) and Local Projection (LP) impulse response functions (IRFs) may address the bias-variance trade-off in IRF estimation. I also propose a sequence-of-block...",
-      "doi": "10.1016/j.jedc.2026.105434",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S016518892600179X?dgcid=rss_sd_all",
-      "publication_date": "December 2026",
+      "abstract_en": "This paper extends the semi-structural New Keynesian framework to estimate the potential GDP hysteresis elasticity (η) and the NAIRU hysteresis elasticity (ηu) jointly, by Bayesian methods, for 30 economies. The cross-country averages are 0.46 for η and 0.40 for ηu, implying that 0.63 of a temporary demand shock remains in GDP after ten years. Regarding ηu, its cross-country variation is high (0.04 in Iceland and 0.73 in Portugal) and seems to be higher in economies with stricter employment protection laws and in economies whose monetary policy spent longer at its lower bound. Cross-country heterogeneity of η is smaller in statistical terms but economically material (0.25 in Korea and 0.71 in Spain), and none of the structural characteristics considered accounts for it. Allowing for positive hysteresis elasticities yields measured output gaps that are smaller and less persistent. Using the identified demand shocks, local projections show that employment and capital respond persistently to demand shocks while measured TFP does not, a pattern consistent with accumulation-based mechanisms rather than TFP channels. These findings imply that the costs of recessions and aggressive disinflation are substantially higher than conventional frameworks suggest.",
+      "abstract_cn": "本文扩展了半结构新凯恩斯框架，通过贝叶斯方法对30个经济体联合估计潜在GDP迟滞弹性（η）与NAIRU迟滞弹性（ηu）。跨国平均值η为0.46，ηu为0.40，这意味着暂时性需求冲击的0.63在十年后仍留在GDP中。关于ηu，其跨国差异很大（冰岛为0.04，葡萄牙为0.73），并且在就业保护法更严格的经济体以及货币政策在零下限停留更久的经济体中似乎更高。η的跨国异质性在统计意义上较小，但在经济意义上具有实质性（韩国为0.25，西班牙为0.71），且所考虑的结构特征均无法解释它。允许正的迟滞弹性会得到更小且持续性更低的测度产出缺口。利用识别出的需求冲击，局部投影显示就业和资本对需求冲击持续响应，而测度TFP则不响应，这一模式与基于积累的机制而非TFP渠道相一致。这些发现意味着衰退和激进反通胀的成本显著高于传统框架所暗示的水平。",
+      "abstract_snippet_en": "This paper extends the semi-structural New Keynesian framework to estimate the potential GDP hysteresis elasticity (η) and the NAIRU hysteresis elasticity (ηu) jointly, by Bayesian methods, for 30 economies....",
+      "doi": "10.1016/j.jedc.2026.105452",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001971?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/193/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
         "roster": "https://rss.sciencedirect.com/publication/science/01651889",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
@@ -358,16 +359,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 17193,
-                "resets_at": "2026-11-04T10:37:24+00:00",
+                "remaining": 19791,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 17193,
-            "resets_at": "2026-11-04T10:37:24+00:00",
+            "remaining": 19791,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -379,8 +380,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-11-04T06:43:55+00:00",
-        "source_hash": "1e9a919e283dc58b24f381a60ad62d3a4788ac03f583983f6c8a001ad13ae6da"
+        "translated_at": "2026-12-01T16:24:36+00:00",
+        "source_hash": "98235bc8ca31574b0bbe0f535f915bf004158f596466a2558f9b20722677c50d"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -391,26 +392,24 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jedc.2026.105435",
+      "paper_id": "doi:10.1016/j.jedc.2026.105444",
       "sequence": 7,
       "source_sequence": 7,
       "article_type": "research-article",
-      "title_en": "Forecasting the price of carbon with macroeconomic and financial variables",
-      "title_cn": "用宏观经济和金融变量预测碳价格",
+      "title_en": "Estimation of agent-based models using the Wasserstein distance",
+      "title_cn": "使用Wasserstein距离估计基于主体的模型",
       "authors": [
-        "Andrea Bastianin",
-        "Elisabetta Mirto",
-        "Yan Qin",
-        "Luca Rossini"
+        "Sebastiano Manzan",
+        "Lulu Wang"
       ],
-      "abstract_en": "We tackle the issue of producing point, sign, and density forecasts for the monthly real price of carbon in the European Union Emissions Trading System (EU ETS). We show that Bayesian Vector Autoregressive (BVAR) models augmented with factors based on macroeconomic and financial variables yield improvements in point and density forecasting performance, with the largest point-forecast gains emerging at intermediate and longer horizons. In particular, the one-factor BVAR model provides lowest values at six and nine months ahead, while the baseline BVAR performs best at the one-year horizon. By contrast, a large BVAR including all predictors individually does not improve point forecast accuracy, supporting the use of parsimonious model specifications. Simple forecast pooling delivers modest gains from medium horizons onward, but does not mitigate the time variation in relative forecast performance. We also provide a qualitative comparison of model-based forecasts with survey expectations and forecasts released by data providers, which further highlights that relative forecast performance varies over time. Moreover, we consider verified emissions and show that stochastic volatility improves point forecasts, with reductions of about 6.5–7.1% at the one-year horizon. Lastly, we use model-based forecasts to construct market monitoring tools that track demand and price pressure in the EU ETS.",
-      "abstract_cn": "我们处理为欧盟排放交易体系（EU ETS）中月度实际碳价格生成点预测、符号预测和密度预测的问题。我们表明，基于宏观经济和金融变量的因子增广的贝叶斯向量自回归（BVAR）模型在点预测和密度预测性能上有所改善，最大的点预测收益出现在中期和较长预测期。具体而言，单因子BVAR模型在提前六个月和九个月时给出最低值，而基准BVAR在一年期表现最佳。相比之下，包含所有预测变量的大型BVAR并未提高点预测精度，这支持使用简约模型设定。简单预测组合从中期起带来适度收益，但并未缓解相对预测表现的时间变化。我们还对基于模型的预测与调查预期及数据提供者发布的预测进行了定性比较，进一步凸显相对预测表现随时间变化。此外，我们考虑核证排放量，并表明随机波动率改善点预测，在一年期约降低6.5-7.1%。最后，我们使用基于模型的预测构建市场监测工具，以跟踪EU ETS中的需求和价格压力。",
-      "abstract_snippet_en": "We tackle the issue of producing point, sign, and density forecasts for the monthly real price of carbon in the European Union Emissions Trading System (EU ETS). We show that Bayesian Vector Autoregressive...",
-      "doi": "10.1016/j.jedc.2026.105435",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001806?dgcid=rss_sd_all",
-      "publication_date": "December 2026",
+      "abstract_en": "We propose a Simulated Minimum Distance (SMD) estimator based on the Wasserstein distance for estimating parameters in economic models with intractable likelihoods, such as Agent-Based Models (ABM). This approach avoids the need for complex likelihood approximations and is robust even when model and data distributions have non-overlapping support. Simulating the two- and three-type Brock and Hommes (1998) asset pricing model, we show that the estimator is more accurate than a likelihood-based Bayesian benchmark, in particular in the estimation of the behavioral parameters. We conclude with an empirical application of the Brock and Hommes (BH) model to S&P 500 data. Overall, the Simulated Wasserstein Minimum Distance Estimator (SWMDE) offers a flexible and computationally efficient tool for structural estimation in models where likelihood-based inference is infeasible or unreliable.",
+      "abstract_cn": "我们提出了一种基于Wasserstein距离的模拟最小距离（SMD）估计量，用于估计具有难以处理似然函数的经济模型（如基于主体的模型（ABM））中的参数。该方法避免了复杂似然近似的需要，并且即使模型分布与数据分布的支持集不重叠也具有稳健性。通过模拟两类和三类Brock和Hommes（1998）资产定价模型，我们表明该估计量比基于似然的贝叶斯基准更准确，特别是在行为参数的估计中。我们以将Brock和Hommes（BH）模型应用于S&P 500数据的实证应用作为结论。总体而言，模拟Wasserstein最小距离估计量（SWMDE）为在基于似然的推断不可行或不可靠的模型中进行结构估计提供了一种灵活且计算高效的工具。",
+      "abstract_snippet_en": "We propose a Simulated Minimum Distance (SMD) estimator based on the Wasserstein distance for estimating parameters in economic models with intractable likelihoods, such as Agent-Based Models (ABM)....",
+      "doi": "10.1016/j.jedc.2026.105444",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001892?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/193/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
         "roster": "https://rss.sciencedirect.com/publication/science/01651889",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
@@ -423,16 +422,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 17192,
-                "resets_at": "2026-11-04T10:37:24+00:00",
+                "remaining": 19790,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 17192,
-            "resets_at": "2026-11-04T10:37:24+00:00",
+            "remaining": 19790,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -444,8 +443,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-11-04T06:43:58+00:00",
-        "source_hash": "df849b012ba6188d9fd9a5cb744e87003bcef243d7cb1980fe09222d7146ec14"
+        "translated_at": "2026-12-01T16:24:37+00:00",
+        "source_hash": "cd74756b9be85796fc82a1a8c0591c0106f2e3e65128750902ebdfe27af5faef"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -456,24 +455,23 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jedc.2026.105437",
+      "paper_id": "doi:10.1016/j.jedc.2026.105458",
       "sequence": 8,
       "source_sequence": 8,
       "article_type": "research-article",
-      "title_en": "Early Social Security claiming and slow asset decumulation: experimental evidence",
-      "title_cn": "提前申领社会保障与缓慢资产消耗：实验证据",
+      "title_en": "Macro-financial impact of stablecoin’s demand for treasuries",
+      "title_cn": "稳定币对国债需求产生的宏观金融影响",
       "authors": [
-        "John Duffy",
-        "Yue Li"
+        "Sang Rae Kim"
       ],
-      "abstract_en": "Retirement behavior in the U.S. exhibits two well-documented patterns: most individuals claim Social Security benefits early, before reaching their full retirement age, and retirees decumulate their assets more slowly than predicted by standard life-cycle models. This paper provides experimental evidence that these patterns emerge even in a controlled individual decision-making environment where early claiming and slow decumulation are not optimal. In a baseline treatment calibrated to current U.S. Social Security rules, participants display both early claiming and slower-than-optimal asset decumulation. Replacing larger annuities with lump-sum incentives in two alternative treatments, as has been proposed in the U.S. Congress, accelerates asset decumulation but does not lead to delayed claiming. These findings generalize from a convenience student sample to an older sample aged 45-55 and broadly resemble the observed behavior of similarly situated respondents in the Health and Retirement Study. We show that a wealth-preservation motive can jointly generate early claiming and slow asset decumulation, consistent with the experimental evidence.",
-      "abstract_cn": "美国退休行为呈现出两个有充分文献记载的模式：大多数个体在达到完全退休年龄之前提前申领社会保障福利，并且退休人员消耗资产的速度慢于标准生命周期模型的预测。本文提供实验证据表明，即使在受控的个体决策环境中——其中提前申领和缓慢资产消耗并非最优——这些模式也会出现。在根据当前美国社会保障规则校准的基线处理中，参与者同时表现出提前申领和慢于最优的资产消耗。在两种替代处理中，用一次性给付激励替代较大额年金（正如美国国会所提议的），会加速资产消耗，但不会导致延迟申领。这些发现从便利学生样本推广到年龄为45-55的较年长样本，并与健康与退休研究中处境相似的受访者的观察行为大体相似。我们表明，财富保全动机可以共同产生提前申领和缓慢资产消耗，这与实验证据一致。",
-      "abstract_snippet_en": "•An incentivized life-cycle experiment examines choices over the retirement phase.•Participants claim Social Security earlier and decumulate assets more slowly than optimal.•Lump-sum incentives do not...",
-      "doi": "10.1016/j.jedc.2026.105437",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S016518892600182X?dgcid=rss_sd_all",
-      "publication_date": "December 2026",
+      "abstract_en": "This paper examines how reserve-backed stablecoins influence Treasury markets and financial intermediation. Using high-frequency Ethereum blockchain data matched to intraday returns on the BIL ETF that tracks short-term U.S. Treasuries, I show that large Tether issuances are followed by an increase in BIL prices in the following hour, reflecting a combination of forward-looking market expectations of sustained Treasury demand and Tether’s reserve deployment into short-term Treasuries. A complementary daily frequency analysis corroborates this pattern. A quantitative macro-finance model with capital-constrained banks and stablecoin issuers embeds this Treasury demand channel and reveals nonlinear amplification as the sector expands, highlighting how stablecoin growth can reshape safe asset pricing, bank balance sheets, and financial stability.",
+      "abstract_cn": "本文考察以储备资产支持的稳定币如何影响国债市场与金融中介。利用与追踪短期美国国债的BIL ETF日内收益率相匹配的以太坊区块链高频数据，我表明，大规模的Tether发行之后，BIL价格在随后一小时内上升，这反映了市场对持续国债需求的前瞻性预期与Tether将储备资产配置于短期国债这两者的共同作用。一项互补的日频分析印证了这一模式。一个包含受资本约束的银行与稳定币发行方的定量宏观金融模型嵌入了这一国债需求渠道，并揭示出随着该部门扩张而出现的非线性放大效应，凸显出稳定币的增长如何能够重塑安全资产定价、银行资产负债表与金融稳定。",
+      "abstract_snippet_en": "This paper examines how reserve-backed stablecoins influence Treasury markets and financial intermediation. Using high-frequency Ethereum blockchain data matched to intraday returns on the BIL ETF that...",
+      "doi": "10.1016/j.jedc.2026.105458",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926002034?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/193/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
         "roster": "https://rss.sciencedirect.com/publication/science/01651889",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
@@ -486,16 +484,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 17191,
-                "resets_at": "2026-11-04T10:37:24+00:00",
+                "remaining": 19789,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 17191,
-            "resets_at": "2026-11-04T10:37:24+00:00",
+            "remaining": 19789,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -507,8 +505,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-11-04T06:44:00+00:00",
-        "source_hash": "3eaf457cdfd1da5f613d10a96e763b3848f8218778898d09634621ad015e65ae"
+        "translated_at": "2026-12-01T16:24:40+00:00",
+        "source_hash": "a27b81bc910c1efccbe4832225d8595f5dedb946709fd029045c1f834e8f8ef3"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -519,26 +517,23 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jedc.2026.105436",
+      "paper_id": "doi:10.1016/j.jedc.2026.105460",
       "sequence": 9,
       "source_sequence": 9,
       "article_type": "research-article",
-      "title_en": "Optimal size and composition of government spending in small open economies",
-      "title_cn": "小型开放经济中政府支出的最优规模与构成",
+      "title_en": "Blocking the blockers? Defensive investment and aggregate productivity",
+      "title_cn": "阻挡阻挡者？防御性投资与总量生产率",
       "authors": [
-        "Qingyuan Du",
-        "Pedro Gomis-Porqueras",
-        "Solmaz Moslehi",
-        "Chung Tran"
+        "Iacopo Varotto"
       ],
-      "abstract_en": "We study optimal fiscal policy in a small open economy within a currency union subject to downward nominal wage rigidity. Government spending is divided between public consumption and productive public investment, with investment accumulating into public capital subject to time-to-build. We characterize the Ramsey allocation when the policymaker jointly chooses consumption taxes, public consumption, and public investment. Fiscal instruments operate through distinct but complementary margins: consumption taxes mitigate unemployment distortions when wage rigidity binds, while spending composition provides an additional intertemporal stabilization margin. In particular, state contingent public investment reallocates non-tradable resources over time, smoothing private consumption and attenuating relative price fluctuations with limited contemporaneous distortions. Calibrating the model to France, we find that coordinated fiscal policy substantially reduces unemployment risk and generates measurable welfare gains relative to regimes that rely only on taxes or keep government spending composition fixed. The results are robust across country re-calibrations for Greece, Italy, and Spain, as well as in extensions with government production, alternative time-to-build horizons, public capital adjustment costs, preference parameters, wage rigidity, and bond holding costs.",
-      "abstract_cn": "我们研究在存在向下名义工资刚性的货币联盟内，小型开放经济中的最优财政政策。政府支出分为公共消费和生产性公共投资，投资在存在建设时滞的条件下积累为公共资本。我们刻画了政策制定者联合选择消费税、公共消费和公共投资时的拉姆齐配置。财政工具通过不同但互补的边际发挥作用：当工资刚性约束生效时，消费税缓解失业扭曲，而支出构成提供了额外的跨期稳定边际。特别地，状态依存的公共投资在时间上重新配置非贸易资源，平滑私人消费并在当期扭曲有限的情况下减弱相对价格波动。将模型校准至法国，我们发现，相对于仅依赖税收或保持政府支出构成不变的制度，协调的财政政策大幅降低了失业风险并产生了可衡量的福利收益。结果在针对希腊、意大利和西班牙的国别重新校准中，以及在包含政府生产、替代性建设时滞期限、公共资本调整成本、偏好参数、工资刚性和债券持有成本的扩展中均保持稳健。",
-      "abstract_snippet_en": "We study optimal fiscal policy in a small open economy within a currency union subject to downward nominal wage rigidity. Government spending is divided between public consumption and productive public...",
-      "doi": "10.1016/j.jedc.2026.105436",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001818?dgcid=rss_sd_all",
-      "publication_date": "December 2026",
+      "abstract_en": "I study the effect of firms’ defensive investment on aggregate total factor productivity (TFP) in a dynamic general-equilibrium model with heterogeneous firms, where incumbents can invest to deter both imitation and entry, while entrants either enter existing product markets or lead entirely new ones. I derive a decomposition of aggregate TFP into allocative and net technical efficiency, the latter capturing average firm-level productivity and variety. I calibrate the model to U.S. Compustat data to match the joint relationships between intangible investment, firm productivity, market share, and firm size. I find that defensive investment reduces aggregate TFP by 4 percent, primarily by lowering firm-level productivity, and that higher product variety partially offsets the loss—absent which the TFP cost would double. Firm-level evidence supports the model’s predictions.",
+      "abstract_cn": "我在一个包含异质性企业的动态一般均衡模型中研究企业防御性投资对总量全要素生产率（TFP）的影响，其中在位企业可以通过投资来阻止模仿和进入，而进入者要么进入现有产品市场，要么引领全新的产品市场。我推导出将总量TFP分解为配置效率和净技术效率的方法，后者捕捉企业层面的平均生产率和产品种类。我校准模型以匹配美国Compustat数据中无形资产投资、企业生产率、市场份额和企业规模之间的联合关系。我发现防御性投资使总量TFP降低4%，主要通过降低企业层面生产率实现，而更高的产品种类部分抵消了这一损失——若没有这种抵消，TFP成本将翻倍。企业层面的证据支持模型的预测。",
+      "abstract_snippet_en": "I study the effect of firms’ defensive investment on aggregate total factor productivity (TFP) in a dynamic general-equilibrium model with heterogeneous firms, where incumbents can invest to deter both...",
+      "doi": "10.1016/j.jedc.2026.105460",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926002058?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/193/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
         "roster": "https://rss.sciencedirect.com/publication/science/01651889",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
@@ -551,16 +546,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 17190,
-                "resets_at": "2026-11-04T10:37:24+00:00",
+                "remaining": 19788,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 17190,
-            "resets_at": "2026-11-04T10:37:24+00:00",
+            "remaining": 19788,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -572,8 +567,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-11-04T06:44:02+00:00",
-        "source_hash": "84773f525cf3eb69c2f285414ab782f8bf55c1da630b3296bd18bcc84372e1a0"
+        "translated_at": "2026-12-01T16:24:42+00:00",
+        "source_hash": "a6a1f9d3f75796dc0c33c1ed438eca5716cc9f604b2804bff261225db7b11392"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -584,24 +579,24 @@
       }
     },
     {
-      "paper_id": "doi:10.1016/j.jedc.2026.105438",
+      "paper_id": "doi:10.1016/j.jedc.2026.105461",
       "sequence": 10,
       "source_sequence": 10,
       "article_type": "research-article",
-      "title_en": "Dynamic effects of population aging on natural interest rates",
-      "title_cn": "人口老龄化对自然利率的动态效应",
+      "title_en": "Drifting STAR: A time-varying nonlinear real exchange rate analysis",
+      "title_cn": "漂移的STAR：时变非线性实际汇率分析",
       "authors": [
-        "Hongyi Chen",
-        "Jingyi Zhang"
+        "Efthymios Pavlidis",
+        "Nicos Pavlidis"
       ],
-      "abstract_en": "Declining fertility and rising longevity are accelerating population aging worldwide. We study their effects on interest rates using a quantitative life-cycle model that explicitly accounts for the long lag between birth and labor-market entry, and features Barro-Becker parental preference, endogenous human capital accumulation, and a public pension system. Reducing fertility raises the interest rate during a sustained transition, as agents increase consumption in anticipation of future labor shortages and wage growth, before converging to a lower steady state. Increasing longevity instead monotonically reduces the interest rate by raising precautionary savings. These divergent dynamics are robust to variations in the pension system, human capital inputs, and child-related allocations. A historical decomposition further shows that fertility shocks have been the dominant demographic driver of U.S. interest rate fluctuations since 1960. These findings challenge the view that aging uniformly lowers interest rates and highlight the distinct implications of fertility- and longevity-driven aging.",
-      "abstract_cn": "生育率下降和寿命延长正在全球范围内加速人口老龄化。我们使用一个量化生命周期模型研究它们对利率的影响，该模型明确考虑了出生与进入劳动力市场之间的长滞后，并具有Barro-Becker父母偏好、内生人力资本积累和公共养老金制度。降低生育率会在持续转型期间提高利率，因为代理人预期未来劳动力短缺和工资增长而增加消费，随后收敛至较低的稳态。相反，延长寿命通过提高预防性储蓄单调地降低利率。这些不同的动态对养老金制度、人力资本投入和与子女相关的分配的变化是稳健的。历史分解进一步表明，自1960以来，生育率冲击一直是美国利率波动的主要人口驱动因素。这些发现挑战了老龄化统一降低利率的观点，并凸显了生育率驱动和寿命驱动老龄化的不同含义。",
-      "abstract_snippet_en": "Declining fertility and rising longevity are accelerating population aging worldwide. We study their effects on interest rates using a quantitative life-cycle model that explicitly accounts for the...",
-      "doi": "10.1016/j.jedc.2026.105438",
-      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001831?dgcid=rss_sd_all",
-      "publication_date": "December 2026",
+      "abstract_en": "Nonlinear real exchange rate models are typically based on the assumption of time-invariant market frictions. In this paper, we propose a time-varying-parameter smooth transition autoregressive model that facilitates inference on the evolution of market frictions and exchange rate volatility. Using a long-span monthly dataset on the dollar–sterling real exchange rate that covers more than two centuries, we estimate the model in a fully Bayesian framework via Hamiltonian Monte Carlo. Our results provide evidence of long swings in the degree of market frictions over time. Furthermore, we show that real exchange rate volatility has exhibited large and persistent movements. These movements can be partially attributed to changes in the exchange rate regime. A generalized impulse response analysis indicates that the speed of real exchange rate adjustment to shocks varies substantially across historical periods. In a complementary exercise, we apply the model to dollar–sterling deviations from mint parity during the Classical Gold Standard and provide evidence of substantial time variation in market integration.",
+      "abstract_cn": "非线性实际汇率模型通常基于市场摩擦时不变的假设。本文提出一个时变参数平滑转换自回归模型，便于对市场摩擦和汇率波动的演变进行推断。使用覆盖两个多世纪的美元-英镑实际汇率长跨度月度数据集，我们在完全贝叶斯框架下通过哈密顿蒙特卡洛估计模型。我们的结果提供了市场摩擦程度随时间长期波动的证据。此外，我们表明实际汇率波动表现出大幅且持续的运动。这些运动可部分归因于汇率制度的变化。广义脉冲响应分析表明，实际汇率对冲击的调整速度在不同历史时期差异显著。在一项补充练习中，我们将该模型应用于古典金本位期间美元-英镑对铸币平价的偏离，并提供了市场一体化存在显著时变的证据。",
+      "abstract_snippet_en": "Nonlinear real exchange rate models are typically based on the assumption of time-invariant market frictions. In this paper, we propose a time-varying-parameter smooth transition autoregressive model...",
+      "doi": "10.1016/j.jedc.2026.105461",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S016518892600206X?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
       "sources": {
-        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/193/suppl/C",
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
         "roster": "https://rss.sciencedirect.com/publication/science/01651889",
         "metadata": "crossref",
         "abstract_en": "elsevier-article-metadata",
@@ -614,16 +609,16 @@
               "outcome": "success",
               "rate_limit": {
                 "limit": 20000,
-                "remaining": 17189,
-                "resets_at": "2026-11-04T10:37:24+00:00",
+                "remaining": 19787,
+                "resets_at": "2026-12-08T04:11:15+00:00",
                 "els_status": "OK"
               }
             }
           ],
           "rate_limit": {
             "limit": 20000,
-            "remaining": 17189,
-            "resets_at": "2026-11-04T10:37:24+00:00",
+            "remaining": 19787,
+            "resets_at": "2026-12-08T04:11:15+00:00",
             "els_status": "OK"
           }
         },
@@ -635,8 +630,134 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-11-04T06:44:04+00:00",
-        "source_hash": "f060986252192ca9b84111b85d8c2d009906265a3f75b9f0959c47f1c6031a83"
+        "translated_at": "2026-12-01T16:24:44+00:00",
+        "source_hash": "da483521f79d436e0e7f4ceb42fc20266d03b6badeb78b7f33d9d83a8d3e264c"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105462",
+      "sequence": 11,
+      "source_sequence": 11,
+      "article_type": "research-article",
+      "title_en": "Solution method of a macroeconomic model with rational expectations",
+      "title_cn": "一个具有理性预期的宏观经济模型的解法",
+      "authors": [
+        "Jean-Pierre Laffargue"
+      ],
+      "abstract_en": "The simulation of a model with rational expectations requires the solution of a system of difference equations with initial and terminal conditions over an infinite time period. This paper first considers the linear case and investigates the kind of errors which result from the substitution of a finite horizon to the infinite one. The results which are found are applied to the evaluation of the various methods of choice of this horizon and the terminal conditions which are related to it, when the model is nonlinear. Then the paper gives a short review of the methods of simulation which are currently used in macroeconomics. Finally it presents a method of relaxation which has not been used yet in economics: this method rests upon the algorithm of Newton–Raphson and the triangulation of a large matrix by Gauss’ elimination.",
+      "abstract_cn": "对一个具有理性预期的模型进行模拟，需要在无限时间区间上求解一个带有初始条件和终端条件的差分方程组。本文首先考虑线性情形，并考察用有限期界替代无限期界所产生的误差类型。当模型为非线性时，所得结果被应用于评估各种选择该期界的方法以及与之相关的终端条件。然后，本文简要评述了宏观经济学中目前使用的模拟方法。最后，本文提出了一种在经济学中尚未使用过的松弛法：该方法基于Newton–Raphson算法以及通过Gauss消元法对大矩阵进行的三角化。",
+      "abstract_snippet_en": "•Derives explicit error bounds when the infinite horizon is truncated to a finite one.•Reviews shooting and Gauss–Seidel relaxation methods for rational-expectations models.•Introduces a Newton–Raphson...",
+      "doi": "10.1016/j.jedc.2026.105462",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926002071?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19786,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19786,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:45+00:00",
+        "source_hash": "92d2bcf336b990fdf62fa0dd27cf2c39f26dfc2874da60aac37b62e01ec91d5a"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1016/j.jedc.2026.105465",
+      "sequence": 12,
+      "source_sequence": 12,
+      "article_type": "research-article",
+      "title_en": "US monetary policy, exchange rates, and delayed portfolio adjustments",
+      "title_cn": "美国货币政策、汇率与滞后的投资组合调整",
+      "authors": [
+        "Sangyup Choi",
+        "Jongho Park",
+        "Kwangyong Park"
+      ],
+      "abstract_en": "What accounts for cross-country heterogeneity in exchange-rate responses to U.S. monetary policy shocks? Using daily data around Federal Open Market Committee (FOMC) announcements for 34 countries from 2001 to 2019, we show that countries with deeper financial markets, measured by foreign portfolio investment liabilities relative to GDP, experience larger short-run currency depreciations following contractionary U.S. monetary policy shocks. This amplification is substantially stronger for forward-guidance shocks than for contemporaneous target-rate surprises. The finding is broadly robust to alternative measures of financial depth and controls for potential confounding factors. In a parsimonious portfolio-adjustment model, greater market depth lowers rebalancing costs, thereby increasing the weight placed on expected future interest-rate differentials and amplifying forward-looking shocks more strongly. A quantitative model–data comparison shows that this mechanism generates a substantial share of the observed asymmetry.",
+      "abstract_cn": "如何解释汇率对美国货币政策冲击的跨国异质性反应？使用34个国家在2001至2019年联邦公开市场委员会（FOMC）公告前后的日度数据，我们发现，以外国证券投资负债相对于GDP衡量的金融市场更深的国家，在美国紧缩性货币政策冲击后经历更大的短期货币贬值。这种放大效应对于前瞻性指引冲击而言，显著强于对同期目标利率意外。该发现在金融深度的替代度量以及潜在混杂因素的控制下总体稳健。在一个简约的投资组合调整模型中，更大的市场深度降低了再平衡成本，从而增加了对预期未来利差所赋予的权重，并更强烈地放大前瞻性冲击。定量模型与数据的比较表明，这一机制解释了所观察到的非对称性的相当大一部分。",
+      "abstract_snippet_en": "What accounts for cross-country heterogeneity in exchange-rate responses to U.S. monetary policy shocks? Using daily data around Federal Open Market Committee (FOMC) announcements for 34 countries from...",
+      "doi": "10.1016/j.jedc.2026.105465",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926002095?dgcid=rss_sd_all",
+      "publication_date": "January 2027",
+      "sources": {
+        "issue": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control/vol/194/suppl/C",
+        "roster": "https://rss.sciencedirect.com/publication/science/01651889",
+        "metadata": "crossref",
+        "abstract_en": "elsevier-article-metadata",
+        "abstract_lookup": {
+          "status": "success_full_abstract",
+          "attempts": [
+            {
+              "source": "elsevier-article-metadata",
+              "status_code": 200,
+              "outcome": "success",
+              "rate_limit": {
+                "limit": 20000,
+                "remaining": 19785,
+                "resets_at": "2026-12-08T04:11:15+00:00",
+                "els_status": "OK"
+              }
+            }
+          ],
+          "rate_limit": {
+            "limit": 20000,
+            "remaining": 19785,
+            "resets_at": "2026-12-08T04:11:15+00:00",
+            "els_status": "OK"
+          }
+        },
+        "elsevier": "https://api.elsevier.com/content/metadata/article"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-01T16:24:48+00:00",
+        "source_hash": "1926da052375a174a3286878dc89cc2092e34ebc09b617870501b784d1eeadc7"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -654,22 +775,14 @@
     "roster_authority": "publisher-rss",
     "roster_match_scope": "rss-volume-items",
     "rss_url": "https://rss.sciencedirect.com/publication/science/01651889",
-    "official_item_count": 11,
-    "publishable_item_count": 10,
-    "excluded_item_count": 1,
-    "excluded_items": [
-      {
-        "title_en": "Introduction to the special issue honoring Michel Juillard’s contribution to macroeconomics",
-        "article_type": "editorial",
-        "reason": "editorial_material",
-        "doi": "",
-        "source_url": "https://www.sciencedirect.com/science/article/pii/S0165188926001648?dgcid=rss_sd_all"
-      }
-    ],
-    "doi_complete": 10,
-    "authors_complete": 10,
-    "abstract_en_complete": 10,
-    "translation_complete": 10,
+    "official_item_count": 12,
+    "publishable_item_count": 12,
+    "excluded_item_count": 0,
+    "excluded_items": [],
+    "doi_complete": 12,
+    "authors_complete": 12,
+    "abstract_en_complete": 12,
+    "translation_complete": 12,
     "duplicate_count": 0,
     "flags": [
       "publisher_html_blocked_sciencedirect_rss_fallback",
@@ -677,31 +790,31 @@
       "official_order_unverified"
     ],
     "content_counts": {
-      "official_items": 11,
-      "observed_items": 11,
-      "publishable_items": 10,
-      "research_articles": 10,
+      "official_items": 12,
+      "observed_items": 12,
+      "publishable_items": 12,
+      "research_articles": 12,
       "comments": 0,
       "short_communications": 0,
       "corrections": 0,
-      "editorial_material": 1,
+      "editorial_material": 0,
       "front_matter": 0,
       "other_excluded": 0,
-      "catalog_content_items": 10
+      "catalog_content_items": 12
     }
   },
   "content_counts": {
-    "official_items": 11,
-    "observed_items": 11,
-    "publishable_items": 10,
-    "research_articles": 10,
+    "official_items": 12,
+    "observed_items": 12,
+    "publishable_items": 12,
+    "research_articles": 12,
     "comments": 0,
     "short_communications": 0,
     "corrections": 0,
-    "editorial_material": 1,
+    "editorial_material": 0,
     "front_matter": 0,
     "other_excluded": 0,
-    "catalog_content_items": 10
+    "catalog_content_items": 12
   },
   "content_status": "complete",
   "source_status": "publisher_verified",
