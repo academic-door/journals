@@ -1,12 +1,11 @@
 # Academic Door historical gap manifest
 
-Generated: 2026-12-01T16:27:28+00:00
+Generated: 2026-12-02T02:17:49+00:00
 
 ## Summary
 
 - blocked: 8
-- ready: 1216
-- recoverable: 2
+- ready: 1218
 
 ## Issue queue
 
@@ -138,7 +137,7 @@ Generated: 2026-12-01T16:27:28+00:00
 | AERI | aeri-8-1 | 2026 | ready | complete | official_verified | content and official source gates passed |
 | AERI | aeri-8-2 | 2026 | ready | complete | official_verified | content and official source gates passed |
 | AERI | aeri-8-3 | 2026 | ready | complete | official_verified | content and official source gates passed |
-| AERI | aeri-8-4 | 2026 | recoverable | blocked | source_pending | archive_missing |
+| AERI | aeri-8-4 | 2026 | ready | complete | official_verified | content and official source gates passed |
 | AJAE | ajae-107-1 | 2025 | ready | complete | official_verified | content and official source gates passed |
 | AJAE | ajae-107-2 | 2025 | ready | complete | official_verified | content and official source gates passed |
 | AJAE | ajae-107-3 | 2025 | ready | complete | official_verified | content and official source gates passed |
@@ -361,7 +360,7 @@ Generated: 2026-12-01T16:27:28+00:00
 | ERE | ere-89-1 | 2026 | ready | complete | publisher_verified | content and official source gates passed |
 | ERE | ere-89-10 | 2026 | ready | complete | official_verified | content and official source gates passed |
 | ERE | ere-89-11 | 2026 | ready | complete | official_verified | content and official source gates passed |
-| ERE | ere-89-12 | 2026 | recoverable | blocked | source_pending | archive_missing |
+| ERE | ere-89-12 | 2026 | ready | complete | publisher_verified | content and official source gates passed |
 | ERE | ere-89-2 | 2026 | ready | complete | publisher_verified | content and official source gates passed |
 | ERE | ere-89-3 | 2026 | ready | complete | publisher_verified | content and official source gates passed |
 | ERE | ere-89-4 | 2026 | ready | complete | publisher_verified | content and official source gates passed |
