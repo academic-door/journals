@@ -104,6 +104,100 @@ def contain_one(api_root: Path, journal_id: str) -> list[str]:
     return changed
 
 
+# G27 #579/#205: pinned DOI identities from the unreviewed LUP 172(C)
+# detected snapshot on data (blob 351ec0c39b92c60df310830b9cfb5564599b0288). These are not
+# an official roster or evidence of publication/reuse rights.
+LUP172_HELD_DOIS = frozenset(
+    "10.1016/j.landusepol.2026." + suffix for suffix in (
+        "108278", "108284", "108286", "108288", "108293", "108296", "108297", "108299",
+        "108300", "108301", "108302", "108303", "108310", "108311", "108314", "108315",
+        "108316", "108317", "108318", "108319", "108320", "108321", "108322", "108323",
+        "108324", "108325", "108326", "108327", "108329", "108330", "108331", "108332",
+        "108333", "108334", "108335", "108336", "108337", "108338", "108339", "108340",
+        "108341", "108342", "108343", "108344", "108345", "108346", "108347", "108348",
+        "108349", "108350", "108353", "108354", "108355", "108356", "108357", "108358",
+        "108359", "108360", "108361", "108362", "108364", "108366", "108367", "108368",
+        "108371", "108372", "108373", "108374", "108377",
+    )
+)
+
+
+def contain_lup_172(root: Path) -> list[str]:
+    """Withdraw the exact unreviewed moving candidate and its isolated cache.
+
+    No immutable archive is removed. Do not reinterpret legacy titles as B8
+    metadata-only. Cache entries used by any other stored issue are preserved.
+    Git history is outside this overlay-only remediation.
+    """
+    folder = root / "public/api/v1/journals/lup/issues"
+    if not folder.exists():
+        return []
+    detected = folder / "detected.json"
+    current = folder / "current.json"
+    held = None
+    protected_dois = set()
+    for path in sorted(folder.glob("*.json")):
+        if path.name == "index.json":
+            continue
+        payload = _read(path)
+        if payload.get("journal_id") != "lup":
+            raise ValueError("LUP containment encountered a foreign issue")
+        issue_id = str(payload.get("issue_id", "")).casefold()
+        if issue_id == "lup-172-c" or str(payload.get("volume", "")) == "172":
+            if path != detected or issue_id != "lup-172-c":
+                raise ValueError("LUP 172 unexpectedly appears outside the moving candidate")
+            held = payload
+            continue
+        protected_dois.update(
+            str(article.get("doi", "")).strip().casefold()
+            for article in payload.get("articles", [])
+        )
+    if held is not None:
+        observed = [
+            str(article.get("doi", "")).strip().casefold()
+            for article in held.get("articles", [])
+        ]
+        if len(observed) != len(LUP172_HELD_DOIS) or set(observed) != LUP172_HELD_DOIS:
+            raise ValueError("LUP 172 moving candidate differs from reviewed containment scope")
+    cache_path = root / "data/translation-cache/lup.json"
+    cache = _read(cache_path) if cache_path.exists() else {}
+    remove = {
+        key for key in cache
+        if key.strip().casefold() in LUP172_HELD_DOIS - protected_dois
+    }
+    if held is None and not remove:
+        return []
+    # Require an independently retained, matching READY archive before changing
+    # the moving candidate or any cache. No fall-through to a fabricated issue.
+    accepted = _read(current)
+    accepted_id = str(accepted.get("issue_id", ""))
+    if (
+        not accepted_id.startswith("lup-")
+        or not accepted_id.replace("-", "").isalnum()
+        or accepted.get("publication_state") != "ready"
+    ):
+        raise ValueError("LUP containment requires an accepted current issue")
+    archive = _read(folder / f"{accepted_id}.json")
+    if (
+        archive.get("issue_id") != accepted_id
+        or archive.get("publication_state") != "ready"
+        or archive.get("articles") != accepted.get("articles")
+    ):
+        raise ValueError("LUP containment requires matching immutable READY content")
+    changed = []
+    if held is not None:
+        detected.unlink()
+        changed.append(str(detected.relative_to(root)))
+    if remove:
+        for key in remove:
+            del cache[key]
+        temporary = cache_path.with_suffix(".json.tmp")
+        temporary.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        temporary.replace(cache_path)
+        changed.append(str(cache_path.relative_to(root)))
+    return changed
+
+
 def contain_release(root: Path) -> list[str]:
     manifest = json.loads(
         (root / "config/journal-expansion-b8.json").read_text(encoding="utf-8")
@@ -131,6 +225,7 @@ def contain_release(root: Path) -> list[str]:
                 cache.unlink()
                 changed.append(str(cache.relative_to(root)))
 
+    changed.extend(contain_lup_172(root))
     return changed
 
 

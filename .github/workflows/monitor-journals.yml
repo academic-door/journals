@@ -200,6 +200,9 @@ jobs:
               continue
             fi
 
+            # Reapply the exact LUP hold after the three-way data/cache merge.
+            DATA_TREE="$data_tree" python -c 'import os; from pathlib import Path; from scripts.quarantine_b8_public_content import contain_lup_172; print(contain_lup_172(Path(os.environ["DATA_TREE"])))'
+
             # Rebuild all derived outputs from the freshly merged source tree.
             rm -rf "$GITHUB_WORKSPACE/public/api"
             mkdir -p "$GITHUB_WORKSPACE/public"
