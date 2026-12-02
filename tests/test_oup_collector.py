@@ -110,6 +110,54 @@ def assert_matches_issue_schema(test_case: unittest.TestCase, issue: dict) -> No
     test_case.assertEqual([], [error.message for error in errors])
 
 
+class OxfordExactIssueTargetTests(unittest.TestCase):
+    def test_exact_target_uses_requested_issue_and_checks_parsed_identity(self):
+        requested = "https://academic.oup.com/rfs/issue/39/11"
+        parsed = {"volume": "39", "issue": "11", "publication_date": "November 2026",
+                  "article_items": [], "ancillary_items": []}
+        with (
+            patch.object(oup, "_get", return_value=FakeResponse(b"", url=requested)) as get,
+            patch.object(oup, "_parse_issue_page", return_value=parsed) as parse,
+        ):
+            result = oup.fetch_current_issue("rfs", expected_volume="39", expected_issue="11")
+        self.assertEqual(requested, get.call_args.args[1])
+        self.assertEqual(requested, parse.call_args.args[1])
+        self.assertEqual("rfs-39-11", result["issue_id"])
+        self.assertEqual(requested, result["source_url"])
+        self.assertIn("official_inventory_empty", result["quality"]["flags"])
+
+    def test_wrong_redirect_fails_before_parsing_or_details(self):
+        with (
+            patch.object(oup, "_get", return_value=FakeResponse(b"", url="https://academic.oup.com/rfs/issue/39/12")),
+            patch.object(oup, "_parse_issue_page") as parse,
+            patch.object(oup, "_fetch_detail_safe") as details,
+        ):
+            with self.assertRaisesRegex(ValueError, "redirected away"):
+                oup.fetch_current_issue("rfs", expected_volume="39", expected_issue="11")
+        parse.assert_not_called()
+        details.assert_not_called()
+
+    def test_wrong_identity_on_exact_path_fails_before_article_details(self):
+        requested = "https://academic.oup.com/rfs/issue/39/11"
+        for identity in (("39", "12"), ("", "")):
+            with (
+                self.subTest(identity=identity),
+                patch.object(oup, "_get", return_value=FakeResponse(b"", url=requested)),
+                patch.object(oup, "_parse_issue_page", return_value={"volume": identity[0], "issue": identity[1]}),
+                patch.object(oup, "_fetch_detail_safe") as details,
+            ):
+                with self.assertRaisesRegex(ValueError, "different or unparsed identity"):
+                    oup.fetch_current_issue("rfs", expected_volume="39", expected_issue="11")
+                details.assert_not_called()
+
+    def test_partial_or_unsafe_target_fails_without_request(self):
+        for volume, issue in (("39", ""), ("", "11"), ("39", "../12")):
+            with self.subTest(volume=volume, issue=issue), patch.object(oup, "_get") as get:
+                with self.assertRaisesRegex(ValueError, "requires numeric volume and issue"):
+                    oup.fetch_current_issue("rfs", expected_volume=volume, expected_issue=issue)
+                get.assert_not_called()
+
+
 class OxfordAcademicCollectorTests(unittest.TestCase):
     def test_qje_preserves_official_order_and_excludes_non_research_items(self):
         issue_url = "https://academic.oup.com/qje/issue"

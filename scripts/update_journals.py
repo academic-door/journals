@@ -467,6 +467,14 @@ def collector_for(
     if collector == "oup":
         from collectors.oup import fetch_current_issue
 
+        # Bounded RFS repair: the publisher's current alias may already be
+        # December while the monitor is recovering the November issue.
+        if config["id"] == "rfs" and expected_volume and expected_issue:
+            return lambda: fetch_current_issue(
+                config["id"], current_url,
+                expected_volume=expected_volume,
+                expected_issue=expected_issue,
+            )
         return lambda: fetch_current_issue(config["id"], current_url)
     if collector == "wiley":
         from collectors.wiley import fetch_current_issue
