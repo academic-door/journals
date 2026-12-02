@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02T02:17:49+00:00",
+  "updated_at": "2026-12-02T13:18:19+00:00",
   "status": "healthy",
   "summary": {
     "configured_journals": 57,
-    "official_page_verified": 18,
+    "official_page_verified": 19,
     "publisher_feed_verified": 29,
-    "fallback_verified": 10,
+    "fallback_verified": 9,
     "needs_attention": 0,
     "missing": 0,
     "invariant_errors": 0
@@ -1073,28 +1073,28 @@
       "current": {
         "available": true,
         "status": "publisher_feed_verified",
-        "issue_id": "geb-161-c",
+        "issue_id": "geb-162-c",
         "publication_date": "January 2027",
         "publication_state": "ready",
-        "source_url": "https://www.sciencedirect.com/journal/games-and-economic-behavior/vol/161/suppl/C",
+        "source_url": "https://www.sciencedirect.com/journal/games-and-economic-behavior/vol/162/suppl/C",
         "roster_authority": "publisher-rss",
         "roster_transport": "sciencedirect-rss",
         "order_verified": false,
         "content_counts": {
-          "official_items": 26,
-          "observed_items": 26,
-          "publishable_items": 26,
-          "research_articles": 26,
+          "official_items": 1,
+          "observed_items": 1,
+          "publishable_items": 1,
+          "research_articles": 1,
           "comments": 0,
           "short_communications": 0,
           "corrections": 0,
           "editorial_material": 0,
           "front_matter": 0,
           "other_excluded": 0,
-          "catalog_content_items": 26
+          "catalog_content_items": 1
         },
-        "abstracts_complete": 26,
-        "translations_complete": 26,
+        "abstracts_complete": 1,
+        "translations_complete": 1,
         "errors": [],
         "warnings": [
           "official_order_unverified"
@@ -1103,28 +1103,28 @@
       "detected": {
         "available": true,
         "status": "publisher_feed_verified",
-        "issue_id": "geb-161-c",
+        "issue_id": "geb-162-c",
         "publication_date": "January 2027",
         "publication_state": "ready",
-        "source_url": "https://www.sciencedirect.com/journal/games-and-economic-behavior/vol/161/suppl/C",
+        "source_url": "https://www.sciencedirect.com/journal/games-and-economic-behavior/vol/162/suppl/C",
         "roster_authority": "publisher-rss",
         "roster_transport": "sciencedirect-rss",
         "order_verified": false,
         "content_counts": {
-          "official_items": 26,
-          "observed_items": 26,
-          "publishable_items": 26,
-          "research_articles": 26,
+          "official_items": 1,
+          "observed_items": 1,
+          "publishable_items": 1,
+          "research_articles": 1,
           "comments": 0,
           "short_communications": 0,
           "corrections": 0,
           "editorial_material": 0,
           "front_matter": 0,
           "other_excluded": 0,
-          "catalog_content_items": 26
+          "catalog_content_items": 1
         },
-        "abstracts_complete": 26,
-        "translations_complete": 26,
+        "abstracts_complete": 1,
+        "translations_complete": 1,
         "errors": [],
         "warnings": [
           "official_order_unverified"
@@ -2622,7 +2622,7 @@
       "name": "Land Use Policy",
       "publisher": "Elsevier",
       "configured_source": "https://www.sciencedirect.com/journal/land-use-policy/issues",
-      "status": "fallback_verified",
+      "status": "official_page_verified",
       "current": {
         "available": true,
         "status": "official_page_verified",
@@ -2654,35 +2654,12 @@
         ]
       },
       "detected": {
-        "available": true,
-        "status": "fallback_verified",
-        "issue_id": "lup-172-c",
-        "publication_date": "January 2027",
-        "publication_state": "translation_partial",
-        "source_url": "https://www.sciencedirect.com/journal/land-use-policy/vol/172/suppl/C",
-        "roster_authority": "repec-publisher-supplied",
-        "roster_transport": "repec-serial-page",
-        "order_verified": false,
-        "content_counts": {
-          "official_items": 73,
-          "observed_items": 73,
-          "publishable_items": 69,
-          "research_articles": 69,
-          "comments": 0,
-          "short_communications": 0,
-          "corrections": 4,
-          "editorial_material": 0,
-          "front_matter": 0,
-          "other_excluded": 0,
-          "catalog_content_items": 73
-        },
-        "abstracts_complete": 69,
-        "translations_complete": 68,
-        "errors": [],
-        "warnings": [
-          "official_order_unverified",
-          "translation_incomplete"
-        ]
+        "available": false,
+        "status": "missing",
+        "errors": [
+          "snapshot_missing"
+        ],
+        "warnings": []
       }
     },
     {
