@@ -1240,6 +1240,25 @@ _MATHEMATICAL_UNITY_RE = re.compile(
     re.IGNORECASE,
 )
 
+# Narrow lexical forms observed in recurring numeric-gate incidents. These
+# add source quantities to the strict multiset; they do not waive a mismatch.
+_EN_CUBIC_FEET_DENOMINATOR_RE = re.compile(
+    r"\bper\s+(?P<scale>million|billion)\s+cubic\s+feet\b",
+    re.IGNORECASE,
+)
+_EN_BARREL_RATE_K_RE = re.compile(
+    r"\bper\s+(?P<amount>\d+(?:\.\d+)?)k\s+barrels?\s*/\s*day\b",
+    re.IGNORECASE,
+)
+_EN_FIVE_YEAR_PLAN_ORDINAL_RE = re.compile(
+    r"\b(?P<ordinal>eleventh|twelfth|thirteenth|fourteenth|fifteenth)\s+Five-Year\s+Plan\b",
+    re.IGNORECASE,
+)
+# Publisher text flattening can attach a footnote reference directly to See.
+# Preserve that exact number in the audit rather than treating it as a word.
+_ATTACHED_SEE_FOOTNOTE_RE = re.compile(r"(?<=\))(?P<number>[1-9]\d?)(?=See\s+[A-Z])")
+
+
 def _semantic_numbers(value: str) -> list[str]:
     """Return the reported numeric *quantities* in ``value`` as canonical strings.
 
@@ -1282,6 +1301,27 @@ def _semantic_numbers(value: str) -> list[str]:
         ordinal_value = _english_temporal_ordinal_value(match.group("ordinal"))
         if ordinal_value is not None:
             record(_quantity_token(ordinal_value), span)
+
+    # Preserve exact denominators in rates even when English omits "one".
+    for match in _EN_CUBIC_FEET_DENOMINATOR_RE.finditer(value):
+        span = match.span("scale")
+        if not overlaps(span):
+            record(_quantity_token(_ENG_SCALE_WORDS[match.group("scale").lower()]), span)
+    for match in _EN_BARREL_RATE_K_RE.finditer(value):
+        span = match.span("amount")
+        if not overlaps(span):
+            record(_scaled_token(match.group("amount"), 1000), span)
+    # Explicit named policy ordinal, distinct from the five-year duration.
+    for match in _EN_FIVE_YEAR_PLAN_ORDINAL_RE.finditer(value):
+        span = match.span("ordinal")
+        if not overlaps(span):
+            ordinal = _english_temporal_ordinal_value(match.group("ordinal"))
+            if ordinal is not None:
+                record(_quantity_token(ordinal), span)
+    for match in _ATTACHED_SEE_FOOTNOTE_RE.finditer(value):
+        span = match.span("number")
+        if not overlaps(span):
+            record(match.group("number"), span)
 
     # Mathematical "unity" denotes numeric 1 only in explicit comparator/relation contexts.
     for match in _MATHEMATICAL_UNITY_RE.finditer(value):
