@@ -95,6 +95,13 @@ def publication_hold_reason(issue: dict[str, Any]) -> str:
         or str(issue.get("issue_id", "")).strip().casefold() == "lup-172-c"
     ):
         return "LUP_172_SOURCE_AND_REUSE_RIGHTS_REVIEW_REQUIRED"
+    if str(issue.get("journal_id", "")).strip().casefold() == "rfs":
+        identity = str(issue.get("issue_id", "")).strip().casefold()
+        if identity in {"rfs-39-11", "rfs-39-12"} or (
+            str(issue.get("volume", "")).strip() == "39"
+            and str(issue.get("issue", "")).strip() in {"11", "12"}
+        ):
+            return "RFS_39_11_12_SOURCE_AND_REUSE_RIGHTS_REVIEW_REQUIRED"
     return ""
 
 
@@ -1853,7 +1860,7 @@ def collect_one(
     try:
         # Refuse the exact held candidate before network or translation work.
         hold = publication_hold_reason({
-            "journal_id": config["id"], "volume": expected_volume,
+            "journal_id": config["id"], "volume": expected_volume, "issue": expected_issue,
         })
         if hold:
             raise ValueError(hold)
