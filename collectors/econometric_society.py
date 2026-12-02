@@ -89,6 +89,20 @@ STRUCTURAL_ITEM_PATTERN = re.compile(
 )
 
 
+# On the Society's issue roster, correction notices have both an explicit
+# "Correction to ..." title and a matching canonical article-path prefix.
+# Do not exclude substantive research merely because a title mentions errors.
+CORRECTION_NOTICE_PATTERN = re.compile(r"^correction\s+to\b", re.IGNORECASE)
+
+
+def _official_item_type(title: str, slug: str) -> str:
+    if STRUCTURAL_ITEM_PATTERN.search(f"{title} {slug}"):
+        return "front-matter"
+    if CORRECTION_NOTICE_PATTERN.search(title.strip()) and slug.casefold().startswith("correction-to-"):
+        return "correction"
+    return ""
+
+
 def _normalise_doi(value: str) -> str:
     return str(value or "").strip().lower().removeprefix("https://doi.org/").rstrip(".,;:)]}")
 
@@ -169,7 +183,8 @@ def parse_latest_econometrica_roster(
                 "title_en": title,
                 "source_url": canonical,
                 "doi": "",
-                "excluded": bool(STRUCTURAL_ITEM_PATTERN.search(f"{title} {slug}")),
+                "excluded_type": _official_item_type(title, slug),
+                "source_sequence": len(raw_items) + 1,
             }
             raw_items.append(current)
             continue
@@ -185,13 +200,22 @@ def parse_latest_econometrica_roster(
     seen_dois: set[str] = set()
     for item in raw_items:
         doi = _normalise_doi(item.get("doi", ""))
-        if item["excluded"]:
+        excluded_type = item["excluded_type"]
+        if excluded_type:
+            if excluded_type == "correction" and not doi:
+                raise ValueError("Econometric Society correction notice has no auditable DOI")
+            if doi and doi in seen_dois:
+                raise ValueError(f"Econometric Society roster contains duplicate DOI {doi}")
+            if doi:
+                seen_dois.add(doi)
             excluded.append(
                 {
                     "title_en": item["title_en"],
-                    "reason": "structural_item",
+                    "article_type": excluded_type,
+                    "reason": "correction_notice" if excluded_type == "correction" else "structural_item",
                     "doi": doi,
                     "source_url": item["source_url"],
+                    "source_sequence": item["source_sequence"],
                 }
             )
             continue
@@ -206,6 +230,7 @@ def parse_latest_econometrica_roster(
         research.append(
             {
                 "sequence": len(research) + 1,
+                "source_sequence": item["source_sequence"],
                 "title_en": item["title_en"],
                 "doi": doi,
                 "source_url": item["source_url"],
@@ -235,13 +260,18 @@ def qualify_crossref_issue_with_econometric_society(
     if str(issue.get("issue", "")).casefold() != str(roster.get("issue", "")).casefold():
         raise ValueError("Econometric Society roster issue does not match candidate")
 
+    candidate_articles = issue.get("articles", [])
     by_doi = {
         _normalise_doi(article.get("doi", "")): article
-        for article in issue.get("articles", [])
+        for article in candidate_articles
         if _normalise_doi(article.get("doi", ""))
     }
     official_dois = [_normalise_doi(item.get("doi", "")) for item in roster["articles"]]
-    if set(by_doi) != set(official_dois) or len(by_doi) != len(official_dois):
+    if (
+        len(candidate_articles) != len(by_doi)
+        or set(by_doi) != set(official_dois)
+        or len(by_doi) != len(official_dois)
+    ):
         missing = sorted(set(official_dois) - set(by_doi))
         extra = sorted(set(by_doi) - set(official_dois))
         raise ValueError(
@@ -252,7 +282,7 @@ def qualify_crossref_issue_with_econometric_society(
     for sequence, official in enumerate(roster["articles"], start=1):
         article = by_doi[_normalise_doi(official["doi"])]
         article["sequence"] = sequence
-        article["source_sequence"] = sequence
+        article["source_sequence"] = int(official.get("source_sequence") or sequence)
         article["source_url"] = official["source_url"]
         sources = article.setdefault("sources", {})
         sources["issue"] = roster["source_url"]
