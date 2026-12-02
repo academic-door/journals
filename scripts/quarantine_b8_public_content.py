@@ -198,6 +198,89 @@ def contain_lup_172(root: Path) -> list[str]:
     return changed
 
 
+# Parent #93; G27 incident journals#546. Identity only, not rights evidence.
+RFS39_12_HELD_DOIS = frozenset(
+    "10.1093/rfs/" + x for x in (
+        "hhag067", "hhag088", "hhag018", "hhaf093",
+        "hhaf094", "hhag043", "hhaf100", "hhag048",
+    )
+)
+
+
+def contain_rfs_39(root: Path) -> list[str]:
+    """Proposed reversible public-projection rollback pending Parent #93.
+
+    Keep the previously accepted immutable 39(10) unchanged. Remove only
+    the identified unreviewed 39(12) projection, including moving copies;
+    preserve Git history. Any unexpected held 39(11) payload fails closed.
+    This is not metadata-first admission of a legacy issue.
+    """
+    folder = root / "public/api/v1/journals/rfs/issues"
+    if not folder.exists():
+        return []
+    accepted_path = folder / "rfs-39-10.json"
+    current = folder / "current.json"
+    detected = folder / "detected.json"
+    held_archive = folder / "rfs-39-12.json"
+    held_paths = []
+    protected = set()
+    for path in sorted(folder.glob("*.json")):
+        if path.name == "index.json":
+            continue
+        payload = _read(path)
+        if payload.get("journal_id") != "rfs":
+            raise ValueError("RFS containment encountered a foreign issue")
+        identity = str(payload.get("issue_id", "")).casefold()
+        if identity == "rfs-39-11":
+            raise ValueError("unexpected RFS 39(11) payload; independent review required")
+        if identity == "rfs-39-12":
+            if path not in {current, detected, held_archive}:
+                raise ValueError("unexpected RFS 39(12) path")
+            observed = [
+                str(row.get("doi", "")).strip().casefold()
+                for row in payload.get("articles", [])
+            ]
+            if len(observed) != len(RFS39_12_HELD_DOIS) or set(observed) != RFS39_12_HELD_DOIS:
+                raise ValueError("RFS 39(12) differs from reviewed incident scope")
+            held_paths.append(path)
+        else:
+            protected.update(
+                str(row.get("doi", "")).strip().casefold()
+                for row in payload.get("articles", [])
+            )
+    cache_path = root / "data/translation-cache/rfs.json"
+    cache = _read(cache_path) if cache_path.exists() else {}
+    remove = {
+        key for key in cache
+        if key.strip().casefold() in RFS39_12_HELD_DOIS - protected
+    }
+    if not held_paths and not remove:
+        return []
+    accepted = _read(accepted_path)
+    if (
+        accepted.get("journal_id") != "rfs"
+        or accepted.get("issue_id") != "rfs-39-10"
+        or accepted.get("publication_state") != "ready"
+        or len(accepted.get("articles", [])) != 8
+    ):
+        raise ValueError("RFS rollback requires accepted READY 39(10)")
+    changed = []
+    for path in held_paths:
+        if path == current:
+            path.write_bytes(accepted_path.read_bytes())
+        else:
+            path.unlink()
+        changed.append(str(path.relative_to(root)))
+    if remove:
+        for key in remove:
+            del cache[key]
+        temporary = cache_path.with_suffix(".json.tmp")
+        temporary.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        temporary.replace(cache_path)
+        changed.append(str(cache_path.relative_to(root)))
+    return changed
+
+
 def contain_release(root: Path) -> list[str]:
     manifest = json.loads(
         (root / "config/journal-expansion-b8.json").read_text(encoding="utf-8")
@@ -226,6 +309,7 @@ def contain_release(root: Path) -> list[str]:
                 changed.append(str(cache.relative_to(root)))
 
     changed.extend(contain_lup_172(root))
+    changed.extend(contain_rfs_39(root))
     return changed
 
 
