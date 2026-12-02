@@ -7,7 +7,9 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from scripts.quarantine_b8_public_content import contain_one, _safe_projection
+from scripts.quarantine_b8_public_content import (
+    contain_one, _safe_projection, contain_lup_172, LUP172_HELD_DOIS,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -72,6 +74,81 @@ class B8PublicRightsContainmentTests(unittest.TestCase):
     def test_legacy_or_unknown_title_cannot_enter_guarded_scope(self) -> None:
         with self.assertRaisesRegex(ValueError, "outside B8"):
             contain_one(self.api, "jegrowth")
+
+
+class LUP172MovingCandidateContainmentTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        self.folder = self.root / "public/api/v1/journals/lup/issues"
+        self.folder.mkdir(parents=True)
+        self.cache = self.root / "data/translation-cache/lup.json"
+        self.cache.parent.mkdir(parents=True)
+        self.held = sorted(LUP172_HELD_DOIS)
+        self.ready = {
+            "journal_id": "lup", "issue_id": "lup-171-c", "volume": "171",
+            "publication_state": "ready", "articles": [{"doi": self.held[0]}],
+        }
+        self.write("current.json", self.ready)
+        self.write("lup-171-c.json", self.ready)
+        self.write("detected.json", {
+            "journal_id": "lup", "issue_id": "lup-172-c", "volume": "172",
+            "articles": [{"doi": doi, "abstract_en": "fixture"} for doi in self.held],
+        })
+        self.cache.write_text(json.dumps({
+            self.held[0]: {"translation": "retained-overlap"},
+            self.held[1]: {"translation": "isolated-held"},
+            "10.1234/unrelated": {"translation": "unrelated"},
+        }), encoding="utf-8")
+
+    def write(self, name, payload):
+        (self.folder / name).write_text(json.dumps(payload), encoding="utf-8")
+
+    def test_exact_snapshot_and_isolated_cache_are_withdrawn(self):
+        before = (self.folder / "current.json").read_bytes()
+        changed = contain_lup_172(self.root)
+        self.assertEqual(len(changed), 2)
+        self.assertFalse((self.folder / "detected.json").exists())
+        self.assertEqual(before, (self.folder / "current.json").read_bytes())
+        self.assertEqual(before, (self.folder / "lup-171-c.json").read_bytes())
+        remaining = json.loads(self.cache.read_text(encoding="utf-8"))
+        self.assertEqual(set(remaining), {self.held[0], "10.1234/unrelated"})
+        self.assertEqual([], contain_lup_172(self.root))
+
+    def test_newer_detected_snapshot_is_not_removed(self):
+        self.write("detected.json", {
+            "journal_id": "lup", "issue_id": "lup-173-c", "volume": "173",
+            "articles": [{"doi": self.held[1]}],
+        })
+        before = (self.folder / "detected.json").read_bytes()
+        self.assertEqual([], contain_lup_172(self.root))
+        self.assertEqual(before, (self.folder / "detected.json").read_bytes())
+
+    def test_unknown_candidate_and_missing_archive_fail_closed(self):
+        self.write("detected.json", {
+            "journal_id": "lup", "issue_id": "lup-172-c", "volume": "172",
+            "articles": [{"doi": "10.1234/unknown"}],
+        })
+        with self.assertRaisesRegex(ValueError, "differs from reviewed"):
+            contain_lup_172(self.root)
+        self.assertTrue((self.folder / "detected.json").exists())
+        self.write("detected.json", {
+            "journal_id": "lup", "issue_id": "lup-172-c", "volume": "172",
+            "articles": [{"doi": doi} for doi in self.held],
+        })
+        (self.folder / "lup-171-c.json").unlink()
+        with self.assertRaises(FileNotFoundError):
+            contain_lup_172(self.root)
+        self.assertTrue((self.folder / "detected.json").exists())
+
+    def test_never_delete_unexpected_immutable_archive(self):
+        self.write("lup-172-c.json", {
+            "journal_id": "lup", "issue_id": "lup-172-c", "volume": "172",
+        })
+        with self.assertRaisesRegex(ValueError, "outside the moving candidate"):
+            contain_lup_172(self.root)
+        self.assertTrue((self.folder / "lup-172-c.json").exists())
 
 
 if __name__ == "__main__":
