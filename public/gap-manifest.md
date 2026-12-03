@@ -1,11 +1,12 @@
 # Academic Door historical gap manifest
 
-Generated: 2026-12-02T15:32:57+00:00
+Generated: 2026-12-03T16:44:13+00:00
 
 ## Summary
 
 - blocked: 8
 - ready: 1218
+- recoverable: 1
 
 ## Issue queue
 
@@ -114,6 +115,7 @@ Generated: 2026-12-02T15:32:57+00:00
 | AER | aer-116-1 | 2026 | ready | complete | official_verified | content and official source gates passed |
 | AER | aer-116-10 | 2026 | ready | complete | official_verified | content and official source gates passed |
 | AER | aer-116-11 | 2026 | ready | complete | official_verified | content and official source gates passed |
+| AER | aer-116-12 | 2026 | recoverable | blocked | source_pending | archive_missing |
 | AER | aer-116-2 | 2026 | ready | complete | official_verified | content and official source gates passed |
 | AER | aer-116-3 | 2026 | ready | complete | official_verified | content and official source gates passed |
 | AER | aer-116-4 | 2026 | ready | complete | official_verified | content and official source gates passed |
