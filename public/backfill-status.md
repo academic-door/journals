@@ -1,6 +1,6 @@
 # Field journal history backfill status
 
-Updated: 2026-12-06T13:39:04+00:00
+Updated: 2026-12-06T22:02:54+00:00
 
 Discovery coverage: 1219 discovered · 1218 archived · 1218 publication ready · 1 missing · 0 source pending
 
