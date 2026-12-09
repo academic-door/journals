@@ -1,12 +1,12 @@
 # Academic Door historical gap manifest
 
-Generated: 2026-12-09T04:56:32+00:00
+Generated: 2026-12-09T21:10:51+00:00
 
 ## Summary
 
 - blocked: 8
 - ready: 1218
-- recoverable: 1
+- recoverable: 2
 
 ## Issue queue
 
@@ -642,6 +642,7 @@ Generated: 2026-12-09T04:56:32+00:00
 | JEH | jeh-86-1 | 2026 | ready | complete | official_verified | content and official source gates passed |
 | JEH | jeh-86-2 | 2026 | ready | complete | official_verified | content and official source gates passed |
 | JEH | jeh-86-3 | 2026 | ready | complete | official_verified | content and official source gates passed |
+| JEH | jeh-86-4 | 2026 | recoverable | blocked | source_pending | archive_missing |
 | JEP | jep-37-1 | 2023 | ready | complete | official_verified | content and official source gates passed |
 | JEP | jep-37-2 | 2023 | ready | complete | official_verified | content and official source gates passed |
 | JEP | jep-37-3 | 2023 | ready | complete | official_verified | content and official source gates passed |
