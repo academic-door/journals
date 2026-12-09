@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "updated_at": "2026-12-09T07:46:04+00:00",
+  "updated_at": "2026-12-09T07:54:11+00:00",
   "summary": {
     "complete": 1305,
     "translation_partial": 0,
@@ -9,15 +9,16 @@
     "pending": 35
   },
   "coverage": {
-    "discovered": 1204,
+    "discovered": 1205,
     "archived": 1203,
     "content_ready": 1203,
     "source_verified": 1203,
     "publication_ready": 1203,
-    "missing": 1,
+    "missing": 2,
     "source_pending": 0,
     "missing_issue_ids": [
-      "aer-116-12"
+      "aer-116-12",
+      "jeh-86-4"
     ],
     "source_pending_issue_ids": [],
     "blocked_issue_ids": []
@@ -1200,14 +1201,16 @@
       }
     },
     "JEH": {
-      "discovered": 15,
+      "discovered": 16,
       "archived": 15,
       "content_ready": 15,
       "source_verified": 15,
       "publication_ready": 15,
-      "missing": 0,
+      "missing": 1,
       "source_pending": 0,
-      "missing_issue_ids": [],
+      "missing_issue_ids": [
+        "jeh-86-4"
+      ],
       "source_pending_issue_ids": [],
       "blocked_issue_ids": [],
       "years": {
@@ -1248,14 +1251,16 @@
           "blocked_issue_ids": []
         },
         "2026": {
-          "discovered": 3,
+          "discovered": 4,
           "archived": 3,
           "content_ready": 3,
           "source_verified": 3,
           "publication_ready": 3,
-          "missing": 0,
+          "missing": 1,
           "source_pending": 0,
-          "missing_issue_ids": [],
+          "missing_issue_ids": [
+            "jeh-86-4"
+          ],
           "source_pending_issue_ids": [],
           "blocked_issue_ids": []
         }
@@ -2911,6 +2916,9 @@
     "confirmed_missing": {
       "aer-116-12": {
         "since": "2026-12-02T17:53:11+00:00"
+      },
+      "jeh-86-4": {
+        "since": "2026-12-09T07:54:11+00:00"
       }
     }
   },
@@ -19163,17 +19171,18 @@
         "pending": 0
       },
       "issue_count": 636,
-      "updated_at": "2026-12-09T07:43:05+00:00",
+      "updated_at": "2026-12-09T07:51:30+00:00",
       "coverage": {
-        "discovered": 642,
+        "discovered": 643,
         "archived": 641,
         "content_ready": 641,
         "source_verified": 641,
         "publication_ready": 641,
-        "missing": 1,
+        "missing": 2,
         "source_pending": 0,
         "missing_issue_ids": [
-          "aer-116-12"
+          "aer-116-12",
+          "jeh-86-4"
         ],
         "source_pending_issue_ids": [],
         "blocked_issue_ids": []
@@ -20967,15 +20976,16 @@
         "WD"
       ],
       "coverage": {
-        "discovered": 297,
+        "discovered": 298,
         "archived": 296,
         "content_ready": 296,
         "source_verified": 296,
         "publication_ready": 296,
-        "missing": 1,
+        "missing": 2,
         "source_pending": 0,
         "missing_issue_ids": [
-          "aer-116-12"
+          "aer-116-12",
+          "jeh-86-4"
         ],
         "source_pending_issue_ids": [],
         "blocked_issue_ids": []
@@ -21272,14 +21282,16 @@
           "blocked_issue_ids": []
         },
         "JEH": {
-          "discovered": 3,
+          "discovered": 4,
           "archived": 3,
           "content_ready": 3,
           "source_verified": 3,
           "publication_ready": 3,
-          "missing": 0,
+          "missing": 1,
           "source_pending": 0,
-          "missing_issue_ids": [],
+          "missing_issue_ids": [
+            "jeh-86-4"
+          ],
           "source_pending_issue_ids": [],
           "blocked_issue_ids": []
         },
