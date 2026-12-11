@@ -26,6 +26,7 @@ from collectors.article_types import (
     normalize_no_abstract_comment,
     translation_is_complete,
 )
+from collectors.issue_rights_hold import rights_hold_reason, require_issue_rights_clear, IssueRightsHold
 from scripts.china_relevance import annotate_issue, classify_china_relevance
 from scripts.b8_rights_qualified import MODE as B8_METADATA_MODE, validate_public_projection
 from scripts.freshness_announcements import announcement_entry_fields
@@ -90,6 +91,9 @@ def publication_hold_reason(issue: dict[str, Any]) -> str:
     Completing translation of LUP 172(C) cannot authorize public release.
     Do not change the accepted LUP 171(C) or other journals.
     """
+    rights_hold = rights_hold_reason(issue)
+    if rights_hold:
+        return rights_hold
     if str(issue.get("journal_id", "")).strip().casefold() == "lup" and (
         str(issue.get("volume", "")).strip() == "172"
         or str(issue.get("issue_id", "")).strip().casefold() == "lup-172-c"
@@ -455,6 +459,7 @@ def collector_for(
     expected_volume: str = "",
     expected_issue: str = "",
 ) -> Callable[[], dict[str, Any]]:
+    require_issue_rights_clear({"journal_id": config["id"], "volume": expected_volume})
     collector = config["collector"]
     current_url = config["current_issue_url"]
     if collector == "aea":
@@ -541,6 +546,7 @@ def fallback_collector_for(
     expected_volume: str = "",
     expected_issue: str = "",
 ) -> Callable[[], dict[str, Any]] | None:
+    require_issue_rights_clear({"journal_id": config["id"], "volume": expected_volume})
     fallback = config.get("fallback", "")
     collectors: list[Callable[[], dict[str, Any]]] = []
     if (
@@ -1905,6 +1911,7 @@ def collect_one(
                     expected_volume=expected_volume,
                     expected_issue=expected_issue,
                 )()
+                require_issue_rights_clear(issue)
                 issue = apply_configured_current_roster(
                     issue, key, config, existing_issue=previous
                 )
@@ -1917,6 +1924,8 @@ def collect_one(
                             structural_flags(issue) or ["untrusted official roster"]
                         )
                     )
+            except IssueRightsHold:
+                raise
             except Exception as error:
                 primary_error = f"{type(error).__name__}: {error}"
                 fallback = fallback_collector_for(
@@ -1927,6 +1936,7 @@ def collect_one(
                 if fallback is None:
                     raise
                 issue = fallback()
+                require_issue_rights_clear(issue)
                 if re_enrich_elsevier:
                     issue = refresh_elsevier_abstracts(issue, config)
                 report["primary_error"] = primary_error
