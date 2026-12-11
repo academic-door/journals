@@ -208,6 +208,30 @@ class SemanticHardeningTests(unittest.TestCase):
         # A lower-case distance unit must not inherit the M-ha rule.
         self.assertEqual(_semantic_numbers("116.4 to 193.1 m"), ["116.4", "193.1"])
 
+    def test_explicit_energy_rate_denominators_preserve_scale(self):
+        for source, correct, wrong in [
+            ("2.4% per billion cubic feet", "每十亿立方英尺增加2.4%", "每百万立方英尺增加2.4%"),
+            ("0.9% per 100k barrels/day", "每10万桶/日增加0.9%", "每100万桶/日增加0.9%"),
+        ]:
+            with self.subTest(source=source):
+                self.assertEqual(*resolve_semantic_quantities(source, correct))
+                self.assertNotEqual(*resolve_semantic_quantities(source, wrong))
+        self.assertEqual(_semantic_numbers("Unrelated sample code 100k"), [])
+
+    def test_named_plan_ordinal_preserves_index_and_duration(self):
+        source = "The Eleventh Five-Year Plan"
+        self.assertEqual(["11", "5"], _semantic_numbers(source))
+        self.assertEqual(*resolve_semantic_quantities(source, "第十一个五年计划"))
+        self.assertNotEqual(*resolve_semantic_quantities(source, "第十二个五年计划"))
+
+    def test_attached_see_footnote_counts_exact_marker_not_arbitrary_identifier(self):
+        source = "The amount was (estimated)11See Author."
+        self.assertEqual(["11"], _semantic_numbers(source))
+        self.assertEqual(*resolve_semantic_quantities(source, "金额为估计值（见11号注）。"))
+        self.assertNotEqual(*resolve_semantic_quantities(source, "金额为估计值（见12号注）。"))
+        self.assertEqual([], _semantic_numbers("Model 11See"))
+        self.assertEqual([], _semantic_numbers("SO2"))
+
     def test_a1_decimal_scale_is_exact(self) -> None:
         self.assertEqual(_semantic_numbers("1.033 billion"), ["1033000000"])
         self.assertEqual(_semantic_numbers("17.81 billion"), ["17810000000"])
