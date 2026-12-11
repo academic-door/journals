@@ -335,7 +335,7 @@ PARENT94_HELD_DOIS = {
 }
 
 
-def contain_parent94(root: Path) -> list[str]:
+def contain_parent94(root: Path, *, cache_only: bool = False) -> list[str]:
     """Only exact moving candidates and isolated cache keys; preserve history."""
     changed = []
     for journal, (volume, dois) in PARENT94_HELD_DOIS.items():
@@ -376,7 +376,7 @@ def contain_parent94(root: Path) -> list[str]:
             raise ValueError("Parent94 requires retained accepted archive")
         # JEEM140 current contains additions beyond the immutable archive;
         # preserve both byte-for-byte, never replace either.
-        if held:
+        if held and not cache_only:
             detected.unlink()
             changed.append(str(detected.relative_to(root)))
         if remove:
