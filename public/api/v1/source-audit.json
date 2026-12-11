@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-11T12:14:02+00:00",
+  "updated_at": "2026-12-11T15:45:53+00:00",
   "status": "healthy",
   "summary": {
     "configured_journals": 57,
@@ -1684,28 +1684,28 @@
       "current": {
         "available": true,
         "status": "publisher_feed_verified",
-        "issue_id": "jfe-187-c",
+        "issue_id": "jfe-188-c",
         "publication_date": "January 2027",
         "publication_state": "ready",
-        "source_url": "https://www.sciencedirect.com/journal/journal-of-financial-economics/vol/187/suppl/C",
+        "source_url": "https://www.sciencedirect.com/journal/journal-of-financial-economics/vol/188/suppl/C",
         "roster_authority": "publisher-rss",
         "roster_transport": "sciencedirect-rss",
         "order_verified": false,
         "content_counts": {
-          "official_items": 7,
-          "observed_items": 7,
-          "publishable_items": 7,
-          "research_articles": 7,
+          "official_items": 1,
+          "observed_items": 1,
+          "publishable_items": 1,
+          "research_articles": 1,
           "comments": 0,
           "short_communications": 0,
           "corrections": 0,
           "editorial_material": 0,
           "front_matter": 0,
           "other_excluded": 0,
-          "catalog_content_items": 7
+          "catalog_content_items": 1
         },
-        "abstracts_complete": 7,
-        "translations_complete": 7,
+        "abstracts_complete": 1,
+        "translations_complete": 1,
         "errors": [],
         "warnings": [
           "official_order_unverified"
@@ -1714,28 +1714,28 @@
       "detected": {
         "available": true,
         "status": "publisher_feed_verified",
-        "issue_id": "jfe-187-c",
+        "issue_id": "jfe-188-c",
         "publication_date": "January 2027",
         "publication_state": "ready",
-        "source_url": "https://www.sciencedirect.com/journal/journal-of-financial-economics/vol/187/suppl/C",
+        "source_url": "https://www.sciencedirect.com/journal/journal-of-financial-economics/vol/188/suppl/C",
         "roster_authority": "publisher-rss",
         "roster_transport": "sciencedirect-rss",
         "order_verified": false,
         "content_counts": {
-          "official_items": 7,
-          "observed_items": 7,
-          "publishable_items": 7,
-          "research_articles": 7,
+          "official_items": 1,
+          "observed_items": 1,
+          "publishable_items": 1,
+          "research_articles": 1,
           "comments": 0,
           "short_communications": 0,
           "corrections": 0,
           "editorial_material": 0,
           "front_matter": 0,
           "other_excluded": 0,
-          "catalog_content_items": 7
+          "catalog_content_items": 1
         },
-        "abstracts_complete": 7,
-        "translations_complete": 7,
+        "abstracts_complete": 1,
+        "translations_complete": 1,
         "errors": [],
         "warnings": [
           "official_order_unverified"
@@ -1753,8 +1753,8 @@
       "current": {
         "available": true,
         "status": "publisher_feed_verified",
-        "issue_id": "rfs-39-12",
-        "publication_date": "December 2026",
+        "issue_id": "rfs-39-10",
+        "publication_date": "October 2026",
         "publication_state": "ready",
         "source_url": "https://academic.oup.com/rfs/issue",
         "roster_authority": "publisher-rss",
@@ -1779,31 +1779,11 @@
         "warnings": []
       },
       "detected": {
-        "available": true,
-        "status": "publisher_feed_verified",
-        "issue_id": "rfs-39-12",
-        "publication_date": "December 2026",
-        "publication_state": "ready",
-        "source_url": "https://academic.oup.com/rfs/issue",
-        "roster_authority": "publisher-rss",
-        "roster_transport": "publisher-rss",
-        "order_verified": true,
-        "content_counts": {
-          "official_items": 8,
-          "observed_items": 8,
-          "publishable_items": 8,
-          "research_articles": 8,
-          "comments": 0,
-          "short_communications": 0,
-          "corrections": 0,
-          "editorial_material": 0,
-          "front_matter": 0,
-          "other_excluded": 0,
-          "catalog_content_items": 8
-        },
-        "abstracts_complete": 8,
-        "translations_complete": 8,
-        "errors": [],
+        "available": false,
+        "status": "missing",
+        "errors": [
+          "snapshot_missing"
+        ],
         "warnings": []
       }
     },

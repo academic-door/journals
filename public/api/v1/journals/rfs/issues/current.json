@@ -1,33 +1,35 @@
 {
   "schema_version": "1.0",
-  "issue_id": "rfs-39-12",
+  "issue_id": "rfs-39-10",
   "journal_id": "rfs",
   "journal_name": "The Review of Financial Studies",
   "volume": "39",
-  "issue": "12",
-  "publication_date": "December 2026",
+  "issue": "10",
+  "publication_date": "October 2026",
   "source_url": "https://academic.oup.com/rfs/issue",
-  "retrieved_at": "2026-12-02T02:13:04+00:00",
+  "retrieved_at": "2026-10-09T14:19:48+00:00",
   "expected_article_count": 8,
   "research_article_count": 8,
   "status": "ready",
   "development_sample": false,
   "articles": [
     {
-      "paper_id": "doi:10.1093/rfs/hhag067",
+      "paper_id": "doi:10.1093/rfs/hhag022",
       "sequence": 1,
-      "source_sequence": 3769,
+      "source_sequence": 3035,
       "article_type": "research-article",
-      "title_en": "Dollar Asset Holdings and Hedging around the Globe",
-      "title_cn": "美元资产持有与全球对冲",
+      "title_en": "Machine Learning and the Implementable Efficient Frontier",
+      "title_cn": "机器学习与可实施的有效前沿",
       "authors": [
-        "Wenxin Du",
-        "Amy W Huber"
+        "Theis Ingerslev Jensen",
+        "Bryan Kelly",
+        "Semyon Malamud",
+        "Lasse Heje Pedersen"
       ],
-      "abstract_en": "We collect and analyze detailed filings from global institutional investors to estimate foreign investors’ U.S. dollar (USD) security holdings and currency hedging. Over two decades, foreign USD holdings grew sixfold, while hedge ratios rose by 15 percentage points after the 2008–2009 crisis. Currency hedging across mutual funds, pensions, and insurance reached $2 trillion by 2019. Hedging demand varies across investors, currency areas, and banking systems. We show that expected FX returns, beyond variance minimization, drive currency exposure in portfolios. Finally, we demonstrate and quantify how aggregate hedging demand affects hedging costs in the presence of constrained intermediaries.",
-      "abstract_cn": "我们收集并分析全球机构投资者的详细备案文件，以估计外国投资者的美元（USD）证券持有与货币对冲。在二十年间，外国美元持有增长了六倍，而对冲比率在2008-2009危机后上升了15个百分点。到2019，共同基金、养老金和保险的货币对冲达到了2万亿美元。对冲需求因投资者、货币区和银行体系而异。我们表明，除方差最小化之外，预期外汇回报驱动了投资组合中的货币敞口。最后，我们展示并量化了在中间商受限的情况下，总对冲需求如何影响对冲成本。",
-      "doi": "10.1093/rfs/hhag067",
-      "source_url": "https://academic.oup.com/rfs/article/39/12/3769/8742316?rss=1",
+      "abstract_en": "We propose that investment strategies should be evaluated based on their net-of-trading-cost return for each level of risk, which we term the “implementable efficient frontier.” While numerous studies use machine learning return forecasts to generate portfolios, their agnosticism toward trading costs leads to excessive reliance on fleeting small-scale characteristics, resulting in poor net returns. We develop a framework that produces a superior frontier by integrating trading-cost-aware portfolio optimization with machine learning. The superior net-of-cost performance is achieved by learning directly about portfolio weights using an economic objective. Further, our model gives rise to a new measure of “economic feature importance.”",
+      "abstract_cn": "我们提出，投资策略应根据其在每一风险水平下的扣除交易成本后的收益来评估，我们将其称为“可实施的有效前沿”。尽管大量研究使用机器学习收益预测来生成投资组合，但它们对交易成本的忽视导致过度依赖转瞬即逝的小规模特征，从而造成净收益不佳。我们开发了一个框架，通过将交易成本感知的投资组合优化与机器学习相结合，产生更优的前沿。更优的扣除成本后表现是通过使用经济目标直接学习投资组合权重来实现的。此外，我们的模型催生了一种新的“经济特征重要性”度量。",
+      "doi": "10.1093/rfs/hhag022",
+      "source_url": "https://academic.oup.com/rfs/article/39/10/3035/8524346?rss=1",
       "publication_date": "",
       "sources": {
         "issue": "https://academic.oup.com/rfs/issue",
@@ -41,8 +43,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-12-02T02:13:06+00:00",
-        "source_hash": "364054b6374e08e29a922f1a1d66fc2654882558a10646f5ca51dcc6fb709179"
+        "translated_at": "2026-10-09T14:19:49+00:00",
+        "source_hash": "f82ab12e9c0b673d3c53e3dd03e7905cef2f4aaccb547b020abd5e5c039874d7"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -53,21 +55,21 @@
       }
     },
     {
-      "paper_id": "doi:10.1093/rfs/hhag088",
+      "paper_id": "doi:10.1093/rfs/hhag041",
       "sequence": 2,
-      "source_sequence": 3828,
+      "source_sequence": 3079,
       "article_type": "research-article",
-      "title_en": "Original Sin Redux: Role of Duration Risk",
-      "title_cn": "原罪重现：久期风险的作用",
+      "title_en": "Dynamics of Asset Demands with Confidence Heterogeneity",
+      "title_cn": "信心异质性下的资产需求动态",
       "authors": [
-        "Carol Bertaut",
-        "Valentina Bruno",
-        "Hyun Song Shin"
+        "Adrian Buss",
+        "Raman Uppal",
+        "Grigory Vilkov"
       ],
-      "abstract_en": "We highlight the role of duration and exchange rate risks on portfolio flows by using a unique and comprehensive database of U.S. investor flows into emerging market government bonds denominated in local currency. Borrowing long-term mitigates rollover risk but amplifies valuation changes that further interact with currency movements. Our analysis highlights the double-edged nature of long-term borrowing and draws attention to market stress dynamics due to strategic complementarities among mutual fund investors.",
-      "abstract_cn": "我们利用一个独特且全面的数据库，该数据库包含美国投资者流入以本币计价的新兴市场政府债券的资金流，以此强调久期风险和汇率风险对投资组合流动的作用。借入长期资金可缓解展期风险，但会放大估值变化，而估值变化进一步与货币变动相互作用。我们的分析凸显了长期借款的双刃剑性质，并提请关注因共同基金投资者之间的策略互补性而产生的市场压力动态。",
-      "doi": "10.1093/rfs/hhag088",
-      "source_url": "https://academic.oup.com/rfs/article/39/12/3828/8834171?rss=1",
+      "abstract_en": "To understand the dynamics of investors’ asset demands, we develop a general-equilibrium model driven by a single latent variable: heterogeneity in investors’ confidence about mean endowment growth. The model predicts persistent heterogeneity in asset demands and concentrated portfolios. Consistent with the data, limited confidence reduces investors’ demand elasticities and makes stock prices excessively volatile—driven by latent demand rather than observable characteristics. The underlying economic mechanisms are driven primarily by investors’ desire to hedge changes in future beliefs instead of current disagreement. Finally, consistent with survey data, investors’ expectations correlate positively with past returns and negatively with future returns.",
+      "abstract_cn": "为了理解投资者资产需求的动态，我们构建了一个由单一潜在变量驱动的广义均衡模型：投资者对平均禀赋增长信心的异质性。该模型预测资产需求存在持续异质性以及集中投资组合。与数据一致，有限的信心降低了投资者的需求弹性，并使股价过度波动——由潜在需求而非可观察特征驱动。其背后的经济机制主要由投资者对冲未来信念变化而非当前分歧的意愿所驱动。最后，与调查数据一致，投资者的预期与过去回报正相关，与未来回报负相关。",
+      "doi": "10.1093/rfs/hhag041",
+      "source_url": "https://academic.oup.com/rfs/article/39/10/3079/8660473?rss=1",
       "publication_date": "",
       "sources": {
         "issue": "https://academic.oup.com/rfs/issue",
@@ -81,8 +83,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-12-02T02:13:07+00:00",
-        "source_hash": "74e09243306c776800da59ef9d1f6f397a21c00962d851b007d8218e2fe5bf43"
+        "translated_at": "2026-10-09T14:19:50+00:00",
+        "source_hash": "ab21bace800df71cfd66f12f7c05a087bd362f68f620ded64e63ac8867b5c908"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -93,22 +95,20 @@
       }
     },
     {
-      "paper_id": "doi:10.1093/rfs/hhag018",
+      "paper_id": "doi:10.1093/rfs/hhag053",
       "sequence": 3,
-      "source_sequence": 3881,
+      "source_sequence": 3122,
       "article_type": "research-article",
-      "title_en": "Bond Convenience Yields in the Eurozone Currency Union",
-      "title_cn": "欧元区货币联盟中的债券便利收益率",
+      "title_en": "Partial Equilibrium Thinking, Extrapolation, and Bubbles",
+      "title_cn": "局部均衡思维、外推与泡沫",
       "authors": [
-        "Zhengyang Jiang",
-        "Hanno Lustig",
-        "Stijn Van Nieuwerburgh",
-        "Mindy Z Xiaolan"
+        "Francesca Bastianello",
+        "Paul Fontanier"
       ],
-      "abstract_en": "In a monetary union, the risk-free rate cannot adjust to country-level fiscal positions, leaving only default spreads and convenience yields to respond. Empirically, we find that convenience yields explain a large share of the variation in eurozone (EZ) sovereign bond yields. EZ sovereign bonds earn larger convenience yields when their governments run larger surpluses. Since convenience yields generate substantial seigniorage revenue from debt issuance, our estimates imply economically large fiscal costs from low convenience yields for peripheral countries in the EZ.",
-      "abstract_cn": "在货币联盟中，无风险利率无法对国家级财政状况作出调整，只剩下违约利差和便利收益率来作出反应。实证上，我们发现便利收益率解释了欧元区（EZ）主权债券收益率变动的很大一部分。当欧元区政府运行更大的盈余时，其主权债券获得更大的便利收益率。由于便利收益率从债务发行中产生可观的铸币税收入，我们的估计意味着欧元区外围国家因低便利收益率而承担经济上巨大的财政成本。",
-      "doi": "10.1093/rfs/hhag018",
-      "source_url": "https://academic.oup.com/rfs/article/39/12/3881/8566428?rss=1",
+      "abstract_en": "We develop a dynamic theory of “Partial Equilibrium Thinking” (PET), which micro-founds time-varying return extrapolation: extrapolative beliefs are present at all times, but only sometimes manifest themselves in explosive ways. We formalize the distinction between normal times shocks and “displacement shocks,” and study their interaction with extrapolative beliefs. In normal times, PET generates constant extrapolation and momentum. After a displacement shock that increases uncertainty, PET leads to stronger and time-varying extrapolation, triggering bubbles and endogenous crashes. Our theory sheds light on both market dynamics in normal times and Kindleberger’s narrative of bubbles within a unified framework.",
+      "abstract_cn": "我们发展了一种“局部均衡思维”（PET）的动态理论，该理论为时变收益外推提供了微观基础：外推信念始终存在，但仅有时以爆炸性方式显现。我们形式化了正常时期冲击与“位移冲击”之间的区别，并研究了它们与外推信念的相互作用。在正常时期，PET 产生恒定的外推和动量。在增加不确定性的位移冲击之后，PET 导致更强且时变的外推，引发泡沫和内生性崩溃。我们的理论在一个统一框架内阐明了正常时期的市场动态以及 Kindleberger 关于泡沫的叙述。",
+      "doi": "10.1093/rfs/hhag053",
+      "source_url": "https://academic.oup.com/rfs/article/39/10/3122/8700953?rss=1",
       "publication_date": "",
       "sources": {
         "issue": "https://academic.oup.com/rfs/issue",
@@ -122,8 +122,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-12-02T02:13:08+00:00",
-        "source_hash": "d5606dc7b610b75580c3b7996f1a19d5e90e520fa8343f255022f17e998c3138"
+        "translated_at": "2026-10-09T14:19:51+00:00",
+        "source_hash": "2b78473b4714305c61ac2a5769a94028b3c27e8a5043b14e7f3dbea3ac55ea3e"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -134,21 +134,21 @@
       }
     },
     {
-      "paper_id": "doi:10.1093/rfs/hhaf093",
+      "paper_id": "doi:10.1093/rfs/hhag062",
       "sequence": 4,
-      "source_sequence": 3944,
+      "source_sequence": 3191,
       "article_type": "research-article",
-      "title_en": "Convenience Yield, Inflation Expectations, and Public Debt Growth",
-      "title_cn": "便利收益、通胀预期与公共债务增长",
+      "title_en": "What Hundreds of Economic News Events Say About Belief Overreaction in the Stock Market",
+      "title_cn": "数百个经济新闻事件对股市中信念过度反应有何启示",
       "authors": [
-        "Julie Zhiyu Fu",
-        "Jian Li",
-        "Yinxi Xie"
+        "Francesco Bianchi",
+        "Sydney C Ludvigson",
+        "Sai Ma"
       ],
-      "abstract_en": "We present new facts on how convenience yields fluctuate with macroeconomic variables and fiscal policy: the convenience yield of long-term Treasuries is negatively correlated with inflation expectations, and inflation expectations predict future debt-to-GDP growth. To rationalize these findings, we incorporate the convenience yield into a macro-finance model with endogenous fiscal policy. The government finances deficit shocks partially through higher inflation and partially through more future borrowing, which reduces the convenience yield today. The feedback loop between the convenience yield and future debt supply amplifies the effect of fiscal shocks. We further verify this channel using empirically constructed exogenous deficit shocks.",
-      "abstract_cn": "我们提出了关于便利收益如何随宏观经济变量和财政政策波动的新事实：长期美国国债的便利收益与通胀预期负相关，且通胀预期能预测未来债务与GDP之比的增长。为合理解释这些发现，我们将便利收益纳入一个具有内生财政政策的宏观金融模型。政府部分通过更高的通胀、部分通过更多未来借款来为赤字冲击融资，这降低了当期的便利收益。便利收益与未来债务供给之间的反馈循环放大了财政冲击的影响。我们进一步使用经验构建的外生赤字冲击验证了这一渠道。",
-      "doi": "10.1093/rfs/hhaf093",
-      "source_url": "https://academic.oup.com/rfs/article/39/12/3944/8305185?rss=1",
+      "abstract_en": "We measure the nature and severity of a variety of belief distortions in market reactions to hundreds of economic news events by synthesizing structural estimation with algorithmic machine learning to quantify bias. We find that investors systematically overreact to perceptions about multiple fundamental shocks, a phenomenon we show often dampens rather than amplifies market volatility via a “shock composition effect.” Such effects imply that the stock market can underreact to news, even when investors overreact to all shocks.",
+      "abstract_cn": "我们通过将结构估计与算法机器学习相结合来量化偏差，衡量了市场对数百个经济新闻事件反应中各种信念扭曲的性质和严重程度。我们发现，投资者系统性地对多种基本面冲击的感知过度反应，我们表明这种现象通常通过“冲击构成效应”抑制而非放大市场波动。此类效应意味着，即使投资者对所有冲击都过度反应，股市也可能对新闻反应不足。",
+      "doi": "10.1093/rfs/hhag062",
+      "source_url": "https://academic.oup.com/rfs/article/39/10/3191/8739216?rss=1",
       "publication_date": "",
       "sources": {
         "issue": "https://academic.oup.com/rfs/issue",
@@ -162,8 +162,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-12-02T02:13:10+00:00",
-        "source_hash": "3d6c1c89f1dd01c608fb21d1643ccb7504eb2fbbb21837c5971eaee1dde810a0"
+        "translated_at": "2026-10-09T14:19:52+00:00",
+        "source_hash": "fe83e15e64f6d164cac6efa67cf62feb757d2d04e231130abd6cc495a8418806"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -174,20 +174,20 @@
       }
     },
     {
-      "paper_id": "doi:10.1093/rfs/hhaf094",
+      "paper_id": "doi:10.1093/rfs/hhag011",
       "sequence": 5,
-      "source_sequence": 4015,
+      "source_sequence": 3240,
       "article_type": "research-article",
-      "title_en": "Treasury Reuse and the Demand for Safe Assets",
-      "title_cn": "国债再利用与安全资产需求",
+      "title_en": "Beliefs and Portfolios: Causal Evidence",
+      "title_cn": "信念与投资组合：因果证据",
       "authors": [
-        "Sebastian Infante",
-        "Zack Saravay"
+        "Johannes Beutel",
+        "Michael Weber"
       ],
-      "abstract_en": "We theoretically and empirically show how the reuse of Treasury securities as collateral alleviates safe asset scarcity. Our model characterizes how reuse allows intermediaries to efficiently reallocate the safety benefits of long-term Treasury securities to a broader investor base. By reusing Treasury securities, intermediaries can access more collateral to create safe assets without interest rate risk. When the demand for safe assets is high, intermediaries increase reuse, distributing safe asset benefits to investors that value safety the most. Using supervisory data to calculate a dealer-level measure of reuse called the “collateral multiplier,” we empirically confirm the model’s main predictions.",
-      "abstract_cn": "我们从理论和实证上展示了国债作为抵押品的再利用如何缓解安全资产稀缺。我们的模型刻画了再利用如何使中介机构能够将长期国债的安全收益高效地重新配置给更广泛的投资者群体。通过再利用国债，中介机构可以获得更多抵押品来创造无利率风险的安全资产。当安全资产需求高时，中介机构增加再利用，将安全资产收益分配给最看重安全性的投资者。我们使用监管数据计算出一个交易商层面的再利用指标，称为“抵押品乘数”，并实证证实了模型的主要预测。",
-      "doi": "10.1093/rfs/hhaf094",
-      "source_url": "https://academic.oup.com/rfs/article/39/12/4015/8317465?rss=1",
+      "abstract_en": "We causally test alternative theories of expectation formation. Using a randomized information experiment we show overreaction is a key feature of individuals’ return expectations, and individuals’ response to the price-earnings ratio is opposite of academic consensus. Our evidence is inconsistent with standard models of expectation formation, but subjective mental models that deviate from objective benchmarks can jointly explain the updating behavior in the experiment, the link between individuals’ prior perceptions and expectations, and the heterogeneity of updating. Conditional on their beliefs, individuals’ sensitivity of equity shares in a hypothetical portfolio choice experiment is consistent with the standard Merton model.",
+      "abstract_cn": "我们通过因果检验来验证关于预期形成的替代理论。利用一项随机信息实验，我们表明过度反应是个体回报预期的一个关键特征，并且个体对市盈率的反应与学术共识相反。我们的证据与预期形成的标准模型不一致，但偏离客观基准的主观心智模型能够共同解释实验中的更新行为、个体先前感知与预期之间的联系以及更新行为的异质性。在其信念给定的条件下，个体在假设性投资组合选择实验中股权份额的敏感性与标准默顿模型一致。",
+      "doi": "10.1093/rfs/hhag011",
+      "source_url": "https://academic.oup.com/rfs/article/39/10/3240/8561088?rss=1",
       "publication_date": "",
       "sources": {
         "issue": "https://academic.oup.com/rfs/issue",
@@ -201,8 +201,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-12-02T02:13:12+00:00",
-        "source_hash": "15b759a1062eb7f7f3e76cdd46af5de15e7b1e97e2c12956970bb7f757531675"
+        "translated_at": "2026-10-09T14:19:54+00:00",
+        "source_hash": "77c8a98a4f589b470858d2d127904cb0e5e8a1b20aa8d322962ea626555baecf"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -213,20 +213,21 @@
       }
     },
     {
-      "paper_id": "doi:10.1093/rfs/hhag043",
+      "paper_id": "doi:10.1093/rfs/hhag044",
       "sequence": 6,
-      "source_sequence": 4055,
+      "source_sequence": 3276,
       "article_type": "research-article",
-      "title_en": "The Effect of Primary Dealer Constraints on Intermediation in the Treasury Market",
-      "title_cn": "一级交易商约束对国债市场中介的影响",
+      "title_en": "What Drives Variation in Investor Portfolios? Estimating the Roles of Beliefs and Risk Preferences",
+      "title_cn": "什么驱动了投资者投资组合的变异？估计信念与风险偏好的作用",
       "authors": [
-        "Falk Bräuning",
-        "Hillary Stein"
+        "Mark Egan",
+        "Alexander MacKay",
+        "Hanbin Yang"
       ],
-      "abstract_en": "Using confidential microdata, we show that shocks to primary dealers’ constraints have significant effects on the U.S. Treasury securities market. We consider two types of constraints: the supplementary leverage ratio and trading desk value-at-risk constraints. In response to tighter constraints, dealers reduce their Treasury positions, triggering a reduction in aggregate turnover and an increase in dealer intermediation margin. Impaired intermediation also amplifies the yield response to net demand shifts and weakens Treasury auction outcomes. Our estimates suggest that the (shadow) cost of dealer constraints is as high as 9% of dealers’ profit margins.",
-      "abstract_cn": "利用保密微观数据，我们表明一级交易商约束的冲击对美国国债市场具有显著影响。我们考虑两类约束：补充杠杆率和交易台在险价值约束。面对更紧的约束，交易商减少其国债持仓，引发总成交额下降和交易商中介边际上升。中介受损还放大了收益率对净需求变动的反应，并削弱国债拍卖结果。我们的估计表明，交易商约束的（影子）成本高达交易商利润率的9%。",
-      "doi": "10.1093/rfs/hhag043",
-      "source_url": "https://academic.oup.com/rfs/article/39/12/4055/8661083?rss=1",
+      "abstract_en": "We present a portfolio choice demand model that allows for the nonparametric estimation of investors’ (subjective) expectations and risk preferences. Using comprehensive 401(k)-plan-level data from 2009 through 2019, we explore heterogeneity in asset allocations using our empirical framework. We recover investors’ beliefs about each asset and examine the implications and potential sources of those beliefs. Heterogeneity in expectations across investors accounts for twice as much variation in portfolio holdings as heterogeneity in risk aversion. Belief heterogeneity is partly driven by investors’ characteristics and experiences, reflecting local sources of information such as county-level GDP and employers’ past performance.",
+      "abstract_cn": "我们提出了一个投资组合选择需求模型，该模型允许对投资者的（主观）预期和风险偏好进行非参数估计。利用从2009到2019的全面401(k)-计划层面数据，我们使用我们的实证框架探讨了资产配置中的异质性。我们恢复了投资者对每种资产的信念，并考察了这些信念的含义和潜在来源。投资者之间预期的异质性在投资组合持有量变异中所占的比重是风险厌恶异质性的两倍。信念异质性部分由投资者的特征和经历驱动，反映了县级GDP和雇主过往业绩等本地信息来源。",
+      "doi": "10.1093/rfs/hhag044",
+      "source_url": "https://academic.oup.com/rfs/article/39/10/3276/8660476?rss=1",
       "publication_date": "",
       "sources": {
         "issue": "https://academic.oup.com/rfs/issue",
@@ -240,8 +241,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-12-02T02:13:14+00:00",
-        "source_hash": "242fdb00982f8710146f3f070672c6b454b066b1ec46723458ef78da6edc7a33"
+        "translated_at": "2026-10-09T14:19:55+00:00",
+        "source_hash": "4b3c1a5eae980b0073994a1c7fcb7c0d4b5e2b0b1e776b2ca9aebc8ae20f9cb0"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -252,20 +253,20 @@
       }
     },
     {
-      "paper_id": "doi:10.1093/rfs/hhaf100",
+      "paper_id": "doi:10.1093/rfs/hhag032",
       "sequence": 7,
-      "source_sequence": 4098,
+      "source_sequence": 3330,
       "article_type": "research-article",
-      "title_en": "Do Municipal Bond Investors Pay a Convenience Premium to Avoid Taxes?",
-      "title_cn": "市政债券投资者是否支付便利性溢价以规避税收？",
+      "title_en": "Who Clears the Market When Passive Investors Trade?",
+      "title_cn": "当被动投资者交易时，谁清算市场？",
       "authors": [
-        "Matthias Fleckenstein",
-        "Francis A Longstaff"
+        "Marco Sammon",
+        "John J Shim"
       ],
-      "abstract_en": "We study the valuation of state-issued tax-exempt municipal bonds and find that there are significant convenience premia in their prices. These premia parallel those identified in Treasury markets. We find evidence that these premia are tax related. Specifically, the premia are related to measures of tax and fiscal uncertainty, forecast flows into state municipal bond funds, and are directly linked to outmigration from high-tax to low-tax states and to other measures of tax aversion such as IRA and retirement plan contributions. These results suggest that investors are willing to pay a substantial premium to avoid taxes.",
-      "abstract_cn": "我们研究州发行的免税市政债券的估值，发现其价格中存在显著的便利性溢价。这些溢价与国债市场中识别出的溢价类似。我们发现证据表明这些溢价与税收相关。具体而言，这些溢价与税收和财政不确定性的度量、州市政债券基金的预测资金流相关，并直接与从高税州向低税州的迁出以及其他税收厌恶度量（如IRA和退休计划缴款）相关联。这些结果表明投资者愿意支付可观的溢价以规避税收。",
-      "doi": "10.1093/rfs/hhaf100",
-      "source_url": "https://academic.oup.com/rfs/article/39/12/4098/8328065?rss=1",
+      "abstract_en": "We find that firms are the primary sellers who clear the market for index fund buying, providing shares at a nearly one-for-one rate. Most demand-side institutions trade in the same direction as index funds rather than accommodating passive demand. We use two instruments for index fund demand and show that firms causally respond to exogenous passive demand, with prices serving as the coordinating mechanism. Firms satisfy passive demand mostly through nonprimary market issuance, for example, through employee stock-based compensation. Our results suggest that passive investing has systematically supplied capital to firms by enabling equity issuance over the last two decades.",
+      "abstract_cn": "我们发现，公司是为指数基金买入清算市场的主要卖方，以几乎一比一的比例提供股份。大多数需求侧机构的交易方向与指数基金相同，而不是迎合被动需求。我们为指数基金需求使用了两个工具变量，并表明公司对外生的被动需求做出因果反应，价格作为协调机制。公司主要通过非一级市场发行来满足被动需求，例如通过员工股票薪酬。我们的结果表明，在过去二十年中，被动投资通过使股权发行成为可能，系统性地为公司提供了资本。",
+      "doi": "10.1093/rfs/hhag032",
+      "source_url": "https://academic.oup.com/rfs/article/39/10/3330/8572664?rss=1",
       "publication_date": "",
       "sources": {
         "issue": "https://academic.oup.com/rfs/issue",
@@ -279,8 +280,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-12-02T02:13:15+00:00",
-        "source_hash": "54836ab32862edeb29a856d3008aeb510065fd783739ba1a5730b342af1e3dcc"
+        "translated_at": "2026-10-09T14:19:57+00:00",
+        "source_hash": "d2908fda3a2fc63aaf4fc7b836b3cc1f4f9fb2ebbbf9e75e8f3e2860443424ba"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -291,22 +292,21 @@
       }
     },
     {
-      "paper_id": "doi:10.1093/rfs/hhag048",
+      "paper_id": "doi:10.1093/rfs/hhag036",
       "sequence": 8,
-      "source_sequence": 4146,
+      "source_sequence": 3378,
       "article_type": "research-article",
-      "title_en": "Mutual Fund Flows and the Supply of Capital in Municipal Financing",
-      "title_cn": "共同基金资金流与市政融资中的资本供给",
+      "title_en": "What Drives Momentum and Reversal? Evidence from Day and Night Signals",
+      "title_cn": "什么驱动了动量与反转？来自日间和夜间信号的证据",
       "authors": [
-        "Manuel Adelino",
-        "Sophia Chiyoung Cheong",
-        "Jaewon Choi",
-        "Ji Yeol Jimmy Oh"
+        "Yashar H Barardehi",
+        "Vincent Bogousslavsky",
+        "Dmitriy Muravyev"
       ],
-      "abstract_en": "This paper investigates how capital supply from mutual funds affects municipal bond financing, making three key contributions. First, we introduce an identification strategy using the rule-based update of Morningstar ratings for 5-year-old funds, isolating supply-side effects from fund and issuer fundamentals. The results indicate that exogenous fund flows increase bond issuance probability and decrease yields. Second, these fund flows lead to more issuances when funds and issuers are connected through underwriters, highlighting relationship lending in municipal bond financing. Third, municipal issuers leverage favorable financing conditions for new issuance of revenue bonds, which translates into higher local house prices.",
-      "abstract_cn": "本文研究共同基金资本供给如何影响市政债券融资，作出三项关键贡献。第一，我们引入一种识别策略，利用晨星对5年期基金评级的规则性更新，将供给端效应与基金和发行人基本面因素分离。结果表明，外生基金资金流提高了债券发行概率并降低了收益率。第二，当基金与发行人通过承销商存在关联时，这些基金资金流导致更多发行，凸显了市政债券融资中的关系型借贷。第三，市政发行人利用有利的融资条件发行新收益债券，这转化为更高的当地房价。",
-      "doi": "10.1093/rfs/hhag048",
-      "source_url": "https://academic.oup.com/rfs/article/39/12/4146/8675394?rss=1",
+      "abstract_en": "We study how intraday and overnight components of past returns predict future stock returns from 1926 to 2019. Portfolios formed on past intraday returns display momentum without long-term reversal, whereas portfolios formed on past overnight returns display no momentum. We link this asymmetric day-night pattern to the fact that most trading occurs intraday, which has remained stable over time. Evidence from international stock markets, intraday intervals, and analyst expectations suggests that investors underreact to private information revealed through trading. This underreaction mechanism is most consistent with Hong and Stein’s (1999) theory of momentum.",
+      "abstract_cn": "我们研究了从1926到2019期间，过去收益的日内和隔夜成分如何预测未来股票收益。基于过去日内收益构建的投资组合显示出动量而无长期反转，而基于过去隔夜收益构建的投资组合则没有动量。我们将这种日间-夜间不对称模式与大多数交易发生在日内这一事实联系起来，而日内交易随时间保持稳定。来自国际股票市场、日内间隔和分析师预期的证据表明，投资者对通过交易揭示的私有信息反应不足。这种反应不足机制与Hong和Stein（1999）的动量理论最为一致。",
+      "doi": "10.1093/rfs/hhag036",
+      "source_url": "https://academic.oup.com/rfs/article/39/10/3378/8626980?rss=1",
       "publication_date": "",
       "sources": {
         "issue": "https://academic.oup.com/rfs/issue",
@@ -320,8 +320,8 @@
         "prompt_version": "academic-door-abstract-zh-v2",
         "glossary_version": "1",
         "model": "deepseek-v4-flash",
-        "translated_at": "2026-12-02T02:13:17+00:00",
-        "source_hash": "385054239ee46aec74adbd6b43cfb2fa7a81c6fbbb541f368b309c787d747a63"
+        "translated_at": "2026-10-09T14:19:58+00:00",
+        "source_hash": "93e98cbc9796b25c15de6940ee8b594bcd405e40ad2072f3c3a5ca3b3785d5d5"
       },
       "quality_flags": [],
       "china_relevance": {
@@ -376,7 +376,7 @@
     "other_excluded": 0,
     "catalog_content_items": 8
   },
-  "issue_label": "Vol. 39 · No. 12",
+  "issue_label": "Vol. 39 · No. 10",
   "content_status": "complete",
   "source_status": "publisher_verified",
   "publication_state": "ready"
