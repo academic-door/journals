@@ -16,6 +16,7 @@ from scripts.update_journals import (
     fallback_collector_for,
     is_archivable_snapshot,
     is_detected_snapshot,
+    detected_roster_gate_failures,
     is_publishable_snapshot,
     issue_is_newer,
     issue_content_status,
@@ -399,6 +400,60 @@ class PublicationGateTests(unittest.TestCase):
         issue = copy.deepcopy(COMPLETE_ISSUE)
         issue["quality"]["order_preserved"] = False
         self.assertFalse(is_detected_snapshot(issue))
+
+    def test_roster_gate_diagnoses_actual_failed_predicates_not_rss_warning(self):
+        issue = copy.deepcopy(COMPLETE_ISSUE)
+        issue["quality"]["flags"] = [
+            "publisher_html_blocked_sciencedirect_rss_fallback",
+            "publisher_rss_reverse_order_normalized",
+            "official_order_unverified",
+        ]
+        self.assertEqual([], detected_roster_gate_failures(issue))
+        self.assertTrue(is_detected_snapshot(issue))
+        issue["quality"]["authors_complete"] = 1
+        self.assertEqual(["authors_incomplete"], detected_roster_gate_failures(issue))
+        self.assertFalse(is_detected_snapshot(issue))
+        issue["quality"]["doi_complete"] = 1
+        issue["quality"]["duplicate_count"] = 1
+        self.assertEqual(
+            ["doi_incomplete", "authors_incomplete", "duplicate_doi"],
+            detected_roster_gate_failures(issue),
+        )
+
+    def test_roster_gate_reports_exact_count_order_and_provisional_failures(self):
+        issue = copy.deepcopy(COMPLETE_ISSUE)
+        issue["expected_article_count"] = 3
+        issue["quality"]["roster_match"] = False
+        issue["quality"]["order_preserved"] = False
+        issue["quality"]["flags"] = [
+            "crossref_provisional_roster",
+            "collector_error:private diagnostic payload",
+        ]
+        self.assertEqual(
+            ["expected_count_mismatch", "roster_match_false", "order_preserved_false",
+             "crossref_provisional_roster", "collector_error"],
+            detected_roster_gate_failures(issue),
+        )
+        self.assertFalse(is_detected_snapshot(issue))
+        self.assertNotIn("private diagnostic payload", str(detected_roster_gate_failures(issue)))
+
+    def test_collect_one_reports_real_rss_roster_rejection(self):
+        previous = archive_fixture("demo-1-1", "1")
+        candidate = copy.deepcopy(COMPLETE_ISSUE)
+        candidate["quality"]["flags"] = ["publisher_rss_reverse_order_normalized"]
+        candidate["quality"]["authors_complete"] = 1
+        config = {"id": "demo", "current_issue_url": "https://example.org/current"}
+        with (
+            mock.patch("scripts.update_journals.read_json", return_value=previous),
+            mock.patch("scripts.update_journals.collector_for", return_value=lambda: candidate),
+            mock.patch("scripts.update_journals.fallback_collector_for", return_value=None),
+            mock.patch("scripts.update_journals.write_json") as write,
+        ):
+            result, report = collect_one("DEMO", config, translate=False)
+        self.assertEqual(previous, result)
+        self.assertIn("primary collector failed roster gate: authors_incomplete", report["error"])
+        self.assertNotIn("publisher_rss_reverse_order_normalized", report["error"])
+        write.assert_not_called()
 
     def test_exposes_reader_facing_order_verification_level(self) -> None:
         issue = copy.deepcopy(COMPLETE_ISSUE)

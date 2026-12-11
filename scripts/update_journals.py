@@ -708,27 +708,44 @@ def select_display_issue(
     return "detected" if issue_is_newer(detected, ready) else "ready"
 
 
-def is_detected_snapshot(issue: dict[str, Any]) -> bool:
-    """Accept a confirmed issue roster even while abstracts are enriching."""
+def detected_roster_gate_failures(issue: dict[str, Any]) -> list[str]:
+    """Explain the existing detected-roster gate using fixed, non-content codes.
 
+    Source/ordering warnings are not a diagnosis of a failed predicate.
+    Do not leak publisher text, DOI payloads, or arbitrary collector errors.
+    All former gate predicates are preserved; no additional source qualifies.
+    """
     article_count = len(issue.get("articles", []))
     research_count = int(issue.get("research_article_count", 0))
     quality = issue.get("quality", {})
-    return (
-        research_count > 0
-        and article_count == research_count
-        and int(issue.get("expected_article_count", 0)) == research_count
-        and bool(quality.get("roster_match"))
-        and bool(quality.get("order_preserved"))
-        and int(quality.get("doi_complete", 0)) == research_count
-        and int(quality.get("authors_complete", 0)) == research_count
-        and int(quality.get("duplicate_count", 0)) == 0
-        and "crossref_provisional_roster" not in quality.get("flags", [])
-        and not any(
-            str(flag).startswith("collector_error:")
-            for flag in quality.get("flags", [])
-        )
-    )
+    flags = quality.get("flags", [])
+    failures: list[str] = []
+    if research_count <= 0:
+        failures.append("empty_research_roster")
+    if article_count != research_count:
+        failures.append("research_count_mismatch")
+    if int(issue.get("expected_article_count", 0)) != research_count:
+        failures.append("expected_count_mismatch")
+    if not bool(quality.get("roster_match")):
+        failures.append("roster_match_false")
+    if not bool(quality.get("order_preserved")):
+        failures.append("order_preserved_false")
+    if int(quality.get("doi_complete", 0)) != research_count:
+        failures.append("doi_incomplete")
+    if int(quality.get("authors_complete", 0)) != research_count:
+        failures.append("authors_incomplete")
+    if int(quality.get("duplicate_count", 0)) != 0:
+        failures.append("duplicate_doi")
+    if "crossref_provisional_roster" in flags:
+        failures.append("crossref_provisional_roster")
+    if any(str(flag).startswith("collector_error:") for flag in flags):
+        failures.append("collector_error")
+    return failures
+
+
+def is_detected_snapshot(issue: dict[str, Any]) -> bool:
+    """Accept a confirmed issue roster even while abstracts are enriching."""
+    return not detected_roster_gate_failures(issue)
 
 
 def write_detected_snapshot(issue: dict[str, Any]) -> Path:
@@ -1907,7 +1924,8 @@ def collect_one(
                     raise ValueError(
                         "primary collector failed roster gate: "
                         + ", ".join(
-                            structural_flags(issue) or ["untrusted official roster"]
+                            detected_roster_gate_failures(issue)
+                            or ["untrusted official roster"]
                         )
                     )
             except Exception as error:
