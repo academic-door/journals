@@ -724,6 +724,8 @@ def select_display_issue(
 def is_detected_snapshot(issue: dict[str, Any]) -> bool:
     """Accept a confirmed issue roster even while abstracts are enriching."""
 
+    if rights_hold_reason(issue):
+        return False
     article_count = len(issue.get("articles", []))
     research_count = int(issue.get("research_article_count", 0))
     quality = issue.get("quality", {})

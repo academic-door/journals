@@ -9,7 +9,7 @@ from collectors.issue_rights_hold import HELD, IssueRightsHold, rights_hold_reas
 from collectors.elsevier import fetch_current_issue, fetch_elsevier_repec_history_issue
 from collectors.metadata_fallback import fetch_elsevier_issue_via_search, enrich_missing_metadata
 from scripts.translate_issue import translate_missing
-from scripts.update_journals import publication_hold_reason, collector_for, fallback_collector_for, collect_one, is_archivable_snapshot
+from scripts.update_journals import publication_hold_reason, collector_for, fallback_collector_for, collect_one, is_archivable_snapshot, is_detected_snapshot
 from scripts.quarantine_b8_public_content import contain_parent94, PARENT94_HELD_DOIS
 
 
@@ -21,6 +21,7 @@ class Parent94HoldTests(unittest.TestCase):
             self.assertTrue(rights_hold_reason({"issue_id": f"{j}-{v}-c"}))
             self.assertFalse(rights_hold_reason({"journal_id": j, "volume": str(int(v)-1)}))
             self.assertFalse(is_archivable_snapshot({"journal_id": j, "issue_id": f"{j}-{v}-c"}))
+            self.assertFalse(is_detected_snapshot({"journal_id": j, "issue_id": f"{j}-{v}-c"}))
             self.assertFalse(rights_hold_reason({"journal_id": "unrelated", "volume": v}))
 
     def test_preflight_no_collect_no_fallback_no_provider(self):
@@ -67,7 +68,10 @@ class Parent94HoldTests(unittest.TestCase):
             cache.parent.mkdir(parents=True)
             cache.write_text(json.dumps({rows[0]: {}, rows[1]: {}, "other": {}}))
             before = current.read_bytes()
-            self.assertEqual(2, len(contain_parent94(root)))
+            self.assertEqual(1, len(contain_parent94(root, cache_only=True)))
+            self.assertTrue(detected.exists())
+            self.assertEqual({rows[0], "other"}, set(json.loads(cache.read_text())))
+            self.assertEqual(1, len(contain_parent94(root)))
             self.assertFalse(detected.exists())
             self.assertEqual(before, current.read_bytes())
             self.assertEqual(before, archive.read_bytes())
