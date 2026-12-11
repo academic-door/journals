@@ -54,6 +54,7 @@ from collectors.metadata_fallback import (  # noqa: E402
 from scripts.import_official_roster_evidence import (  # noqa: E402
     validate_evidence,
 )
+from collectors.issue_rights_hold import require_issue_rights_clear  # noqa: E402
 from scripts.translate_issue import translate_missing  # noqa: E402
 from scripts.update_journals import (  # noqa: E402
     JOURNALS_PATH,
@@ -341,6 +342,7 @@ def build_candidate_from_evidence(
     official_url = str(evidence["official_url"])
     journal_id = str(evidence["journal_id"])
     issue_id = str(evidence["issue_id"])
+    require_issue_rights_clear({"journal_id": journal_id, "issue_id": issue_id})
     volume, issue = _split_volume_issue(issue_id, journal_id)
 
     articles: list[dict[str, Any]] = []
@@ -563,6 +565,7 @@ def process_evidence(
     validate_evidence(evidence)
     issue_id = str(evidence["issue_id"])
     journal_id = str(evidence["journal_id"])
+    require_issue_rights_clear({"journal_id": journal_id, "issue_id": issue_id})
     target = (
         api_root / "journals" / journal_id / "issues" / f"{issue_id}.json"
     )
