@@ -281,6 +281,114 @@ def contain_rfs_39(root: Path) -> list[str]:
     return changed
 
 
+# Exact non-content identities from data@94f4dd917, Parent #94.
+PARENT94_HELD_DOIS = {
+    "jeem": ("141", frozenset((
+        "10.1016/j.jeem.2026.103416",
+        "10.1016/j.jeem.2026.103414",
+        "10.1016/j.jeem.2026.103415",
+        "10.1016/j.jeem.2026.103426",
+        "10.1016/j.jeem.2026.103429",
+        "10.1016/j.jeem.2026.103427",
+        "10.1016/j.jeem.2026.103428",
+        "10.1016/j.jeem.2026.103434",
+        "10.1016/j.jeem.2026.103431",
+        "10.1016/j.jeem.2026.103430",
+        "10.1016/j.jeem.2026.103433",
+        "10.1016/j.jeem.2026.103439",
+        "10.1016/j.jeem.2026.103441",
+        "10.1016/j.jeem.2026.103443",
+        "10.1016/j.jeem.2026.103444",
+        "10.1016/j.jeem.2026.103442",
+        "10.1016/j.jeem.2026.103413",
+        "10.1016/j.jeem.2026.103425",
+        "10.1016/j.jeem.2026.103438",
+        "10.1016/j.jeem.2026.103432",
+        "10.1016/j.jeem.2026.103417",
+        "10.1016/j.jeem.2026.103435",
+        "10.1016/j.jeem.2026.103436",
+    ))),
+    "eer": ("191", frozenset((
+        "10.1016/j.euroecorev.2026.105503",
+        "10.1016/j.euroecorev.2026.105500",
+        "10.1016/j.euroecorev.2026.105501",
+        "10.1016/j.euroecorev.2026.105505",
+        "10.1016/j.euroecorev.2026.105515",
+        "10.1016/j.euroecorev.2026.105516",
+        "10.1016/j.euroecorev.2026.105518",
+        "10.1016/j.euroecorev.2026.105517",
+        "10.1016/j.euroecorev.2026.105522",
+        "10.1016/j.euroecorev.2026.105499",
+        "10.1016/j.euroecorev.2026.105524",
+        "10.1016/j.euroecorev.2026.105531",
+        "10.1016/j.euroecorev.2026.105530",
+        "10.1016/j.euroecorev.2026.105502",
+        "10.1016/j.euroecorev.2026.105514",
+        "10.1016/j.euroecorev.2026.105506",
+        "10.1016/j.euroecorev.2026.105507",
+        "10.1016/j.euroecorev.2026.105521",
+        "10.1016/j.euroecorev.2026.105520",
+        "10.1016/j.euroecorev.2026.105519",
+        "10.1016/j.euroecorev.2026.105523",
+        "10.1016/j.euroecorev.2026.105528",
+    ))),
+}
+
+
+def contain_parent94(root: Path) -> list[str]:
+    """Only exact moving candidates and isolated cache keys; preserve history."""
+    changed = []
+    for journal, (volume, dois) in PARENT94_HELD_DOIS.items():
+        folder = root / "public/api/v1/journals" / journal / "issues"
+        if not folder.exists():
+            continue
+        detected = folder / "detected.json"
+        held = False
+        protected = set()
+        current = None
+        for path in sorted(folder.glob("*.json")):
+            if path.name == "index.json":
+                continue
+            payload = _read(path)
+            if payload.get("journal_id") != journal:
+                raise ValueError("Parent94 containment encountered foreign identity")
+            identity = str(payload.get("issue_id", "")).casefold()
+            if identity == f"{journal}-{volume}-c" or str(payload.get("volume", "")) == volume:
+                if path != detected or identity != f"{journal}-{volume}-c":
+                    raise ValueError("Parent94 unexpected held archive/current: stop for review")
+                observed = [str(x.get("doi", "")).strip().casefold() for x in payload.get("articles", [])]
+                if len(observed) != len(dois) or set(observed) != dois:
+                    raise ValueError("Parent94 detected identity set changed")
+                held = True
+                continue
+            if path.name == "current.json":
+                current = payload
+            protected.update(str(x.get("doi", "")).strip().casefold() for x in payload.get("articles", []))
+        cache_path = root / "data/translation-cache" / f"{journal}.json"
+        cache = _read(cache_path) if cache_path.exists() else {}
+        remove = {k for k in cache if k.strip().casefold() in dois - protected}
+        if not held and not remove:
+            continue
+        if not current or current.get("publication_state") != "ready" or current.get("issue_id") != f"{journal}-{int(volume)-1}-c":
+            raise ValueError("Parent94 requires prior accepted current issue")
+        archive = _read(folder / f"{journal}-{int(volume)-1}-c.json")
+        if archive.get("publication_state") != "ready" or archive.get("issue_id") != current.get("issue_id"):
+            raise ValueError("Parent94 requires retained accepted archive")
+        # JEEM140 current contains additions beyond the immutable archive;
+        # preserve both byte-for-byte, never replace either.
+        if held:
+            detected.unlink()
+            changed.append(str(detected.relative_to(root)))
+        if remove:
+            for key in remove:
+                del cache[key]
+            temporary = cache_path.with_suffix(".json.tmp")
+            temporary.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            temporary.replace(cache_path)
+            changed.append(str(cache_path.relative_to(root)))
+    return changed
+
+
 def contain_release(root: Path) -> list[str]:
     manifest = json.loads(
         (root / "config/journal-expansion-b8.json").read_text(encoding="utf-8")
@@ -310,6 +418,7 @@ def contain_release(root: Path) -> list[str]:
 
     changed.extend(contain_lup_172(root))
     changed.extend(contain_rfs_39(root))
+    changed.extend(contain_parent94(root))
     return changed
 
 

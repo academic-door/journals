@@ -26,6 +26,7 @@ from collectors.chicago import _parse_issue_page as parse_chicago_issue_page
 from collectors.econometric_society import parse_latest_econometrica_issue_signal
 from collectors.wiley import parse_latest_issue_signal
 from scripts.b8_rights_qualified import METADATA_B8_IDS, MODE as B8_PUBLIC_MODE
+from collectors.issue_rights_hold import rights_hold_reason, DEBT
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -1373,6 +1374,15 @@ def run_deep_updates(
     forced = force_journals or set()
     for key in confirmed:
         entry = state["journals"][key]
+        candidate = entry.get("candidate") or {}
+        hold = rights_hold_reason({"journal_id": key, "volume": candidate.get("volume")})
+        if hold and candidate:
+            # Do not clear existing numeric debt or treat a withheld issue as recovered.
+            entry["last_error"] = hold
+            entry["status"] = "rights_review_pending"
+            entry["numeric_translation_debt_dois"] = list(DEBT.get(key.casefold(), ()))
+            update_results.append({"journal": key, "result": "rights_review_pending", "error": hold})
+            continue
         # These accepted B8 titles publish only independently reviewed
         # metadata-first projections. A Crossref candidate is a discovery
         # signal, NOT a per-DOI reuse grant or an accepted ordered TOC.
