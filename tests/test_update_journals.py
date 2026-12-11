@@ -154,6 +154,33 @@ class LUP172ReleaseHoldTests(unittest.TestCase):
         write.assert_not_called()
 
 
+class RFS391112ReleaseHoldTests(unittest.TestCase):
+    def test_exact_issue_identity_hold(self):
+        for issue in ("11", "12"):
+            self.assertTrue(publication_hold_reason({"journal_id": "rfs", "volume": "39", "issue": issue}))
+            self.assertTrue(publication_hold_reason({"journal_id": "rfs", "issue_id": f"rfs-39-{issue}"}))
+        self.assertEqual("", publication_hold_reason({"journal_id": "rfs", "volume": "39", "issue": "10"}))
+        self.assertEqual("", publication_hold_reason({"journal_id": "other", "volume": "39", "issue": "12"}))
+
+    def test_explicit_target_stops_before_collection_and_translation(self):
+        previous = archive_fixture("rfs-39-10", "39")
+        previous.update({"journal_id": "rfs", "issue": "10"})
+        config = {"id": "rfs", "current_issue_url": "https://example.org/current"}
+        with (
+            mock.patch("scripts.update_journals.read_json", return_value=previous),
+            mock.patch("scripts.update_journals.collector_for") as collector,
+            mock.patch("scripts.update_journals.translate_missing") as translate,
+            mock.patch("scripts.update_journals.write_json") as write,
+        ):
+            result, report = collect_one("RFS", config, translate=True, expected_volume="39", expected_issue="12")
+        self.assertEqual(previous, result)
+        self.assertEqual("preserved_previous", report["result"])
+        self.assertIn("RFS_39_11_12_SOURCE_AND_REUSE_RIGHTS_REVIEW_REQUIRED", report["error"])
+        collector.assert_not_called()
+        translate.assert_not_called()
+        write.assert_not_called()
+
+
 class PublicationGateTests(unittest.TestCase):
     def test_placeholder_is_not_a_complete_abstract(self) -> None:
         self.assertEqual("", clean_abstract_label("Please provide abstract."))

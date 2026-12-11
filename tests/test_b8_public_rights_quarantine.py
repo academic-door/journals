@@ -9,6 +9,7 @@ import unittest
 
 from scripts.quarantine_b8_public_content import (
     contain_one, _safe_projection, contain_lup_172, LUP172_HELD_DOIS,
+    contain_rfs_39, RFS39_12_HELD_DOIS,
 )
 
 
@@ -149,6 +150,65 @@ class LUP172MovingCandidateContainmentTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "outside the moving candidate"):
             contain_lup_172(self.root)
         self.assertTrue((self.folder / "lup-172-c.json").exists())
+
+
+class RFS39IncidentContainmentTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        self.folder = self.root / "public/api/v1/journals/rfs/issues"
+        self.folder.mkdir(parents=True)
+        self.cache = self.root / "data/translation-cache/rfs.json"
+        self.cache.parent.mkdir(parents=True)
+        self.held = sorted(RFS39_12_HELD_DOIS)
+        self.old = {
+            "journal_id": "rfs", "issue_id": "rfs-39-10", "volume": "39",
+            "issue": "10", "publication_state": "ready",
+            "articles": [{"doi": f"10.1234/old{i}"} for i in range(8)],
+        }
+        self.new = {
+            "journal_id": "rfs", "issue_id": "rfs-39-12", "volume": "39",
+            "issue": "12", "publication_state": "ready",
+            "articles": [{"doi": doi} for doi in self.held],
+        }
+        self.write("rfs-39-10.json", self.old)
+        for path in ("current.json", "detected.json", "rfs-39-12.json"):
+            self.write(path, self.new)
+        self.cache.write_text(json.dumps({
+            self.held[0]: {"translation": "fixture"},
+            "10.1234/old0": {"translation": "accepted"},
+        }), encoding="utf-8")
+
+    def write(self, name, payload):
+        (self.folder / name).write_text(json.dumps(payload), encoding="utf-8")
+
+    def test_exact_rollback_preserves_accepted_immutable_issue(self):
+        old_blob = (self.folder / "rfs-39-10.json").read_bytes()
+        changed = contain_rfs_39(self.root)
+        self.assertEqual(4, len(changed))
+        self.assertEqual(old_blob, (self.folder / "current.json").read_bytes())
+        self.assertEqual(old_blob, (self.folder / "rfs-39-10.json").read_bytes())
+        self.assertFalse((self.folder / "detected.json").exists())
+        self.assertFalse((self.folder / "rfs-39-12.json").exists())
+        self.assertEqual({"10.1234/old0"}, set(json.loads(self.cache.read_text())))
+        self.assertEqual([], contain_rfs_39(self.root))
+
+    def test_unknown_39_11_or_changed_39_12_fails_closed(self):
+        self.write("rfs-39-11.json", {**self.new, "issue_id": "rfs-39-11"})
+        with self.assertRaisesRegex(ValueError, "unexpected RFS 39"):
+            contain_rfs_39(self.root)
+        (self.folder / "rfs-39-11.json").unlink()
+        self.write("detected.json", {**self.new, "articles": []})
+        with self.assertRaisesRegex(ValueError, "differs from reviewed"):
+            contain_rfs_39(self.root)
+        self.assertTrue((self.folder / "rfs-39-12.json").exists())
+
+    def test_missing_prior_archive_does_not_remove_new_projection(self):
+        (self.folder / "rfs-39-10.json").unlink()
+        with self.assertRaises(FileNotFoundError):
+            contain_rfs_39(self.root)
+        self.assertTrue((self.folder / "rfs-39-12.json").exists())
 
 
 if __name__ == "__main__":
