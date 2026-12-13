@@ -759,6 +759,7 @@ jobs:
           if [ "${{ inputs.repair_ready_contract_only }}" = "true" ]; then
             python scripts/repair_ready_payload_contract.py --api-root public/api/v1
           fi
+          python scripts/quarantine_b8_public_content.py
           python scripts/rebuild_public_snapshot.py
           python scripts/repair_history_dates.py \
             --journal IER --journal CER --journal JPubE --journal ENERGY \
@@ -838,6 +839,8 @@ jobs:
             --path data/backfill-staging \
             --path data/provenance/official-rosters \
             --exclude 'public/api/v1/journals/*/issues/index.json'
+          # Verify and contain held payloads in the fresh tree before copying the already-sanitized public outputs.
+          DATA_TREE="$data_tree" python -c 'import os; from pathlib import Path; from scripts.quarantine_b8_public_content import contain_lup_172, contain_rfs_39, contain_parent94; root=Path(os.environ["DATA_TREE"]); print(contain_lup_172(root)+contain_rfs_39(root)+contain_parent94(root))'
           rm -rf "$data_tree/public/api"
           cp -R public/api "$data_tree/public/api"
           cp public/project-manifest.json "$data_tree/public/project-manifest.json"

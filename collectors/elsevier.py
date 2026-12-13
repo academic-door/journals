@@ -14,6 +14,7 @@ from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
+from collectors.issue_rights_hold import require_issue_rights_clear, IssueRightsHold
 
 
 USER_AGENT = (
@@ -332,6 +333,7 @@ def fetch_elsevier_repec_history_issue(
     authority for history; missing abstracts fall back to the Elsevier API.
     """
 
+    require_issue_rights_clear({"journal_id": journal_id, "volume": volume})
     client = session or _session()
     target: dict[str, Any] | None = None
     wanted_issue = str(issue or "").casefold()
@@ -673,6 +675,7 @@ def fetch_current_issue(
     expected_issue: str = "",
     max_workers: int = DETAIL_WORKERS,
 ) -> dict[str, Any]:
+    require_issue_rights_clear({"journal_id": journal_id, "volume": expected_volume})
     session = _session()
     try:
         inventory = _parse_repec_inventory(
@@ -692,6 +695,8 @@ def fetch_current_issue(
         inventory = None
     volume = inventory["volume"] if inventory else ""
     issue_number = inventory["issue"] if inventory else ""
+    if inventory is not None:
+        require_issue_rights_clear({"journal_id": journal_id, "volume": volume})
     if rss_url:
         try:
             from collectors.metadata_fallback import (
@@ -713,6 +718,8 @@ def fetch_current_issue(
             )
             if rss_issue is not None:
                 return rss_issue
+        except IssueRightsHold:
+            raise
         except (requests.RequestException, MetadataFallbackError, ValueError):
             # RePEc remains the last-known-good transport when the optional
             # publisher RSS or enrichment APIs are temporarily unavailable.

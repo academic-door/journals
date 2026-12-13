@@ -157,6 +157,8 @@ jobs:
               continue
             fi
 
+            DATA_TREE="$data_tree" python -c 'import os; from pathlib import Path; from scripts.quarantine_b8_public_content import contain_lup_172, contain_rfs_39, contain_parent94; root=Path(os.environ["DATA_TREE"]); print(contain_lup_172(root)+contain_rfs_39(root)+contain_parent94(root))'
+
             # Rebuild every derived artifact from the freshly merged source
             # tree. Stale collection/search/health/history indexes are never
             # carried in the generated delta.
@@ -268,6 +270,7 @@ jobs:
               sleep $((attempt * 10))
               continue
             fi
+            DATA_TREE="$data_tree" python -c 'import os; from pathlib import Path; from scripts.quarantine_b8_public_content import contain_parent94; print(contain_parent94(Path(os.environ["DATA_TREE"]), cache_only=True))'
             git -C "$data_tree" config user.name "academic-door-bot"
             git -C "$data_tree" config user.email "academic-door-bot@users.noreply.github.com"
             git -C "$data_tree" add data/translation-cache

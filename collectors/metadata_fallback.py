@@ -15,6 +15,7 @@ from xml.etree import ElementTree
 import requests
 from bs4 import BeautifulSoup
 
+from collectors.issue_rights_hold import require_issue_rights_clear
 from collectors.article_types import (
     canonical_article_type,
     exclusion_reason,
@@ -1219,6 +1220,7 @@ def fetch_repec_history_issue(
 ) -> dict[str, Any]:
     """Build one historical JPE issue from the public RePEc serial page."""
 
+    require_issue_rights_clear({"journal_id": journal_id, "volume": volume})
     client = session or _session()
     serial_url = _repec_serial_url(repec_series_code)
     response = client.get(
@@ -1614,6 +1616,7 @@ def fetch_sciencedirect_rss_issue(
     if not groups:
         return None
     (volume, publication_date), rss_items = groups[-1]
+    require_issue_rights_clear({"journal_id": journal_id, "volume": volume})
     # ScienceDirect RSS lists the newest-added article first, while official
     # issue pages and new-issue emails present the issue from first to last.
     rss_items = list(reversed(rss_items))
@@ -2354,6 +2357,7 @@ def enrich_missing_metadata(
     failures leave the article unchanged so the issue keeps its honest flags.
     """
 
+    require_issue_rights_clear(issue)
     articles = issue.get("articles", [])
     if not articles:
         return issue
@@ -2485,6 +2489,7 @@ def fetch_crossref_current_issue(
     source URL and every field records its actual transport source.
     """
 
+    require_issue_rights_clear({"journal_id": journal_id, "volume": target_volume})
     client = session or _session()
     items = items_override or _crossref_items(
         issn,
@@ -2531,6 +2536,7 @@ def fetch_crossref_current_issue(
             key=lambda group: (_number(group[0][0]), _number(group[0][1])),
         )
 
+    require_issue_rights_clear({"journal_id": journal_id, "volume": volume})
     excluded_items: list[dict[str, Any]] = []
     research_items: list[dict[str, Any]] = []
     research_candidates = [
@@ -2759,6 +2765,7 @@ def fetch_elsevier_issue_via_search(
     are filled through the Article Metadata chain.
     """
 
+    require_issue_rights_clear({"journal_id": journal_id, "volume": volume})
     client = session or requests.Session()
     api_key = os.getenv("ELSEVIER_API_KEY", "").strip()
     inst_token = os.getenv("ELSEVIER_INST_TOKEN", "").strip()

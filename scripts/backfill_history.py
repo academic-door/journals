@@ -22,6 +22,7 @@ from collectors.history import (
     discover_official_issues,
     historical_issue_sort_key,
 )
+from collectors.issue_rights_hold import rights_hold_reason, require_issue_rights_clear
 from scripts.translate_issue import translate_missing
 from scripts.update_journals import (
     JOURNALS_PATH,
@@ -73,6 +74,7 @@ def load_json(path: Path, default: object) -> Any:
 def collector_for_issue(
     journal_config: dict[str, Any], issue_ref: HistoricalIssue | str
 ) -> Callable[[], dict[str, Any]]:
+    require_issue_rights_clear({"journal_id": journal_config["id"], "volume": issue_ref.volume if isinstance(issue_ref, HistoricalIssue) else ""})
     collector = journal_config["collector"]
     issue_url = (
         issue_ref.official_url if isinstance(issue_ref, HistoricalIssue) else str(issue_ref)
@@ -867,6 +869,9 @@ def run_issue(
     max_translations: int,
     force_retry: bool = False,
 ) -> dict[str, Any]:
+    hold = rights_hold_reason({"journal_id": journal_config["id"], "issue_id": issue_ref.issue_id, "volume": issue_ref.volume})
+    if hold:
+        return {"issue_id": issue_ref.issue_id, "result": "blocked", "error": hold}
     current_status = state.get("issues", {}).get(issue_ref.issue_id, {}).get("status")
     current_error = (
         state.get("issues", {}).get(issue_ref.issue_id, {}).get("last_error", "")
