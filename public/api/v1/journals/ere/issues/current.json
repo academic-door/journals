@@ -8,9 +8,9 @@
   "issue_label": "Vol. 89 · No. 12",
   "publication_date": "December 2026",
   "source_url": "https://link.springer.com/journal/10640/volumes-and-issues",
-  "retrieved_at": "2026-12-15T11:35:01+00:00",
-  "expected_article_count": 6,
-  "research_article_count": 6,
+  "retrieved_at": "2026-12-16T06:07:50+00:00",
+  "expected_article_count": 8,
+  "research_article_count": 8,
   "status": "incomplete",
   "development_sample": false,
   "articles": [
@@ -137,9 +137,50 @@
       }
     },
     {
-      "paper_id": "doi:10.1007/s10640-026-01131-z",
+      "paper_id": "doi:10.1007/s10640-026-01141-x",
       "sequence": 4,
       "source_sequence": 4,
+      "article_type": "research-article",
+      "title_en": "Air Pollution and Labor Productivity: Evidence from Chilean Municipalities",
+      "title_cn": "空气污染与劳动生产率：来自智利各市镇的证据",
+      "authors": [
+        "Charl Jooste",
+        "Ted Loch-Temzelides",
+        "James Sampi",
+        "Hasan Dudu"
+      ],
+      "abstract_en": "We estimate the causal effect of air pollution (PM2.5) on labor productivity using municipality-level panel data from Chile (2005–2016). We instrument for pollution using the presence of coal- and diesel-fired power plants, whose siting was driven by supply-side cost considerations rather than local economic conditions. This identification strategy is portable to other countries with fossil fuel power generation without requiring natural experiments. Our IV estimate implies an elasticity of $$-0.34$$ : a 1% increase in PM2.5 reduces output per worker by 0.34%. Robustness checks do not provide evidence that changes in wages or net firm entry rates drive the results.",
+      "abstract_cn": "我们使用智利各市镇层面的面板数据（2005-2016），估计空气污染（PM2.5）对劳动生产率的因果效应。我们以燃煤和柴油发电厂的存在作为污染的工具变量，这些电厂的选址由供给侧成本因素而非当地经济状况驱动。这一识别策略可移植到其他拥有化石燃料发电的国家，而无需自然实验。我们的IV估计意味着弹性为$$-0.34$$：PM2.5增加1%会使每名工人的产出减少0.34%。稳健性检验未提供证据表明工资变化或净企业进入率驱动了这些结果。",
+      "doi": "10.1007/s10640-026-01141-x",
+      "source_url": "https://ideas.repec.org/a/kap/enreec/v89y2026i12d10.1007_s10640-026-01141-x.html",
+      "publication_date": "2026",
+      "sources": {
+        "issue": "https://link.springer.com/journal/10640/volumes-and-issues",
+        "roster": "repec-publisher-supplied",
+        "metadata": "https://ideas.repec.org/a/kap/enreec/v89y2026i12d10.1007_s10640-026-01141-x.html",
+        "abstract_en": "repec-publisher-supplied"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-16T06:07:51+00:00",
+        "source_hash": "6f6437e3fda1e5f6bf3f596a6c3bf4135d3556d71e9d0c47be0c8fb31057058c"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
+    },
+    {
+      "paper_id": "doi:10.1007/s10640-026-01131-z",
+      "sequence": 5,
+      "source_sequence": 5,
       "article_type": "research-article",
       "title_en": "How Cost-Effective Were Subsidies for Solar Energy in Germany?",
       "title_cn": "德国太阳能补贴的成本效益如何？",
@@ -177,8 +218,8 @@
     },
     {
       "paper_id": "doi:10.1007/s10640-026-01136-8",
-      "sequence": 5,
-      "source_sequence": 5,
+      "sequence": 6,
+      "source_sequence": 6,
       "article_type": "research-article",
       "title_en": "On Damage Sensitivity and Stability in International Environmental Agreements",
       "title_cn": "论国际环境协定中的损害敏感性与稳定性",
@@ -216,8 +257,8 @@
     },
     {
       "paper_id": "doi:10.1007/s10640-026-01138-6",
-      "sequence": 6,
-      "source_sequence": 6,
+      "sequence": 7,
+      "source_sequence": 7,
       "article_type": "research-article",
       "title_en": "Does Green Re-Industrialization Pay off? Impacts on Employment, Wages and Productivity",
       "title_cn": "绿色再工业化能否带来回报？对就业、工资和生产率的影响",
@@ -253,6 +294,45 @@
         "matched_terms": [],
         "source": "academic-door-rules-v1"
       }
+    },
+    {
+      "paper_id": "doi:10.1007/s10640-026-01139-5",
+      "sequence": 8,
+      "source_sequence": 8,
+      "article_type": "research-article",
+      "title_en": "Extreme Heat and Mental Health Care in a Low-Avoidance Setting",
+      "title_cn": "低规避环境下的极端高温与精神卫生保健",
+      "authors": [
+        "Giulia Martinelli",
+        "Alessandro Palma"
+      ],
+      "abstract_en": "We estimate the effect of extreme heat on mental-health care use in England, where the prevalence of residential air conditioning is limited. We combine administrative records from NHS Talking Therapies, a large public programme for depression and anxiety, with pharmaceutical prescription data and weather information for 2015–2019. Exploiting monthly temperature variation across Clinical Commissioning Groups, we find that maximum temperatures above $$34^\\circ\\text{C}$$ increase referrals, clinical assessments, and first treatments by approximately 7%, 15%, and 12%, respectively. Effects are stronger under persistent exposure, rising after consecutive hot days. Prescriptions for anxiolytics and antidepressants increase in the same temperature range, corroborating the evidence from psychological therapy records. Our back-of-the-envelope calculations indicate that heat-related changes in mental-health care use entail substantial direct NHS costs.",
+      "abstract_cn": "我们估计极端高温对英格兰精神卫生保健利用的影响，英格兰的住宅空调普及率有限。我们将来自NHS Talking Therapies（一项针对抑郁和焦虑的大型公共项目）的行政记录与药品处方数据及2015-2019的天气信息相结合。利用各临床委托小组之间月度气温变化，我们发现最高气温超过$$34^\\circ\\text{C}$$会使转诊、临床评估和首次治疗分别增加约7%、15%和12%。在持续暴露下效应更强，并在连续高温日后上升。抗焦虑药和抗抑郁药的处方在同一温度区间内增加，印证了来自心理治疗记录的证据。我们的粗略计算表明，与高温相关的精神卫生保健利用变化会带来可观的NHS直接成本。",
+      "doi": "10.1007/s10640-026-01139-5",
+      "source_url": "https://ideas.repec.org/a/kap/enreec/v89y2026i12d10.1007_s10640-026-01139-5.html",
+      "publication_date": "2026",
+      "sources": {
+        "issue": "https://link.springer.com/journal/10640/volumes-and-issues",
+        "roster": "repec-publisher-supplied",
+        "metadata": "https://ideas.repec.org/a/kap/enreec/v89y2026i12d10.1007_s10640-026-01139-5.html",
+        "abstract_en": "repec-publisher-supplied"
+      },
+      "translation": {
+        "status": "complete",
+        "provider": "deepseek",
+        "prompt_version": "academic-door-abstract-zh-v2",
+        "glossary_version": "1",
+        "model": "deepseek-v4-flash",
+        "translated_at": "2026-12-16T06:07:53+00:00",
+        "source_hash": "2fb7241720d1ddc3cf40072b728d8ad53ba3687c7eaf0fcf1a19d35cd44adbf3"
+      },
+      "quality_flags": [],
+      "china_relevance": {
+        "status": "no",
+        "evidence": "no substantive China signal",
+        "matched_terms": [],
+        "source": "academic-door-rules-v1"
+      }
     }
   ],
   "quality": {
@@ -260,13 +340,13 @@
     "order_preserved": true,
     "roster_authority": "repec-publisher-supplied",
     "roster_transport": "repec-serial-page",
-    "official_item_count": 6,
+    "official_item_count": 8,
     "excluded_item_count": 0,
     "excluded_items": [],
-    "doi_complete": 6,
-    "authors_complete": 6,
-    "abstract_en_complete": 6,
-    "translation_complete": 6,
+    "doi_complete": 8,
+    "authors_complete": 8,
+    "abstract_en_complete": 8,
+    "translation_complete": 8,
     "duplicate_count": 0,
     "flags": [
       "publisher_html_blocked_repec_fallback",
@@ -274,33 +354,33 @@
       "official_order_unverified"
     ],
     "official_issue_fetch_error": "",
-    "publishable_item_count": 6,
+    "publishable_item_count": 8,
     "content_counts": {
-      "official_items": 6,
-      "observed_items": 6,
-      "publishable_items": 6,
-      "research_articles": 6,
+      "official_items": 8,
+      "observed_items": 8,
+      "publishable_items": 8,
+      "research_articles": 8,
       "comments": 0,
       "short_communications": 0,
       "corrections": 0,
       "editorial_material": 0,
       "front_matter": 0,
       "other_excluded": 0,
-      "catalog_content_items": 6
+      "catalog_content_items": 8
     }
   },
   "content_counts": {
-    "official_items": 6,
-    "observed_items": 6,
-    "publishable_items": 6,
-    "research_articles": 6,
+    "official_items": 8,
+    "observed_items": 8,
+    "publishable_items": 8,
+    "research_articles": 8,
     "comments": 0,
     "short_communications": 0,
     "corrections": 0,
     "editorial_material": 0,
     "front_matter": 0,
     "other_excluded": 0,
-    "catalog_content_items": 6
+    "catalog_content_items": 8
   },
   "content_status": "complete",
   "source_status": "publisher_verified",
